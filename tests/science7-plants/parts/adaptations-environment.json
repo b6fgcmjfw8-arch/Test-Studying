@@ -93,7 +93,8 @@
       "Sugar cane"
     ],
     "answer": 0,
-    "explanation": "Duckweed floats on water. Its tiny roots hang under the leaf and are completely surrounded by water."
+    "explanation": "Duckweed floats on water. Its tiny roots hang under the leaf and are completely surrounded by water.",
+    "group": "duckweed-lake"
   },
   {
     "id": "ae-007",
@@ -172,7 +173,8 @@
     ],
     "answer": 1,
     "shuffle": false,
-    "explanation": "False. Plants need different amounts of space. A tiny buttercup needs much less room than a giant redwood tree."
+    "explanation": "False. Plants need different amounts of space. A tiny buttercup needs much less room than a giant redwood tree.",
+    "group": "plant-needs-scenario"
   },
   {
     "id": "ae-012",
@@ -219,7 +221,8 @@
       "Runners"
     ],
     "answer": 0,
-    "explanation": "Fibrous roots are a shallow system of roots that are all about the same size. They soak up moisture quickly."
+    "explanation": "Fibrous roots are a shallow system of roots that are all about the same size. They soak up moisture quickly.",
+    "group": "fibrous-roots"
   },
   {
     "id": "ae-015",
@@ -235,7 +238,8 @@
       "Swollen underground tubers"
     ],
     "answer": 0,
-    "explanation": "Fibrous roots spread out near the surface and can quickly soak up moisture before it dries up."
+    "explanation": "Fibrous roots spread out near the surface and can quickly soak up moisture before it dries up.",
+    "group": "fibrous-roots"
   },
   {
     "id": "ae-016",
@@ -267,7 +271,8 @@
       "Buttercups and redwoods – nutrients"
     ],
     "answer": 0,
-    "explanation": "The notes use fern and marigold for light, cactus and rice for water, beans and wheat for nutrients, and buttercups and redwoods for space."
+    "explanation": "The notes use fern and marigold for light, cactus and rice for water, beans and wheat for nutrients, and buttercups and redwoods for space.",
+    "group": "plant-needs-scenario"
   },
   {
     "id": "ae-018",
@@ -300,7 +305,8 @@
       "They can only be grown in greenhouses"
     ],
     "answer": 0,
-    "explanation": "Root crops generally grow in a short time, usually survive with little moisture, and can be stored for a long time."
+    "explanation": "Root crops generally grow in a short time, usually survive with little moisture, and can be stored for a long time.",
+    "group": "root-crops"
   },
   {
     "id": "ae-020",
@@ -446,7 +452,7 @@
       "A grower heating a tomato greenhouse"
     ],
     "answer": 0,
-    "explanation": "An adaptation is a structure of the plant itself that helps it survive in its habitat. Moss campion's strong taproot is part of the plant; the other choices are things people do."
+    "explanation": "An adaptation is a feature of the plant itself that helps it survive in its habitat. Moss campion's strong taproot is part of the plant; the other choices are things people do."
   },
   {
     "id": "ae-029",
@@ -503,7 +509,7 @@
     "type": "mc",
     "source": "new",
     "passage": "A town removes all the plants growing along a river bank to build a parking lot.",
-    "question": "Which TWO consequences are most likely?",
+    "question": "Which pair of consequences is most likely?",
     "choices": [
       "More erosion of the bank and dirtier water",
       "Less erosion of the bank and cleaner water",
@@ -609,7 +615,8 @@
       "Lettuce"
     ],
     "answer": 0,
-    "explanation": "Root crops grow in a short time, usually survive with little moisture, and can be stored for long periods."
+    "explanation": "Root crops grow in a short time, usually survive with little moisture, and can be stored for long periods.",
+    "group": "root-crops"
   },
   {
     "id": "ae-039",
@@ -634,7 +641,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "question": "A farmer grows beans in one field and wheat in another. She adds a different fertilizer to each field. This shows that plants need different what?",
+    "question": "A farmer grows beans in one field and wheat in another. She adds a different fertilizer to each field. This shows that different plants need different ______.",
     "choices": [
       "Nutrients",
       "Light",
@@ -686,12 +693,13 @@
     "question": "What is true about growing plants in a greenhouse?",
     "choices": [
       "The growing conditions can be controlled",
-      "The plants there need no light at all",
-      "The plants there never need water",
-      "Only root crops can be grown in greenhouses"
+      "The yield depends mostly on the weather",
+      "Only cold-season crops can be grown there",
+      "Only root crops can be grown there"
     ],
     "answer": 0,
-    "explanation": "In a greenhouse, all of the growing conditions can be controlled. Outdoor crops depend on the weather instead."
+    "explanation": "In a greenhouse, all of the growing conditions can be controlled. Crops grown outdoors depend on the weather, climate and soil instead.",
+    "group": "outdoor-yield"
   },
   {
     "id": "ae-044",
@@ -699,14 +707,15 @@
     "difficulty": "easy",
     "type": "tf",
     "source": "new",
-    "question": "True or False: Growing crops in a greenhouse has advantages, but it also has some disadvantages.",
+    "question": "True or False: Root crops need a lot of moisture to survive.",
     "choices": [
       "True",
       "False"
     ],
-    "answer": 0,
+    "answer": 1,
     "shuffle": false,
-    "explanation": "True. The notes say greenhouses have obvious advantages, like controlling growing conditions, but there are also disadvantages."
+    "explanation": "False. Root crops usually survive when there is little moisture. They also grow quickly and can be stored for a long time.",
+    "group": "root-crops"
   },
   {
     "id": "ae-045",
@@ -722,6 +731,7 @@
       "Shallow roots that soak up rain quickly"
     ],
     "answer": 0,
-    "explanation": "Duckweed lives on lakes. Its tiny roots on the underside of the leaf are surrounded entirely by water, which suits life on a lake."
+    "explanation": "Duckweed lives on lakes. Its tiny roots on the underside of the leaf are surrounded entirely by water, which suits life on a lake.",
+    "group": "duckweed-lake"
   }
 ]

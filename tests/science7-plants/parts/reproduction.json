@@ -110,7 +110,8 @@
       "Ovule"
     ],
     "answer": 0,
-    "explanation": "The stamen is the male part of the flower. It is made of the anther and the filament."
+    "explanation": "The stamen is the male part of the flower. It is made of the anther and the filament.",
+    "group": "stamen-pistil"
   },
   {
     "id": "rp-008",
@@ -158,7 +159,8 @@
       "Birds"
     ],
     "answer": 2,
-    "explanation": "Cone-bearing trees rely on the wind to carry their pollen grains to the female cones."
+    "explanation": "Cone-bearing trees rely on the wind to carry their pollen grains to the female cones.",
+    "group": "wind-pollen"
   },
   {
     "id": "rp-011",
@@ -236,7 +238,8 @@
       "It is covered by a hard seed coat"
     ],
     "answer": 1,
-    "explanation": "In the seedling stage the plant grows very fast and makes its own food by photosynthesis."
+    "explanation": "In the seedling stage the plant grows very fast and makes its own food by photosynthesis.",
+    "group": "life-stages"
   },
   {
     "id": "rp-016",
@@ -252,7 +255,8 @@
       "When it produces cones or seeds"
     ],
     "answer": 3,
-    "explanation": "A plant is an adult when it produces reproductive structures, either cones or seeds."
+    "explanation": "A plant is an adult when it produces reproductive structures, either cones or seeds.",
+    "group": "life-stages"
   },
   {
     "id": "rp-017",
@@ -384,7 +388,8 @@
       "Vegetative reproduction"
     ],
     "answer": 1,
-    "explanation": "When pollen moves from one plant to a different plant, it is cross-pollination. Self-pollination uses pollen from the same plant."
+    "explanation": "When pollen moves from one plant to a different plant, it is cross-pollination. Self-pollination uses pollen from the same plant.",
+    "group": "self-cross"
   },
   {
     "id": "rp-025",
@@ -493,11 +498,11 @@
     "choices": [
       "Fire",
       "Farm machines",
-      "Pollen tubes",
+      "Bees carrying pollen",
       "Waterways such as rivers"
     ],
     "answer": 2,
-    "explanation": "A pollen tube carries cells to the ovule during pollination; it does not move seeds. Wind, water, animals, fire and farm machines all disperse seeds."
+    "explanation": "Bees carry pollen for pollination; they do not carry seeds away. Wind, water, animals, fire and farm machines all disperse seeds."
   },
   {
     "id": "rp-032",
@@ -573,7 +578,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
-    "passage": "<table><tr><th>Flower part</th><th>Function</th></tr><tr><td>Anther</td><td>Where pollen is produced and stored</td></tr><tr><td>Filament</td><td>Stalk that supports the stigma</td></tr><tr><td>Ovary</td><td>Swollen base of the pistil</td></tr><tr><td>Sepal</td><td>Protects the flower before it opens</td></tr></table>",
+    "passage": "<p>Jacob made this table of flower parts and their jobs:</p><table><tr><th>Flower part</th><th>Function</th></tr><tr><td>Anther</td><td>Where pollen is produced and stored</td></tr><tr><td>Filament</td><td>Stalk that supports the stigma</td></tr><tr><td>Ovary</td><td>Swollen base of the pistil</td></tr><tr><td>Sepal</td><td>Protects the flower before it opens</td></tr></table>",
     "question": "Jacob's table has one mistake. Which flower part has the WRONG function beside it?",
     "choices": [
       "Anther",
@@ -650,7 +655,8 @@
       "Frozen seeds can sprout but never grow into adult plants"
     ],
     "answer": 1,
-    "explanation": "The notes say how long a seed stays alive depends on the conditions it experiences. This seed stayed inactive while frozen, then germinated and even flowered once conditions were right."
+    "explanation": "The notes say how long a seed stays alive depends on the conditions it experiences. This seed stayed inactive while frozen, then germinated and even flowered once conditions were right.",
+    "group": "seed-survival"
   },
   {
     "id": "rp-041",
@@ -663,11 +669,12 @@
     "choices": [
       "Any cold temperature kills seeds right away",
       "Seeds die once they become warm and moist",
-      "Prolonged exposure to cold is what kills seeds",
+      "Long exposure to cold can kill seeds",
       "Seeds can only stay alive for a few days"
     ],
     "answer": 2,
-    "explanation": "The notes say it is not just cold that kills seeds, but prolonged (long) exposure to cold. A short cold snap did little harm."
+    "explanation": "The notes say it is not just cold that kills seeds, but prolonged (long) exposure to cold. A short cold snap did little harm.",
+    "group": "seed-survival"
   },
   {
     "id": "rp-042",
@@ -779,7 +786,8 @@
       "Germination"
     ],
     "answer": 1,
-    "explanation": "When pollen reaches the stigma of the same flower or plant, it is self-pollination. Cross-pollination uses pollen from a different plant."
+    "explanation": "When pollen reaches the stigma of the same flower or plant, it is self-pollination. Cross-pollination uses pollen from a different plant.",
+    "group": "self-cross"
   },
   {
     "id": "rp-049",
@@ -807,7 +815,7 @@
     "question": "Kai soaks a bean seed and peels off its thin outer skin, the seed coat. What is the job of the seed coat?",
     "choices": [
       "It feeds the young plant",
-      "It protects the seed",
+      "It protects the parts inside",
       "It is the young plant",
       "It captures pollen"
     ],
@@ -873,10 +881,10 @@
       "Layering",
       "Fragmentation",
       "Grafting",
-      "Pollination"
+      "Cuttings"
     ],
     "answer": 0,
-    "explanation": "Making new plants with runners, like strawberries do, is called layering. Fragmentation uses buds and root systems, like a gladiolus corm."
+    "explanation": "Making new plants with runners, like strawberries do, is called layering. Fragmentation uses buds and root systems, and cuttings are small pieces of stem with a few leaves."
   },
   {
     "id": "rp-055",
@@ -892,7 +900,8 @@
       "Sepal"
     ],
     "answer": 0,
-    "explanation": "The pistil is the female part of the flower. It is made of the stigma, the style and the ovary."
+    "explanation": "The pistil is the female part of the flower. It is made of the stigma, the style and the ovary.",
+    "group": "stamen-pistil"
   },
   {
     "id": "rp-056",
@@ -924,7 +933,8 @@
       "False"
     ],
     "answer": 1,
-    "explanation": "False. Wind can carry pollen too. In cone-bearing trees, the wind carries pollen grains from the male cones to the female cones."
+    "explanation": "False. Wind can carry pollen too. In cone-bearing trees, the wind carries pollen grains from the male cones to the female cones.",
+    "group": "wind-pollen"
   },
   {
     "id": "rp-058",
@@ -932,7 +942,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "question": "Fluffy dandelion seeds float away on a breeze and land in a neighbour's lawn. What is dispersing these seeds?",
+    "question": "Fluffy dandelion seeds from Sam's yard end up sprouting in a neighbour's lawn. What most likely dispersed them?",
     "choices": [
       "Wind",
       "Waterways",
@@ -940,7 +950,7 @@
       "Bird droppings"
     ],
     "answer": 0,
-    "explanation": "The seeds are carried by moving air, so this is dispersal by wind. Wind is one of the ways seeds get moved away from the parent plant."
+    "explanation": "Light, fluffy seeds are easily carried by moving air, so wind most likely dispersed them. Wind is one of the ways seeds get moved away from the parent plant."
   },
   {
     "id": "rp-059",
@@ -957,5 +967,72 @@
     ],
     "answer": 0,
     "explanation": "The pistil is the female organ, and its ovary holds the ovules that grow into seeds. Without it, no seeds can form, but the stamens can still make pollen."
+  },
+  {
+    "id": "rp-060",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "flower-functions",
+    "question": "Which flower part is the thin stalk that supports the anther?",
+    "choices": [
+      "Filament",
+      "Style",
+      "Stigma",
+      "Ovary"
+    ],
+    "answer": 0,
+    "explanation": "The filament is the stalk that holds up the anther. Together, the filament and anther make the stamen, the male organ."
+  },
+  {
+    "id": "rp-061",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "flower-functions",
+    "question": "The style and the filament are both thin stalks in a flower. Which statement is correct?",
+    "choices": [
+      "The style holds up the stigma; the filament holds up the anther",
+      "The style holds up the anther; the filament holds up the stigma",
+      "The style and the filament both hold up the anther",
+      "The style and the filament both hold up the stigma"
+    ],
+    "answer": 0,
+    "explanation": "The style is part of the female pistil and supports the stigma. The filament is part of the male stamen and supports the anther."
+  },
+  {
+    "id": "rp-062",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Tom looks closely at a female pine cone. He finds small bumps at the end of each scale. What are these bumps?",
+    "choices": [
+      "Ovules",
+      "Pollen grains",
+      "Anthers",
+      "Stigmas"
+    ],
+    "answer": 0,
+    "explanation": "Female cones contain ovules (eggs), which are the small bumps at the end of each scale. Pollen grains develop on the smaller male cones."
+  },
+  {
+    "id": "rp-063",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "passage": "Near Mia's cabin, a kind of wildflower grows along the bank of a river. Each year, new patches of the same flower appear farther downstream on the riverbank. No new patches appear upstream or away from the water.",
+    "question": "Which explanation fits these observations best?",
+    "choices": [
+      "The river disperses the seeds, and they germinate on the banks downstream",
+      "Wind blows the seeds in every direction away from the parent plants",
+      "Animals carry the seeds in their fur to many different places",
+      "The flowers grow runners that take root only on the downstream side"
+    ],
+    "answer": 0,
+    "explanation": "Waterways such as rivers carry seeds away from the parent plant, but only in the direction the water flows. Wind or animals would spread seeds in many directions, not just downstream."
   }
 ]

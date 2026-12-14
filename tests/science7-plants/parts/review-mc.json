@@ -159,7 +159,7 @@
       "Humus Soil"
     ],
     "answer": 1,
-    "explanation": "In the notes' soil table, loam is the soil that is dark brown or black and absorbs water very well. Sandy soil is light brown, and clay's colour depends on the minerals it contains."
+    "explanation": "In the notes' soil table, loam is the soil that is dark brown or black and absorbs water very well. Humus is the partly decayed organic matter found inside soil, not one of the three soil types (sandy, clay, loam)."
   },
   {
     "id": "rv-011",
@@ -349,6 +349,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "review-mc",
+    "group": "water-up-three",
     "question": "The three processes that allow water to be drawn up a plant stem are:",
     "choices": [
       "Stomata, Osmosis, Transpiration",
@@ -426,7 +427,7 @@
   {
     "id": "rv-027",
     "section": "Reproduction & Life Cycle",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "type": "tf",
     "source": "review-mc",
     "question": "Plant embryos are part of the seed",

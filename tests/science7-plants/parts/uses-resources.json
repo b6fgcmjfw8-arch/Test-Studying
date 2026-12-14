@@ -56,10 +56,10 @@
     "source": "new",
     "question": "What is fibre?",
     "choices": [
-      "Plant tissue from the stem, leaves, seeds or roots",
-      "Oil that is pressed out of plant seeds",
-      "Sugar that a plant stores in its roots",
-      "A gas that leaves give off in sunlight"
+      "Plant tissue from stems, leaves, seeds or roots",
+      "Oil that is pressed out of a plant's seeds",
+      "Sugar that a plant stores deep in its roots",
+      "A gas that leaves give off in the sunlight"
     ],
     "answer": 0,
     "explanation": "Fibre is the tissue of plants from the stem, leaves, seeds or roots. We use it for clothing, paper and shelter."
@@ -247,7 +247,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "question": "Which list contains ONLY crops from the seven major food crops of the world?",
+    "question": "Which list contains ONLY major world food crops?",
     "choices": [
       "Wheat, canola and cocoa",
       "Wheat, rice and potatoes",
@@ -316,7 +316,7 @@
     "choices": [
       "The leaves are dried, ground and boiled in water",
       "The roots are shredded and heated in water",
-      "The seeds are roasted, shelled and crushed",
+      "The seeds are pressed and the oil is dried",
       "The stems are crushed and the juice is dried in the sun"
     ],
     "answer": 1,
@@ -344,7 +344,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "question": "Which fibre plant has smooth, straight fibres from its stem that are two to three times stronger than cotton?",
+    "question": "Which plant has smooth, straight fibres from its stem that are two to three times stronger than cotton?",
     "choices": [
       "Hemp",
       "Flax",
@@ -352,7 +352,8 @@
       "Western red cedar"
     ],
     "answer": 1,
-    "explanation": "Flax fibres come from the stem and are two to three times stronger than cotton. Flax is used for linen and linseed oil."
+    "explanation": "Flax fibres come from the stem and are two to three times stronger than cotton. Flax is used for linen and linseed oil.",
+    "group": "flax-strength"
   },
   {
     "id": "ur-023",
@@ -486,15 +487,15 @@
   {
     "id": "ur-031",
     "section": "Managing Living Resources",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "type": "mc",
     "source": "new",
     "question": "Settlers in the prairie provinces turned nearly all of the grassland into cropland. What did this do to the native plants?",
     "choices": [
       "It destroyed many native plant species",
-      "It added new native species to the prairie",
-      "It made the soil better for native grasses",
-      "It protected native plants from grazing"
+      "It helped native plants spread to new areas",
+      "It had little effect on native plants",
+      "It made the soil better for native grasses"
     ],
     "answer": 0,
     "explanation": "Converting grassland to cropland destroyed the natural vegetation and native plant species that had been there for a thousand years."
@@ -525,11 +526,12 @@
     "choices": [
       "It uses less land area than trees",
       "It can be harvested in one year",
-      "It is easily attacked by insect pests",
-      "It chokes out weeds naturally"
+      "It chokes out weeds naturally",
+      "Its fibres are two to three times stronger than cotton"
     ],
-    "answer": 2,
-    "explanation": "Hemp is not prone to insect pests, so this is NOT true. The other choices are real reasons hemp is good for the environment."
+    "answer": 3,
+    "explanation": "Hemp uses less land than trees, is harvested in a year and chokes out weeds. Being two to three times stronger than cotton describes flax fibres, not hemp.",
+    "group": "flax-strength"
   },
   {
     "id": "ur-034",
@@ -574,9 +576,9 @@
     "question": "Which area is most likely the natural forest, and why?",
     "choices": [
       "Area B, because natural areas have more variety",
+      "Area B, because forests have fewer kinds of animals",
       "Area A, because natural areas have less variety",
-      "Area A, because a forest is only one kind of tree",
-      "Area A, because forests have fewer animals than fields"
+      "Area A, because a forest is only one kind of tree"
     ],
     "answer": 0,
     "explanation": "A natural forest has many kinds of trees, shrubs, smaller plants and animals, so it has a higher diversity than a wheat field. Area B has the most variety.",
@@ -591,13 +593,13 @@
     "group": "forest-replant",
     "question": "A company has just finished logging an area of forest. Which set of steps matches what foresters do next?",
     "choices": [
-      "Pile all the branches up, drop tree seeds from a helicopter, then let every tree grow",
       "Chop and spread the leftover branches, replant by hand, then thin trees that compete",
-      "Burn the whole area, spray herbicide, then plant a wheat crop",
-      "Remove the topsoil, replant with machines, then stop caring for the area"
+      "Chop and spread the leftover branches, replant with machines, then thin trees that compete",
+      "Chop and spread the leftover branches, drop tree seeds from a helicopter, then thin trees that compete",
+      "Burn all the branches in one big pile, replant by hand, then let every tree grow"
     ],
-    "answer": 1,
-    "explanation": "Leftover branches are chopped and spread (some burned in small piles), replanting is always done by hand, and young trees are thinned if too many compete."
+    "answer": 0,
+    "explanation": "Leftover branches are chopped and spread (only small piles are burned), replanting is always done by hand, and young trees are thinned if too many compete. Helicopters drop fertilizer, not seeds."
   },
   {
     "id": "ur-038",
@@ -636,7 +638,7 @@
   {
     "id": "ur-040",
     "section": "Uses of Plants",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "new",
     "question": "Maya's shirt label says \"100% polyester.\" Her friend's shirt label says \"100% cotton.\" Which statement is correct?",
@@ -668,7 +670,7 @@
   {
     "id": "ur-042",
     "section": "Uses of Plants",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "new",
     "question": "When chocolate is made, which step comes right after the cocoa beans are crushed?",
@@ -919,7 +921,7 @@
     "question": "Why are cotton fibres ideal for spinning into thread?",
     "choices": [
       "They have a gradual spiral, so they interlock when twisted",
-      "They are smooth and straight, like the fibres of flax",
+      "They are smooth and straight, so they slide past each other",
       "They come from the stem and are very thick and stiff",
       "They are short and fuzzy, like cotton batting"
     ],
@@ -1008,5 +1010,54 @@
     ],
     "answer": 0,
     "explanation": "Kinnikinick, also called buffalo berry, was used to treat kidney problems. Quinine prevents malaria and spruce tea prevents scurvy."
+  },
+  {
+    "id": "ur-063",
+    "section": "Managing Living Resources",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "About how much are Alberta's crops worth each year?",
+    "choices": [
+      "Almost $3 thousand",
+      "Almost $3 million",
+      "Almost $3 billion",
+      "Almost $3 trillion"
+    ],
+    "answer": 2,
+    "explanation": "Alberta crops are worth almost $3 billion. That is why agriculture is such an important industry in Alberta."
+  },
+  {
+    "id": "ur-064",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Plant fibres are used to meet three human needs. Which three?",
+    "choices": [
+      "Clothing, paper and shelter",
+      "Food, oil and medicine",
+      "Clothing, fuel and sugar",
+      "Paper, medicine and fuel"
+    ],
+    "answer": 0,
+    "explanation": "Fibre is plant tissue from stems, leaves, seeds or roots. People use plant fibres for clothing, paper and shelter."
+  },
+  {
+    "id": "ur-065",
+    "section": "Uses of Plants",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "passage": "<p>A class wants to make posters from a plant fibre that lasts longer than ordinary paper and can be recycled up to seven times.</p>",
+    "question": "Based on the notes, which plant fibre should they choose?",
+    "choices": [
+      "Hemp",
+      "Cotton",
+      "Flax",
+      "Western red cedar"
+    ],
+    "answer": 0,
+    "explanation": "Hemp lasts longer than paper and can be recycled up to seven times. That is one reason hemp is better for the environment."
   }
 ]

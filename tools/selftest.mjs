@@ -3,7 +3,7 @@
 // Run from the repo root:   node tools/selftest.mjs
 // Optionally test against a real bank too:   node tools/selftest.mjs tests/science7-plants/questions.json
 import { readFileSync } from 'node:fs';
-import { selectQuestions, displayedAnswer } from '../js/select.js';
+import { selectQuestions, displayedAnswer, scaleMix } from '../js/select.js';
 
 let failures = 0;
 let checks = 0;
@@ -91,7 +91,9 @@ function simulate(bank, test, runs, seed, label) {
       // Once everything is seen: avoid the previous test, then least-recently seen first.
       if (unseenAvail === 0 && chosen.length) {
         const prev = new Set(prevIds);
-        const notChosen = pool(d).filter((q) => !ids.includes(q.id));
+        // Questions whose `group` is already in this test are skipped on purpose, so leave them out.
+        const takenGroups = new Set(qs.map((q) => q.group).filter(Boolean));
+        const notChosen = pool(d).filter((q) => !ids.includes(q.id) && !(q.group && takenGroups.has(q.group)));
         const nonPrevLeft = notChosen.filter((q) => !prev.has(q.id)).length;
         const chosenPrev = chosen.filter((q) => prev.has(q.id)).length;
         if (chosenPrev > 0) ok(nonPrevLeft === 0, `run ${run}: reused ${chosenPrev} ${d} question(s) from previous test although others were available`);
@@ -166,6 +168,16 @@ console.log('\nEdge cases');
   ok(selectQuestions(bank, { count: 10, mix: { easy: 2, medium: 2, hard: 2 }, rng: rngFrom(7) }).length === 10, 'mix < count: topped up to 10');
   ok(selectQuestions(bank, { count: 10, mix: { easy: 9, medium: 9, hard: 9 }, rng: rngFrom(8) }).length === 10, 'mix > count: capped at 10');
   ok(selectQuestions([], { count: 10 }).length === 0, 'empty bank: empty test');
+  // A mix bigger than the count is scaled down in proportion, so every difficulty still appears.
+  const byId = new Map(bank.map((q) => [q.id, q]));
+  for (let run = 0; run < 20; run++) {
+    const its = selectQuestions(bank, { count: 10, mix: { easy: 5, medium: 5, hard: 5 }, rng: rngFrom(300 + run) });
+    const c = { easy: 0, medium: 0, hard: 0 };
+    its.forEach((x) => c[byId.get(x.id).difficulty]++);
+    ok(its.length === 10 && c.easy >= 3 && c.medium >= 3 && c.hard >= 3, `mix 5/5/5 of 10: got ${JSON.stringify(c)}`);
+  }
+  ok(JSON.stringify(scaleMix({ easy: 5, medium: 5, hard: 5 }, 10)) === '{"easy":4,"medium":3,"hard":3}', 'scaleMix 5/5/5 -> 4/3/3');
+  ok(JSON.stringify(scaleMix({ easy: 3, medium: 4, hard: 3 }, 10)) === '{"easy":3,"medium":4,"hard":3}', 'scaleMix keeps an exact mix');
   console.log('  missing / odd mix, empty bank ...... ok');
 }
 {

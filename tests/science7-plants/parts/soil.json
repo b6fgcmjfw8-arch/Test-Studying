@@ -180,7 +180,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
-    "question": "A white crusty ring of salt around a pond is a sign of which soil problem?",
+    "question": "A white crusty ring around a pond is a sign of which soil problem?",
     "choices": [
       "Erosion",
       "Salinization",
@@ -393,7 +393,8 @@
       "Magnesium"
     ],
     "answer": 1,
-    "explanation": "Potassium (potash) is used by plants for flower colour and size. It also helps strengthen the plant."
+    "explanation": "Potassium (potash) is used by plants for flower colour and size. It also helps strengthen the plant.",
+    "group": "potassium"
   },
   {
     "id": "so-026",
@@ -955,7 +956,7 @@
     "group": "irrigation-drawback",
     "question": "Irrigation lets farmers grow crops in dry areas. What is one drawback of irrigation?",
     "choices": [
-      "It can saturate the soil and cause alkali to form.",
+      "It can saturate the soil with water.",
       "It can make the soil particles too fine.",
       "It can kill insects that pollinate crops.",
       "It can increase competition from weeds."
@@ -986,15 +987,31 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
-    "group": "soil-saving-practices",
-    "question": "Which practice helps save soil from erosion?",
+    "group": "potassium",
+    "question": "Potassium (potash) helps with flower colour and size. What else does it do for a plant?",
     "choices": [
-      "Modifying waterways",
-      "Regular summer fallow",
-      "Clearing the land",
-      "Ploughing too often"
+      "It helps strengthen the plant.",
+      "It makes the leaves greener.",
+      "It helps the fruit develop.",
+      "It helps the seeds sprout."
     ],
     "answer": 0,
-    "explanation": "Modifying waterways is one way farmers save soil, along with shelterbelts, zero tillage and crop rotation. Summer fallow, clearing land and too much ploughing can lead to erosion."
+    "explanation": "Potassium is used for flower colour and size, and it also helps strengthen the plant. Greener leaves come from nitrogen, and fruit development comes from phosphorus."
+  },
+  {
+    "id": "so-063",
+    "section": "Soil Practices",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Farmers in grassland areas often need to irrigate their crops. Why?",
+    "choices": [
+      "Moisture evaporates quickly there.",
+      "The soil there is mostly clay.",
+      "The soil there has no humus.",
+      "The winds there are very strong."
+    ],
+    "answer": 0,
+    "explanation": "Irrigation makes sure moisture gets into the soil so crops can grow. In grassland areas the moisture evaporates quickly, so crops can run short of water."
   }
 ]

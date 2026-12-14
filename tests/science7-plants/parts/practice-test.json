@@ -283,7 +283,7 @@
   {
     "id": "pt-018",
     "section": "Sustainability",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "type": "mc",
     "source": "practice-test",
     "question": "One of the keys to making living resources sustainable is to",
@@ -396,10 +396,11 @@
   },
   {
     "id": "pt-025",
-    "section": "Selective Breeding",
+    "section": "Sustainability",
     "difficulty": "hard",
     "type": "mc",
     "source": "practice-test",
+    "group": "canola-superweed",
     "passage": "<p>In western Canada, canola is grown. The yellow flowers produce pods containing tiny round seeds. Each seed contains about 40% oil which is valued because of its health benefits. Through genetic engineering, canola plants can be protected against insect damage and some herbicides. There is some concern that canola plants might cross-pollinate with wild mustard and produce a “super weed.” A super weed might not be easily controlled.</p>",
     "question": "From the above you can infer that experts are concerned about",
     "choices": [
@@ -453,6 +454,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "practice-test",
+    "group": "env-management",
     "question": "Environmental management is",
     "choices": [
       "balancing the needs of humans with the needs of the environment.",
@@ -482,7 +484,7 @@
   {
     "id": "pt-030",
     "section": "Sustainability",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "practice-test",
     "question": "A social benefit of good environmental management is",

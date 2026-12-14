@@ -53,6 +53,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "seed-plants",
     "question": "What two things are found inside a seed?",
     "choices": [
       "An embryo and a food supply",
@@ -85,6 +86,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "transpiration",
     "question": "What is the loss of water from a plant through evaporation called?",
     "choices": [
       "Transpiration",
@@ -101,7 +103,8 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
-    "question": "In photosynthesis, leaves use carbon dioxide and water to make sugar. Which gas do they give off?",
+    "group": "photosynthesis-oxygen",
+    "question": "During photosynthesis, which gas do leaves give off?",
     "choices": [
       "Oxygen",
       "Nitrogen",
@@ -196,6 +199,7 @@
     "difficulty": "easy",
     "type": "tf",
     "source": "new",
+    "group": "respiration-oxygen",
     "question": "True or false: Cellular respiration releases oxygen into the air.",
     "choices": [
       "True",
@@ -227,6 +231,7 @@
     "difficulty": "medium",
     "type": "tf",
     "source": "new",
+    "group": "osmosis-diffusion",
     "question": "True or false: Osmosis is the movement of any particles from high to low concentration.",
     "choices": [
       "True",
@@ -242,6 +247,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "transpiration",
     "question": "Ava ties a clear plastic bag around some leaves on a plant. The next day, there are water drops inside the bag. Which process caused this?",
     "choices": [
       "Transpiration",
@@ -274,6 +280,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "respiration-oxygen",
     "question": "A plant lets oxygen into its cells and releases carbon dioxide. What is this gas exchange process called?",
     "choices": [
       "Cellular respiration",
@@ -290,6 +297,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "word-equations",
     "question": "Which is the word equation for cellular respiration?",
     "choices": [
       "Sugar + Oxygen → Carbon Dioxide + Water + Energy",
@@ -386,6 +394,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "osmosis-diffusion",
     "question": "Fertilizer particles in the soil are crowded where the farmer spread them. Slowly they spread out to where there are fewer particles. What is this movement called?",
     "choices": [
       "Diffusion",
@@ -418,15 +427,15 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "question": "Water moves up the stem through which tissue?",
+    "question": "Water moves up the stem through which part of the plant?",
     "choices": [
       "Xylem",
       "Phloem",
-      "Chlorophyll",
-      "Stoma"
+      "Root hairs",
+      "Guard cells"
     ],
     "answer": 0,
-    "explanation": "Water travels from the roots to the top of the plant through the xylem tissue in the stem."
+    "explanation": "The notes say water moves up the stem through the xylem tissue. Root hairs soak up water in the roots, and guard cells are in the leaves."
   },
   {
     "id": "sp-028",
@@ -450,6 +459,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "water-up-three",
     "question": "Water is moved from the roots to the top of a plant by three processes working together. Which of these is NOT one of them?",
     "choices": [
       "Photosynthesis",
@@ -466,16 +476,17 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
-    "passage": "<table><tr><th>Process</th><th>Uses</th><th>Gives off</th></tr><tr><td>Photosynthesis</td><td>carbon dioxide, water and the sun's energy</td><td>sugar and oxygen</td></tr><tr><td>Cellular respiration</td><td>sugar and oxygen</td><td>________</td></tr></table>",
-    "question": "What belongs in the blank in the table?",
+    "group": "word-equations",
+    "passage": "<table><tr><th>Process</th><th>Uses</th><th>Makes</th></tr><tr><td>Photosynthesis</td><td>carbon dioxide, water and the sun's energy</td><td><b>A</b> ________</td></tr><tr><td>Cellular respiration</td><td>sugar and oxygen</td><td><b>B</b> ________</td></tr></table>",
+    "question": "Which choice correctly fills in blanks A and B?",
     "choices": [
-      "Carbon dioxide, water and energy",
-      "Oxygen, water and energy",
-      "Sugar and oxygen",
-      "Chlorophyll and sunlight"
+      "A: sugar and oxygen; B: carbon dioxide, water and energy",
+      "A: carbon dioxide, water and energy; B: sugar and oxygen",
+      "A: sugar and oxygen; B: oxygen, water and energy",
+      "A: sugar and water; B: carbon dioxide, water and energy"
     ],
     "answer": 0,
-    "explanation": "The word equation for cellular respiration is Sugar + Oxygen → Carbon Dioxide + Water + Energy."
+    "explanation": "Photosynthesis makes sugar and gives off oxygen. Cellular respiration uses that sugar and oxygen and releases carbon dioxide, water and energy."
   },
   {
     "id": "sp-031",
@@ -533,6 +544,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "transpiration",
     "question": "On a hot, windy day, a plant loses a lot of water from its leaves. Which process is this, and where does the water leave?",
     "choices": [
       "Transpiration, through the stomata",
@@ -549,6 +561,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "osmosis-membrane",
     "passage": "Jordan made three flash cards:<br><b>Card 1:</b> Water particles are attracted to each other and to the sides of tiny tubes.<br><b>Card 2:</b> Particles move from an area of high concentration to an area of low concentration.<br><b>Card 3:</b> Water diffuses through a differentially permeable membrane.",
     "question": "Which answer names Jordan's three flash cards in order (1, 2, 3)?",
     "choices": [
@@ -582,6 +595,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "seed-plants",
     "question": "A bean seed is planted and starts to grow. Before its first leaves open, where does the young plant get its food?",
     "choices": [
       "From the food supply stored in the seed",
@@ -598,10 +612,11 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "respiration-oxygen",
     "question": "Sam says, \"Plants only take in carbon dioxide. They never need oxygen.\" Which fact shows Sam is wrong?",
     "choices": [
       "Cellular respiration lets oxygen into the cells",
-      "Photosynthesis gives off oxygen into the air",
+      "Leaves take in carbon dioxide for photosynthesis",
       "Transpiration lets water vapour out of the leaves",
       "Chlorophyll traps energy from the sun"
     ],
@@ -646,6 +661,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "word-equations",
     "question": "Which two things do leaves use in photosynthesis to make sugar?",
     "choices": [
       "Carbon dioxide and water",
@@ -702,5 +718,38 @@
     ],
     "answer": 0,
     "explanation": "The notes say the sun's energy is trapped in the leaves and changed into a kind of chemical energy. The plant uses it in photosynthesis to make sugar."
+  },
+  {
+    "id": "sp-045",
+    "section": "Plant Processes",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "osmosis-membrane",
+    "question": "During osmosis, only some particles can pass through a barrier. What is this barrier called?",
+    "choices": [
+      "A differentially permeable membrane",
+      "A pair of guard cells",
+      "A tube of xylem tissue",
+      "A layer of chlorophyll"
+    ],
+    "answer": 0,
+    "explanation": "The barrier in osmosis is a differentially permeable membrane. It lets only some particles, like water, pass through."
+  },
+  {
+    "id": "sp-046",
+    "section": "Plant Structures",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Most stems grow above the ground. How does this help the plant?",
+    "choices": [
+      "It holds the leaves up so they get enough light",
+      "It lets the stem soak up water from the rain",
+      "It keeps the roots warm and out of the wind",
+      "It lets the stem make most of the plant's food"
+    ],
+    "answer": 0,
+    "explanation": "One job of the stem is to support the leaves so they get enough light. Growing above the ground holds the leaves up toward the sun."
   }
 ]

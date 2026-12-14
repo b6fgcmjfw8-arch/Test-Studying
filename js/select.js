@@ -58,7 +58,7 @@ export function selectQuestions(bank, opts = {}) {
   const pool = [...byId.values()];
 
   const count = Math.max(0, Math.min(opts.count || 10, pool.length));
-  const mix = opts.mix || {};
+  const mix = scaleMix(opts.mix || {}, opts.count || 10);
   const picked = [];
   const used = new Set();
   // Questions sharing a `group` (e.g. two questions on the same data table) give each
@@ -98,6 +98,32 @@ export function selectQuestions(bank, opts = {}) {
     const idx = q.choices.map((_, i) => i);
     return { id: q.id, order: q.shuffle === false ? idx : shuffle(idx, rng) };
   });
+}
+
+/**
+ * If a test's mix adds up to MORE than the questions per test (e.g. 5/5/5 for 10), scale it down in
+ * proportion (largest remainders first) so every difficulty still gets its share — otherwise the last
+ * difficulty would never be picked. A mix that adds up to the count or less is returned unchanged.
+ */
+export function scaleMix(mix, count) {
+  const want = {};
+  for (const d of DIFFICULTIES) want[d] = Math.max(0, Math.floor(Number(mix && mix[d]) || 0));
+  const total = DIFFICULTIES.reduce((s, d) => s + want[d], 0);
+  if (total <= count || count <= 0) return want;
+  const exact = DIFFICULTIES.map((d) => ({ d, x: (want[d] * count) / total }));
+  const out = {};
+  exact.forEach((e) => (out[e.d] = Math.floor(e.x)));
+  let left = count - DIFFICULTIES.reduce((s, d) => s + out[d], 0);
+  exact
+    .slice()
+    .sort((a, b) => (b.x - Math.floor(b.x)) - (a.x - Math.floor(a.x)))
+    .forEach((e) => {
+      if (left > 0) {
+        out[e.d]++;
+        left--;
+      }
+    });
+  return out;
 }
 
 /** Index (in display order) of the correct answer for an item. */

@@ -37,6 +37,46 @@ export function formatDate(ms) {
   const d = new Date(ms);
   return d.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
 }
+/** "Today · 10:55 PM", "Yesterday · 9:02 AM", otherwise "Mon, Dec 14 · 4:10 PM" (year added if not this year). */
+export function formatRelative(ms, now = Date.now()) {
+  const d = new Date(ms);
+  const time = d.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' });
+  const day = (x) => new Date(x).setHours(0, 0, 0, 0);
+  const diff = Math.round((day(now) - day(ms)) / 86400000);
+  if (diff === 0) return `Today · ${time}`;
+  if (diff === 1) return `Yesterday · ${time}`;
+  const opts = { weekday: 'short', month: 'short', day: 'numeric' };
+  if (d.getFullYear() !== new Date(now).getFullYear()) opts.year = 'numeric';
+  return `${d.toLocaleDateString(undefined, opts)} · ${time}`;
+}
+
+/** Short date for chart labels, e.g. "Dec 14". */
+export const shortDate = (ms) => new Date(ms).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+
+/**
+ * How a question's answer choices should be shown:
+ *   'letters' – every choice is a diagram label such as "B" (no extra A/B/C/D badge, or the two clash)
+ *   'tf'      – True / False
+ *   'mc'      – normal multiple choice with A/B/C/D badges
+ */
+export function choiceKind(q) {
+  const cs = (q && Array.isArray(q.choices) ? q.choices : []).map((c) => plain(c));
+  if (cs.length && cs.every((c) => /^[A-H]$/.test(c))) return 'letters';
+  if (cs.length === 2 && cs.every((c) => /^(true|false)$/i.test(c))) return 'tf';
+  return 'mc';
+}
+
+/**
+ * HTML label for a choice as she saw it: "B. Osmosis" for normal questions, just "E" or "False"
+ * for diagram-letter and True/False questions. `orig` is the ORIGINAL choice index.
+ */
+export function answerLabel(q, order, orig) {
+  const k = order.indexOf(orig);
+  if (k < 0 || orig == null || q.choices[orig] == null) return '—';
+  const text = inlineHtml(q.choices[orig]);
+  return choiceKind(q) === 'mc' ? `${LETTERS[k]}. ${text}` : text;
+}
+
 export function formatDateTime(ms) {
   const d = new Date(ms);
   return (

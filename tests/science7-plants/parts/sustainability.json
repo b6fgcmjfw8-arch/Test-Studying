@@ -5,12 +5,13 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "yield-useful-part",
     "question": "What is yield?",
     "choices": [
       "The number of seeds planted in a field",
       "The amount of useful plant part per plant",
       "The amount of water a plant needs",
-      "The height a plant reaches when grown"
+      "The height a plant reaches when fully grown"
     ],
     "answer": 1,
     "explanation": "Yield is the amount of useful plant part per plant, such as the grain on a wheat plant."
@@ -21,6 +22,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "yield-methods",
     "question": "What is the name for growing plants without soil, in a water solution?",
     "choices": [
       "Irrigation",
@@ -37,6 +39,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "greenhouse",
     "question": "A greenhouse is an example of",
     "choices": [
       "an artificial environment",
@@ -68,12 +71,13 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "yield-methods",
     "question": "How does spraying a herbicide on a wheat field help increase the yield of the wheat?",
     "choices": [
       "It kills insects that eat the wheat",
       "It adds nutrients that the wheat needs",
       "It removes plants that compete with the wheat",
-      "It keeps the wheat field warmer at night"
+      "It keeps the wheat field warmer on cold nights"
     ],
     "answer": 2,
     "explanation": "Herbicides get rid of unwanted plants, so the crop has less competition for water, nutrients, light and space."
@@ -84,6 +88,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "chemical-controls",
     "question": "Pesticides that kill selected insects are also called",
     "choices": [
       "insecticides",
@@ -100,6 +105,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "greenhouse",
     "question": "A grower in Alberta wants to grow tomatoes in January. Which technology would help the most?",
     "choices": [
       "Summer fallow",
@@ -113,9 +119,10 @@
   {
     "id": "su-008",
     "section": "Yield & Technology",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "yield-methods",
     "passage": "<p>Four students each describe a way to increase yield:</p><ul><li><b>Ana:</b> Get rid of the weeds growing in the crop.</li><li><b>Ben:</b> Grow lettuce with its roots in a water solution instead of soil.</li><li><b>Cara:</b> Get rid of the insects eating the leaves.</li><li><b>Dev:</b> Add nutrients to the soil before planting.</li></ul>",
     "question": "Which student is describing a herbicide, and which is describing a pesticide?",
     "choices": [
@@ -168,6 +175,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "species-variety-trait",
     "question": "What is a variety?",
     "choices": [
       "A group of different species living together",
@@ -200,6 +208,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "breeding-vs-ge",
     "question": "What is selective breeding?",
     "choices": [
       "Having plants with wanted traits reproduce",
@@ -219,8 +228,8 @@
     "question": "What is a hybrid?",
     "choices": [
       "A pest brought in from another country",
-      "A plant grown without any soil",
-      "The offspring of parents with different traits",
+      "A plant grown in water without any soil",
+      "Offspring of parents with different traits",
       "A chemical that kills fungus on plants"
     ],
     "answer": 2,
@@ -264,6 +273,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "breeding-vs-ge",
     "question": "How is genetic engineering different from selective breeding?",
     "choices": [
       "Genetic engineering chooses which plants reproduce; selective breeding changes genes inside a cell",
@@ -280,6 +290,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "breeding-vs-ge",
     "question": "Which word is another name for genetic modification?",
     "choices": [
       "Bioaccumulation",
@@ -296,6 +307,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "canola-superweed",
     "question": "Why are some people worried that canola could create 'super weeds'?",
     "choices": [
       "Canola seeds are carried far by the wind",
@@ -344,6 +356,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "species-variety-trait",
     "passage": "<p>All apple trees belong to one species. Honeycrisp is one kind of apple. Honeycrisp apples are crisp and juicy.</p>",
     "question": "Read the passage. Which choice matches each term correctly?",
     "choices": [
@@ -361,11 +374,12 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "pest-definition",
     "question": "What is a pest?",
     "choices": [
       "Any organism that helps a plant make seeds",
       "Any organism that causes plants to produce less",
-      "Any plant that grows in a natural ecosystem",
+      "Any plant that grows wild in a natural ecosystem",
       "Any insect that lives in the soil"
     ],
     "answer": 1,
@@ -377,6 +391,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "pest-kinds",
     "question": "Weeds are called 'thieves' because they steal",
     "choices": [
       "moisture, nutrients, light and space",
@@ -393,6 +408,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "dandelion-salad",
     "question": "Dandelions were first brought to North America from Europe to be used as",
     "choices": [
       "a medicine",
@@ -409,6 +425,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "biocontrol",
     "question": "Using a pest's natural predators to keep its numbers down is called",
     "choices": [
       "chemical control",
@@ -425,6 +442,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "dandelion-features",
     "question": "Which dandelion feature helps it escape being cut by a lawn mower?",
     "choices": [
       "Its long taproot",
@@ -443,10 +461,10 @@
     "source": "new",
     "question": "What did the European bark-boring beetle bring with it to North America?",
     "choices": [
-      "A weed called quack grass",
+      "A weed pest called quack grass",
       "A fungus called Dutch elm disease",
-      "An insect called the aphid",
-      "A weed called thistle"
+      "An insect pest called the aphid",
+      "A weed pest called chickweed"
     ],
     "answer": 1,
     "explanation": "The beetle came in a shipment of logs and brought the fungus that causes Dutch elm disease, which killed most native elm trees."
@@ -457,6 +475,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "chemical-controls",
     "question": "A farmer sees a disease spreading on the leaves of his wheat. Which chemical should he use?",
     "choices": [
       "A herbicide",
@@ -473,6 +492,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "biocontrol",
     "question": "Using a natural predator to control a pest works well only if",
     "choices": [
       "the predator has its own predators",
@@ -489,6 +509,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "bioaccumulation",
     "question": "What is bioaccumulation?",
     "choices": [
       "Pests slowly becoming able to survive a chemical",
@@ -505,6 +526,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "long-term-chem",
     "question": "A farmer sprays the same insecticide every year. After several years, it no longer kills many of the insects. Which problem is this?",
     "choices": [
       "Bioaccumulation",
@@ -537,6 +559,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "bioaccumulation",
     "passage": "<p>A field is sprayed with a pesticide.</p><p>Plants → insects → frogs → hawks</p>",
     "question": "In this food chain, which organism would be harmed the MOST by bioaccumulation?",
     "choices": [
@@ -555,6 +578,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "non-target",
     "passage": "<p>A pesticide was sprayed on a crop to kill insects. Rain washed some of it off the plants into the soil. The chemical does not break down easily. Earthworms living in the soil began to die.</p>",
     "question": "Which TWO problems with pesticides does this story show?",
     "choices": [
@@ -591,9 +615,9 @@
     "question": "Quack grass, thistles and chickweed became serious weed problems in Canada. Why did they become such a problem?",
     "choices": [
       "They were bred to resist the herbicides farmers use",
-      "They came from other countries with no natural predators",
+      "They came from other countries and had no predators here",
       "They were planted on purpose as crops every year",
-      "They need much more fertilizer than other plants"
+      "They need much more fertilizer than most other crop plants"
     ],
     "answer": 1,
     "explanation": "These are exotic pests. They were brought in from other countries and had no natural predators or controls here, so they spread."
@@ -604,6 +628,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "organic-chem",
     "question": "How do organic farmers add nutrients to their soil?",
     "choices": [
       "With chemical fertilizer",
@@ -620,6 +645,7 @@
     "difficulty": "easy",
     "type": "tf",
     "source": "new",
+    "group": "organic-chem",
     "question": "Organic food is grown using chemical fertilizers and chemical pesticides.",
     "choices": [
       "True",
@@ -652,8 +678,8 @@
     "source": "new",
     "question": "How does monoculture affect biodiversity?",
     "choices": [
-      "It raises biodiversity because there are more plants",
-      "It lowers biodiversity because only one habitat is available",
+      "It raises biodiversity because many more plants grow there",
+      "It lowers biodiversity because there is only one habitat",
       "It raises biodiversity because pests have more food",
       "It does not change biodiversity at all"
     ],
@@ -666,6 +692,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "rotation-monoculture",
     "question": "Why might a farmer choose to grow a monoculture?",
     "choices": [
       "It makes harvesting easier and lowers costs",
@@ -682,6 +709,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "rotation-monoculture",
     "question": "Which is a benefit of crop rotation?",
     "choices": [
       "It gives pests a large supply of their favourite food",
@@ -698,6 +726,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "forestry-roads",
     "question": "A company builds new roads into a forest. How might these roads affect wildlife?",
     "choices": [
       "They give animals more places to hide from predators",
@@ -730,6 +759,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "consequence-types",
     "passage": "<p>A farmer switches to a new practice. Here is what happens:</p><p>1. Less pollution goes into a nearby river.<br>2. The farm's yield goes up.<br>3. The food is healthier for the people who eat it.</p>",
     "question": "Which list correctly labels the three consequences in order?",
     "choices": [
@@ -747,6 +777,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "fewer-chemicals",
     "question": "A farmer wants to use fewer chemicals on her farm. Which plan would help the most?",
     "choices": [
       "Use good seeds, clean equipment and plant one crop everywhere",
@@ -763,6 +794,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "dandelion-salad",
     "question": "Which is the best example of an unintended consequence?",
     "choices": [
       "Dandelions were brought in for salads, and they spread everywhere",
@@ -779,6 +811,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "pest-kinds",
     "question": "Which kind of pest causes infections that can destroy all or part of a plant?",
     "choices": [
       "Fungi",
@@ -795,6 +828,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "pest-kinds",
     "question": "Insect pests are called consumers because they",
     "choices": [
       "eat some or all of the plant",
@@ -811,6 +845,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "pest-definition",
     "question": "A pest is an organism that makes plants produce less. Which of these is NOT a pest?",
     "choices": [
       "Aphids eating the leaves of a crop",
@@ -827,6 +862,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "dandelion-features",
     "question": "How do a dandelion's broad leaves help it succeed as a weed?",
     "choices": [
       "They shade other plants close by",
@@ -909,6 +945,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "non-target",
     "question": "A farmer sprays a pesticide to kill aphids. Ladybird beetles in the field are also killed by the spray. Which problem is this?",
     "choices": [
       "Harming non-target organisms",
@@ -941,6 +978,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "organic-chem",
     "question": "Which list gives ONLY pest controls that an organic farmer would use?",
     "choices": [
       "Crop rotation, mulching and companion planting",
@@ -976,7 +1014,7 @@
     "question": "More people start hiking and camping in a forest. How might this affect some wildlife?",
     "choices": [
       "Animals move away to avoid the noise and people",
-      "The forest gains new habitat for the animals",
+      "The forest gains lots of new habitat for the animals",
       "Animals stop needing to migrate each year",
       "Predators find it much harder to catch prey"
     ],
@@ -989,6 +1027,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "env-management",
     "question": "A town wants land for new farms but also wants to protect the animals living there. Trying to meet both needs is called",
     "choices": [
       "environmental management",
@@ -1021,6 +1060,7 @@
     "difficulty": "easy",
     "type": "tf",
     "source": "new",
+    "group": "fewer-chemicals",
     "question": "Cleaning farm equipment can help reduce the need for chemicals.",
     "choices": [
       "True",
@@ -1036,6 +1076,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "rotation-monoculture",
     "question": "Which of these is NOT a benefit of crop rotation?",
     "choices": [
       "It improves soil structure",
@@ -1052,6 +1093,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "rotation-monoculture",
     "question": "For ten years a farmer has planted only wheat in one field. Now insect pests are increasing and the soil is low in nutrients. Which change would help with BOTH problems?",
     "choices": [
       "Planting a different crop each year",
@@ -1068,12 +1110,13 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "forestry-roads",
     "question": "A company builds roads into a forest so it can harvest trees. Which result was most likely NOT planned?",
     "choices": [
       "Predators catch prey more easily in the open",
       "Trucks can carry the logs out of the forest",
       "Workers can reach the trees they will cut",
-      "Crews can drive in to replant trees"
+      "Machines can be brought into the forest"
     ],
     "answer": 0,
     "explanation": "Roads are built to bring in people and equipment. Making it easier for predators to catch prey in the open is an unintended consequence."
@@ -1100,10 +1143,11 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "species-variety-trait",
     "question": "Which statement best describes a trait?",
     "choices": [
       "A special characteristic that sets one variety apart",
-      "A group of organisms that can reproduce together",
+      "A group of organisms that are able to reproduce together",
       "A smaller group of plants within one species",
       "The offspring of two parents that are different"
     ],
@@ -1116,6 +1160,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "breeding-vs-ge",
     "question": "In genetic modification, genes from one plant are combined with genes from another plant. What is the result?",
     "choices": [
       "A new plant with characteristics from both plants",
@@ -1132,6 +1177,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "consequence-types",
     "question": "A new farm practice causes more pollution in a nearby stream. What kind of consequence is this?",
     "choices": [
       "Environmental",
@@ -1163,6 +1209,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "dandelion-features",
     "question": "Which list describes features that help dandelions succeed as weeds?",
     "choices": [
       "Long taproot, broad leaves, seeds carried by wind",
@@ -1179,6 +1226,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "rotation-monoculture",
     "question": "Crop rotation helps the environment. How can it also help the farmer's business?",
     "choices": [
       "It can raise yield by as much as 15%",
@@ -1195,6 +1243,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "species-variety-trait",
     "question": "A species is a group of organisms with similar traits that can",
     "choices": [
       "reproduce with each other",
@@ -1204,5 +1253,90 @@
     ],
     "answer": 0,
     "explanation": "Members of a species have similar traits and can reproduce with each other. A variety is a smaller group within a species."
+  },
+  {
+    "id": "su-076",
+    "section": "Selective Breeding",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "canola-superweed",
+    "question": "Thanks to selective breeding, canola crops are now more resistant to",
+    "choices": [
+      "diseases, drought and certain chemicals",
+      "frost, flooding and strong winds",
+      "salty soil, shade and hail",
+      "flooding, frost and soil erosion"
+    ],
+    "answer": 0,
+    "explanation": "Canola was bred from rapeseed. Canola crops are now more resistant to diseases, drought and even certain chemicals."
+  },
+  {
+    "id": "su-077",
+    "section": "Sustainability",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "consequence-types",
+    "question": "A farm starts a new practice, and some workers lose their jobs. Which TWO kinds of consequence is this?",
+    "choices": [
+      "Economic and social",
+      "Environmental and economic",
+      "Environmental and social",
+      "Environmental only"
+    ],
+    "answer": 0,
+    "explanation": "Jobs lost or created are both an economic consequence (money) and a social consequence (people). Environmental consequences are about pollution."
+  },
+  {
+    "id": "su-078",
+    "section": "Sustainability",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "rotation-monoculture",
+    "question": "Crop rotation helps people as well as the soil. Which is one way it helps people?",
+    "choices": [
+      "It keeps the farm a safe place to work",
+      "It lets workers harvest one crop everywhere",
+      "It lets workers spray more pesticide",
+      "It means the farm never needs new seeds"
+    ],
+    "answer": 0,
+    "explanation": "The notes say crop rotation maintains a secure (safe) work environment for the grower and the workers."
+  },
+  {
+    "id": "su-079",
+    "section": "Sustainability",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "fewer-chemicals",
+    "question": "Sam cuts the weeds along the fence between his farm and his neighbour's, before their seeds are ripe. How does this help Sam?",
+    "choices": [
+      "He will need fewer chemicals on his crop",
+      "It adds nutrients to the soil in his field",
+      "It increases biodiversity on his farm",
+      "It helps his crop plants get pollinated"
+    ],
+    "answer": 0,
+    "explanation": "Cutting weeds along property lines and removing weeds before their seeds mature stop weeds from spreading. This lowers the need for chemicals."
+  },
+  {
+    "id": "su-080",
+    "section": "Pests & Pest Control",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "long-term-chem",
+    "question": "Which list gives problems that can happen after using herbicides and pesticides for many years?",
+    "choices": [
+      "Resistance, loss of species and pollution",
+      "Resistance, more pollinators and pollution",
+      "More biodiversity, loss of species and pollution",
+      "Resistance, loss of species and richer soil"
+    ],
+    "answer": 0,
+    "explanation": "Long-term use of these chemicals can make pests resistant, kill off helpful species and pollute the soil and water."
   }
 ]
