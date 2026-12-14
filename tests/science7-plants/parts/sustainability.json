@@ -41,8 +41,8 @@
     "choices": [
       "an artificial environment",
       "a natural ecosystem",
-      "a biological control",
-      "a monoculture"
+      "a biological pest control",
+      "a monoculture field"
     ],
     "answer": 0,
     "explanation": "In a greenhouse, people control the growing conditions, so it is an artificial environment."
@@ -72,7 +72,7 @@
     "choices": [
       "It kills insects that eat the wheat",
       "It adds nutrients that the wheat needs",
-      "It removes other plants that compete with the wheat",
+      "It removes plants that compete with the wheat",
       "It keeps the wheat field warmer at night"
     ],
     "answer": 2,
@@ -104,8 +104,8 @@
     "choices": [
       "Summer fallow",
       "Crop rotation",
-      "Biological control",
-      "A greenhouse"
+      "Irrigation",
+      "Greenhouse"
     ],
     "answer": 3,
     "explanation": "A greenhouse is an artificial environment where temperature, light and nutrients can be controlled, even in winter."
@@ -202,7 +202,7 @@
     "source": "new",
     "question": "What is selective breeding?",
     "choices": [
-      "Choosing plants with certain characteristics and having them reproduce",
+      "Having plants with wanted traits reproduce",
       "Growing plants without soil in a water solution",
       "Planting a different crop in a field each year",
       "Using a pest's natural predators to control it"
@@ -330,10 +330,10 @@
     "source": "new",
     "question": "Which of these is NOT a trait that plant breeders usually try to develop?",
     "choices": [
-      "Resisting disease",
-      "Producing more food",
-      "Growing in colder climates",
-      "Spreading quickly into nearby fields"
+      "Resisting diseases and insects",
+      "Producing more food per plant",
+      "Growing well in colder climates",
+      "Spreading into nearby fields"
     ],
     "answer": 3,
     "explanation": "Breeders want traits like disease resistance, higher yield and hardiness. A plant that spreads into other fields would act like a weed."
@@ -493,7 +493,7 @@
     "choices": [
       "Pests slowly becoming able to survive a chemical",
       "Chemicals left behind in the soil and water",
-      "Chemicals building up in organisms as they move up the food chain",
+      "Chemicals building up as they move up the food chain",
       "Pesticides killing helpful organisms by mistake"
     ],
     "answer": 2,
@@ -585,7 +585,7 @@
   {
     "id": "su-037",
     "section": "Pests & Pest Control",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "new",
     "question": "Quack grass, thistles and chickweed became serious weed problems in Canada. Why did they become such a problem?",
@@ -749,13 +749,13 @@
     "source": "new",
     "question": "A farmer wants to use fewer chemicals on her farm. Which plan would help the most?",
     "choices": [
-      "Plant one crop everywhere and spray weeds after they make seeds",
+      "Use good seeds, clean equipment and plant one crop everywhere",
       "Use good seeds, clean equipment and plant a variety of crops",
-      "Skip cleaning equipment and plant the same crop every year",
-      "Let weeds grow along property lines and use cheap seeds"
+      "Use good seeds, plant a variety of crops and let weeds go to seed",
+      "Clean equipment, plant a variety of crops and leave weeds on property lines"
     ],
     "answer": 1,
-    "explanation": "Good seeds, clean equipment and a variety of crops (not a monoculture) all reduce the need for chemicals."
+    "explanation": "Good seeds, clean equipment and a variety of crops all reduce the need for chemicals. Planting one crop everywhere, letting weeds make seeds, or leaving weeds along property lines all raise the need for chemicals."
   },
   {
     "id": "su-048",
@@ -977,8 +977,8 @@
     "choices": [
       "Animals move away to avoid the noise and people",
       "The forest gains new habitat for the animals",
-      "Animals no longer need to migrate",
-      "Predators find it harder to catch prey"
+      "Animals stop needing to migrate each year",
+      "Predators find it much harder to catch prey"
     ],
     "answer": 0,
     "explanation": "People using a forest for fun can disturb wildlife. Some animals move away to avoid the noise and the people."
@@ -1060,7 +1060,7 @@
       "Leaving the field in summer fallow"
     ],
     "answer": 0,
-    "explanation": "Crop rotation breaks the insect and disease cycle and stops nutrients in the soil from running out. Fertilizer or insecticide would only help one problem."
+    "explanation": "Crop rotation breaks the insect and disease cycle and stops nutrients in the soil from running out. Fertilizer or insecticide helps only one problem, and summer fallow controls pests but damages the soil."
   },
   {
     "id": "su-067",
@@ -1104,8 +1104,8 @@
     "choices": [
       "A special characteristic that sets one variety apart",
       "A group of organisms that can reproduce together",
-      "A smaller group that is part of a species",
-      "The offspring of parents that are different"
+      "A smaller group of plants within one species",
+      "The offspring of two parents that are different"
     ],
     "answer": 0,
     "explanation": "A trait is a special characteristic that makes one variety different from other varieties. A species is the group, and a variety is a subset of it."
@@ -1125,5 +1125,84 @@
     ],
     "answer": 0,
     "explanation": "Genetic modification combines genetic material from two plants to make a new plant that has characteristics from both."
+  },
+  {
+    "id": "su-071",
+    "section": "Sustainability",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A new farm practice causes more pollution in a nearby stream. What kind of consequence is this?",
+    "choices": [
+      "Environmental",
+      "Economic",
+      "Social"
+    ],
+    "answer": 0,
+    "explanation": "The amount of pollution a practice causes is an environmental consequence. Economic consequences are about yield and money, and social ones are about people, like their health."
+  },
+  {
+    "id": "su-072",
+    "section": "Pests & Pest Control",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "In a natural forest, insects that eat plants are usually not called pests. Why?",
+    "choices": [
+      "Parasites and predators keep their numbers in check",
+      "They have no natural enemies living in the forest",
+      "Forest plants grow too tall for them to reach",
+      "They only eat plants after the plants have died"
+    ],
+    "answer": 0,
+    "explanation": "In natural ecosystems, parasites, predators and competing plants keep each organism's numbers in check, so it does not become a pest."
+  },
+  {
+    "id": "su-073",
+    "section": "Pests & Pest Control",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which list describes features that help dandelions succeed as weeds?",
+    "choices": [
+      "Long taproot, broad leaves, seeds carried by wind",
+      "Short roots, broad leaves, seeds carried by wind",
+      "Long taproot, thin leaves, seeds carried by wind",
+      "Long taproot, broad leaves, tall flower stalks"
+    ],
+    "answer": 0,
+    "explanation": "Dandelions have a powerful long taproot, broad leaves that shade other plants, and super seeds that the wind carries. Their short flower stalks help them escape the lawn mower."
+  },
+  {
+    "id": "su-074",
+    "section": "Sustainability",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Crop rotation helps the environment. How can it also help the farmer's business?",
+    "choices": [
+      "It can raise yield by as much as 15%",
+      "It lets the farmer grow only one crop",
+      "It removes the need to buy new seeds",
+      "It means the farmer never has to plough"
+    ],
+    "answer": 0,
+    "explanation": "Crop rotation can improve yield by as much as 15%, so it makes economic sense for the farmer as well as helping the soil."
+  },
+  {
+    "id": "su-075",
+    "section": "Selective Breeding",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "A species is a group of organisms with similar traits that can",
+    "choices": [
+      "reproduce with each other",
+      "grow in the same kind of soil",
+      "be sprayed with the same pesticide",
+      "be harvested at the same time"
+    ],
+    "answer": 0,
+    "explanation": "Members of a species have similar traits and can reproduce with each other. A variety is a smaller group within a species."
   }
 ]
