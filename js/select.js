@@ -39,11 +39,16 @@ function rank(questions, seen, prevSet, rng) {
  *
  * @param {Array}  bank   all question objects of the test
  * @param {Object} opts
- *   count   – questions per test (default 10)
- *   mix     – { easy, medium, hard } target counts (optional)
- *   seen    – { [id]: [timesSeen, lastSeenTimestamp] }
- *   prevIds – ids used in the previous test
- *   rng     – random function (default Math.random)
+ *   count      – questions per test (default 10)
+ *   mix        – { easy, medium, hard } target counts for the whole test (optional)
+ *   seen       – { [id]: [timesSeen, lastSeenTimestamp] }
+ *   prevIds    – ids used in the previous test
+ *   core       – { sources: ['practice-test', ...], perTest: 5 } (optional): this many questions in
+ *                every test come from the given sources (e.g. the teacher's own questions). Unseen
+ *                ones are used first, so they cycle through the whole set before repeating.
+ *   maxPerSection – soft cap on questions from one section (default 2)
+ *   maxImages  – soft cap on diagram questions (default 2)
+ *   rng        – random function (default Math.random)
  * @returns {Array<{id:string, order:number[]}>} test items in display order.
  *   `order[k]` is the ORIGINAL choice index displayed at position k.
  */
@@ -59,39 +64,58 @@ export function selectQuestions(bank, opts = {}) {
 
   const count = Math.max(0, Math.min(opts.count || 10, pool.length));
   const mix = scaleMix(opts.mix || {}, opts.count || 10);
+  const maxPerSection = opts.maxPerSection || 2;
+  const maxImages = opts.maxImages || 2;
+
   const picked = [];
   const used = new Set();
   // Questions sharing a `group` (e.g. two questions on the same data table) give each
   // other away, so at most one question per group goes into a test.
   const groups = new Set();
-  const groupTaken = (q) => q.group && groups.has(q.group);
+  const perSection = {};
+  const perDiff = {};
+  let images = 0;
   const take = (q) => {
     picked.push(q);
     used.add(q.id);
     if (q.group) groups.add(q.group);
+    perSection[q.section] = (perSection[q.section] || 0) + 1;
+    perDiff[q.difficulty] = (perDiff[q.difficulty] || 0) + 1;
+    if (q.image) images++;
+  };
+  // Constraint levels, relaxed one at a time only when a test can't otherwise be filled:
+  //   0: difficulty mix + topic spread + diagram cap + groups
+  //   1: difficulty mix + groups
+  //   2: groups only
+  //   3: anything not already used
+  const allowed = (q, level) => {
+    if (used.has(q.id)) return false;
+    if (level <= 2 && q.group && groups.has(q.group)) return false;
+    if (level <= 1 && (perDiff[q.difficulty] || 0) >= (mix[q.difficulty] ?? Infinity)) return false;
+    if (level === 0 && (perSection[q.section] || 0) >= maxPerSection) return false;
+    if (level === 0 && q.image && images >= maxImages) return false;
+    return true;
+  };
+  const fill = (candidates, target) => {
+    const ranked = rank(candidates, seen, prevSet, rng);
+    for (let level = 0; level <= 3 && picked.length < target; level++) {
+      for (const q of ranked) {
+        if (picked.length >= target) break;
+        if (allowed(q, level)) take(q);
+      }
+    }
   };
 
-  // 1. Fill each difficulty bucket up to its target.
-  for (const d of DIFFICULTIES) {
-    const want = Math.max(0, Math.floor(Number(mix[d]) || 0));
-    const ranked = rank(pool.filter((q) => q.difficulty === d), seen, prevSet, rng);
-    for (const q of ranked) {
-      if (picked.length >= count || picked.filter((p) => p.difficulty === d).length >= want) break;
-      if (groupTaken(q)) continue;
-      take(q);
-    }
+  // 1. Priority ("core") questions first, e.g. the teacher's own questions.
+  const core = opts.core && Array.isArray(opts.core.sources) ? opts.core : null;
+  const isCore = (q) => core && core.sources.includes(q.source);
+  if (core) {
+    const corePool = pool.filter(isCore);
+    fill(corePool, Math.min(count, Math.max(0, Math.floor(core.perTest || 0)), corePool.length));
   }
-  // 2. If a bucket ran short (or the mix doesn't add up to `count`), fill from what's left
-  //    (first respecting groups, then — only if still short — ignoring them).
-  for (const ignoreGroups of [false, true]) {
-    if (picked.length >= count) break;
-    const rest = rank(pool.filter((q) => !used.has(q.id)), seen, prevSet, rng);
-    for (const q of rest) {
-      if (picked.length >= count) break;
-      if (!ignoreGroups && groupTaken(q)) continue;
-      take(q);
-    }
-  }
+  // 2. The rest from the other questions (falling back to any question if the bank is small).
+  fill(pool.filter((q) => !isCore(q)), count);
+  fill(pool, count);
 
   // 3. Shuffle question order and (unless shuffle === false) each question's choices.
   return shuffle(picked, rng).map((q) => {

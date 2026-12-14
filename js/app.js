@@ -266,7 +266,7 @@ async function homeView(stale) {
     if (bank.ok && n) {
       if (!sum) {
         const topics = new Set(bank.b.map((q) => q.section).filter(Boolean)).size;
-        info = `<p class="test-card__intro"><span aria-hidden="true">🌱</span> ${n} questions${topics ? ` across ${topics} topics` : ''}. Each test picks ${Math.min(per, n)} you haven't seen yet.</p>`;
+        info = `<p class="test-card__intro"><span aria-hidden="true">🌱</span> ${n} questions${topics ? ` across ${topics} topics` : ''}. Each test picks ${Math.min(per, n)}${t.core && t.core.perTest ? `, including ${t.core.perTest} from your teacher's review` : ''}, favouring ones you haven't seen yet.</p>`;
       } else {
         const ids = new Set(bank.b.map((q) => q.id));
         const explored = Object.keys(store.getSeen(t.id)).filter((id) => ids.has(id)).length;
@@ -347,6 +347,7 @@ function newTest(test, bank) {
     mix: test.mix,
     seen: store.getSeen(test.id),
     prevIds: store.getPrevIds(test.id),
+    core: test.core,
   });
   const byId = new Map(bank.map((q) => [q.id, q]));
   const cur = {

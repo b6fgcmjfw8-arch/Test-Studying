@@ -66,7 +66,8 @@ function simulate(bank, test, runs, seed, label) {
   const pool = (d) => bank.filter((q) => q.difficulty === d);
 
   for (let run = 0; run < runs; run++) {
-    const items = selectQuestions(bank, { count: test.questionsPerTest, mix: test.mix, seen, prevIds, rng });
+    // Strict-order checks below assume no topic/diagram spreading (tested separately in section 2b).
+    const items = selectQuestions(bank, { count: test.questionsPerTest, mix: test.mix, seen, prevIds, rng, maxPerSection: 99, maxImages: 99 });
     const ids = items.map((x) => x.id);
     const qs = ids.map((id) => byId.get(id));
     const expectN = Math.min(test.questionsPerTest, bank.length);
@@ -83,7 +84,9 @@ function simulate(bank, test, runs, seed, label) {
 
     // Unseen preferred: within each difficulty, as many unseen questions as possible were chosen.
     for (const d of ['easy', 'medium', 'hard']) {
-      const unseenAvail = pool(d).filter((q) => !seen[q.id]).length;
+      // (an unseen question whose group is already in the test can't be used — groups win)
+      const testGroups = new Set(qs.map((q) => q.group).filter(Boolean));
+      const unseenAvail = pool(d).filter((q) => !seen[q.id] && (ids.includes(q.id) || !q.group || !testGroups.has(q.group))).length;
       const chosen = qs.filter((q) => q.difficulty === d);
       const chosenUnseen = chosen.filter((q) => !seen[q.id]).length;
       ok(chosenUnseen === Math.min(unseenAvail, chosen.length), `run ${run}: ${d} picked ${chosenUnseen} unseen of ${unseenAvail} available`);
@@ -202,6 +205,39 @@ console.log('\nEdge cases');
   small.forEach((q) => { q.group = 'all'; });
   ok(selectQuestions(small, { count: 10, mix: test.mix, rng: rngFrom(14) }).length === 9, 'groups: tiny bank still uses every question');
   console.log('  one question per group ............. ok');
+}
+
+// --- 2b. Teacher ("core") questions, topic spread, diagram cap -----------------
+{
+  console.log('\nCore questions + spreading');
+  const rng = rngFrom(21);
+  const bank = makeBank({ easy: 110, medium: 120, hard: 70 }, rng);
+  bank.forEach((q, i) => { if (i % 5 === 0) q.source = 'practice-test'; if (i % 9 === 0) q.image = 'x.png'; });
+  const coreIds = new Set(bank.filter((q) => q.source === 'practice-test').map((q) => q.id));
+  const byId = new Map(bank.map((q) => [q.id, q]));
+  const seen = {};
+  let clock = 1;
+  const coreSeen = new Set();
+  let maxSec = 0, maxImg = 0, coreMiss = 0, repeatBeforeAll = 0;
+  for (let run = 0; run < 40; run++) {
+    const items = selectQuestions(bank, { count: 10, mix: { easy: 3, medium: 4, hard: 3 }, seen, core: { sources: ['practice-test'], perTest: 5 }, rng });
+    const qs = items.map((x) => byId.get(x.id));
+    const core = qs.filter((q) => coreIds.has(q.id));
+    if (core.length !== 5) coreMiss++;
+    for (const q of core) { if (coreSeen.has(q.id) && coreSeen.size < coreIds.size) repeatBeforeAll++; coreSeen.add(q.id); }
+    const sc = {}; qs.forEach((q) => (sc[q.section] = (sc[q.section] || 0) + 1));
+    maxSec = Math.max(maxSec, ...Object.values(sc));
+    maxImg = Math.max(maxImg, qs.filter((q) => q.image).length);
+    ok(qs.length === 10, `core run ${run}: 10 questions`);
+    for (const d of ['easy', 'medium', 'hard']) ok(qs.filter((q) => q.difficulty === d).length === { easy: 3, medium: 4, hard: 3 }[d], `core run ${run}: ${d} mix`);
+    for (const q of qs) { seen[q.id] = [(seen[q.id]?.[0] || 0) + 1, clock++]; }
+  }
+  ok(coreMiss === 0, `core: ${coreMiss} tests without exactly 5 core questions`);
+  ok(repeatBeforeAll === 0, `core: ${repeatBeforeAll} core repeats before all core questions were seen`);
+  ok(maxSec <= 2, `spread: a test had ${maxSec} questions from one section`);
+  ok(maxImg <= 2, `spread: a test had ${maxImg} image questions`);
+  console.log(`  5 core per test, cycle all before repeat .. ${coreMiss || repeatBeforeAll ? 'FAIL' : 'ok'}`);
+  console.log(`  max per section ${maxSec}, max diagrams ${maxImg} ........ ${maxSec <= 2 && maxImg <= 2 ? 'ok' : 'FAIL'}`);
 }
 
 // --- 3. Optional: a real bank -------------------------------------------------
