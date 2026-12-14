@@ -43,6 +43,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "seed-plant-seeds",
     "image": "images/seed-plant.png",
     "imageAlt": "Drawing titled Seed Plant Structures: a grass-like seed plant growing from the soil with a small flowering plant beside it. Five parts are marked with the circled letters A, B, C, D and E.",
     "question": "Which letter shows the seeds?",
@@ -81,6 +82,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "seed-plant-leaves",
     "image": "images/seed-plant.png",
     "imageAlt": "Drawing titled Seed Plant Structures: a grass-like seed plant growing from the soil with a small flowering plant beside it. Five parts are marked with the circled letters A, B, C, D and E.",
     "question": "What is the job of the part labelled B?",
@@ -99,9 +101,10 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "seed-plant-stem",
     "image": "images/seed-plant.png",
     "imageAlt": "Drawing titled Seed Plant Structures: a grass-like seed plant growing from the soil with a small flowering plant beside it. Five parts are marked with the circled letters A, B, C, D and E.",
-    "question": "Water enters this plant at part E and some of it leaves the plant through part B. Which labelled part is the pathway the water travels through in between?",
+    "question": "Water enters this plant through its roots, and some of it leaves through its leaves. Which labelled part is the pathway the water travels through in between?",
     "choices": [
       "A",
       "C",
@@ -110,7 +113,7 @@
     ],
     "answer": 1,
     "shuffle": false,
-    "explanation": "Part C is the stem. The stem provides a pathway for water and food to move between the roots and the leaves."
+    "explanation": "Part C is the stem. The stem is the pathway that moves water and food between the roots and the leaves."
   },
   {
     "id": "dg-007",
@@ -118,6 +121,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "seed-plant-flower",
     "image": "images/seed-plant.png",
     "imageAlt": "Drawing titled Seed Plant Structures: a grass-like seed plant growing from the soil with a small flowering plant beside it. Five parts are marked with the circled letters A, B, C, D and E.",
     "question": "Which statement about the labelled parts is correct?",
@@ -136,6 +140,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "roots-pictures",
     "image": "images/roots.png",
     "imageAlt": "Two pictures of plant root systems side by side, marked A (left) and B (right).",
     "question": "Which picture shows a fibrous root system?",
@@ -154,6 +159,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "roots-pictures",
     "image": "images/roots.png",
     "imageAlt": "Two pictures of plant root systems side by side, marked A (left) and B (right).",
     "question": "A carrot is one big main root with tiny roots coming off it. Which picture shows this kind of root system, and what is it called?",
@@ -173,6 +179,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "roots-pictures",
     "image": "images/roots.png",
     "imageAlt": "Two pictures of plant root systems side by side, marked A (left) and B (right).",
     "question": "A farmer wants a crop whose roots can soak up moisture near the surface after a light rain. Which root system fits best, and why?",
@@ -180,10 +187,9 @@
       "B – shallow fibrous roots soak up water fast",
       "A – a shallow taproot soaks up water fast",
       "A – one main root grows straight down deep",
-      "B – its roots store food for dry times"
+      "B – one main root reaches deep water"
     ],
     "answer": 0,
-    "shuffle": false,
     "explanation": "Fibrous roots (B) are a shallow system of similar-sized roots that can quickly soak up moisture. A taproot (A) has one main root that grows down deep."
   },
   {
@@ -228,6 +234,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "dandelion-root",
     "image": "images/dandelion.png",
     "imageAlt": "Picture of a whole dandelion plant, from its fluffy seed head and yellow flower down to its root. Three parts are marked with circled letters A, B and C.",
     "question": "What kind of root does the dandelion have at part C?",
@@ -246,13 +253,14 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "dandelion-root",
     "image": "images/dandelion.png",
     "imageAlt": "Picture of a whole dandelion plant, from its fluffy seed head and yellow flower down to its root. Three parts are marked with circled letters A, B and C.",
     "question": "Sam pulls the dandelions on his lawn, but the stems snap off at the soil line. A few weeks later the same dandelions grow back. Which labelled part best explains this?",
     "choices": [
-      "A – superseeds",
-      "B – broad leaves",
-      "C – powerful roots"
+      "A",
+      "B",
+      "C"
     ],
     "answer": 2,
     "shuffle": false,
@@ -282,16 +290,17 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "flower-stigma",
     "image": "images/flower.png",
     "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
     "question": "Which letter shows the stigma?",
     "choices": [
+      "A",
       "B",
       "C",
-      "D",
       "G"
     ],
-    "answer": 0,
+    "answer": 1,
     "shuffle": false,
     "explanation": "The stigma (B) is the sticky 'lip' at the very top of the pistil. It captures pollen grains."
   },
@@ -305,7 +314,7 @@
     "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
     "question": "Which letter shows the anther, where pollen is produced and stored?",
     "choices": [
-      "B",
+      "C",
       "D",
       "F",
       "G"
@@ -320,6 +329,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "flower-filament",
     "image": "images/flower.png",
     "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
     "question": "What is the part labelled F?",
@@ -412,7 +422,7 @@
     "group": "flower-ovary",
     "image": "images/flower.png",
     "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
-    "question": "A pollen grain lands on part B. A pollen tube then grows down to the ovules. Which part holds the ovules that the tube grows into?",
+    "question": "A pollen grain lands on the stigma. A pollen tube then grows down to the ovules. Which letter shows the part that holds the ovules?",
     "choices": [
       "A",
       "C",
@@ -421,7 +431,7 @@
     ],
     "answer": 2,
     "shuffle": false,
-    "explanation": "Pollen lands on the stigma (B) and the tube grows down through the style to the ovules inside the ovary (D). The ovule then grows into a seed."
+    "explanation": "The pollen tube grows down from the stigma through the style to the ovules inside the ovary (D). The ovule then grows into a seed."
   },
   {
     "id": "dg-024",
@@ -429,6 +439,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "flower-organs",
     "image": "images/flower.png",
     "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
     "question": "Parts F and G together make up which organ of the flower?",
@@ -447,6 +458,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "flower-organs",
     "image": "images/flower.png",
     "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
     "question": "Which group of letters shows the three parts of the pistil, the female organ?",
@@ -475,7 +487,6 @@
       "Made in D, lands on C"
     ],
     "answer": 0,
-    "shuffle": false,
     "explanation": "Pollen is made in the anther (G). Pollination begins when a pollen grain lands on the sticky stigma (B)."
   },
   {
@@ -484,6 +495,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "flower-sepal",
     "image": "images/flower.png",
     "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
     "question": "What is the part labelled E?",
@@ -494,7 +506,7 @@
       "Filament"
     ],
     "answer": 0,
-    "explanation": "Part E is the sepal, the green part under the flower. Sepals protect the flower before it opens."
+    "explanation": "Part E is the sepal, the leaf-like part under the petals. Sepals are green and protect the flower before it opens."
   },
   {
     "id": "dg-028",
@@ -502,17 +514,18 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "seed-plant-stem",
     "image": "images/seed-plant.png",
     "imageAlt": "Drawing titled Seed Plant Structures: a grass-like seed plant growing from the soil with a small flowering plant beside it. Five parts are marked with the circled letters A, B, C, D and E.",
-    "question": "Part C is a pathway for water and food. What is its other job?",
+    "question": "What are two jobs of the part labelled C?",
     "choices": [
-      "Support the leaves and flowers",
-      "Anchor the plant in the soil",
-      "Make food for the plant",
-      "Let water exit the plant"
+      "Support the leaves and move water and food",
+      "Absorb water and anchor the plant in the soil",
+      "Make food and let water exit the plant",
+      "Hold an embryo and store its food supply"
     ],
     "answer": 0,
-    "explanation": "Part C is the stem. Besides moving water and food, the stem supports the leaves and the reproductive structures (flowers)."
+    "explanation": "Part C is the stem. The stem supports the leaves and flowers, and it is the pathway that moves water and food around the plant."
   },
   {
     "id": "dg-029",
@@ -532,5 +545,180 @@
     ],
     "answer": 0,
     "explanation": "The ovary (D) is the swollen base of the pistil, and the ovules are the small sacs inside it. After pollination, an ovule grows into a seed."
+  },
+  {
+    "id": "dg-030",
+    "section": "Plant Structures",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "seed-plant-seeds",
+    "image": "images/seed-plant.png",
+    "imageAlt": "Drawing titled Seed Plant Structures: a grass-like seed plant growing from the soil with a small flowering plant beside it. Five parts are marked with the circled letters A, B, C, D and E.",
+    "question": "What is the job of the part labelled A?",
+    "choices": [
+      "Hold an embryo and its food supply",
+      "Make food for the plant",
+      "Anchor the plant in the soil",
+      "Support the leaves and flowers"
+    ],
+    "answer": 0,
+    "explanation": "Part A is the seeds. A seed holds an embryo that will grow into a new plant, plus a food supply for that embryo."
+  },
+  {
+    "id": "dg-031",
+    "section": "Plant Structures",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "seed-plant-leaves",
+    "image": "images/seed-plant.png",
+    "imageAlt": "Drawing titled Seed Plant Structures: a grass-like seed plant growing from the soil with a small flowering plant beside it. Five parts are marked with the circled letters A, B, C, D and E.",
+    "question": "Which labelled part takes in and releases oxygen and carbon dioxide for the plant?",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "explanation": "Part B is the leaves. Besides making food, leaves take in and release oxygen and carbon dioxide."
+  },
+  {
+    "id": "dg-032",
+    "section": "Plant Structures",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "On a taproot, many smaller roots branch off the main root like branches on a tree. These smaller roots are covered in root hairs. What is their job?",
+    "choices": [
+      "Absorb water and nutrients from the soil",
+      "Make food for the plant",
+      "Let water exit the plant",
+      "Support the leaves and flowers"
+    ],
+    "answer": 0,
+    "explanation": "The smaller roots and root hairs on a taproot absorb water and nutrients from the soil. That is how the plant gets water."
+  },
+  {
+    "id": "dg-033",
+    "section": "Plant Structures",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "seed-plant-flower",
+    "image": "images/seed-plant.png",
+    "imageAlt": "Drawing titled Seed Plant Structures: a grass-like seed plant growing from the soil with a small flowering plant beside it. Five parts are marked with the circled letters A, B, C, D and E.",
+    "question": "Which letter shows a flower?",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": 3,
+    "shuffle": false,
+    "explanation": "Part D points to the small plant's flowers. Flowers hold the male and female parts the plant uses to reproduce."
+  },
+  {
+    "id": "dg-034",
+    "section": "Plant Structures",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "seed-plant-leaves",
+    "image": "images/seed-plant.png",
+    "imageAlt": "Drawing titled Seed Plant Structures: a grass-like seed plant growing from the soil with a small flowering plant beside it. Five parts are marked with the circled letters A, B, C, D and E.",
+    "question": "Which letter shows the leaves?",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "explanation": "Part B points to the long, flat green leaves. Leaves make food for the plant."
+  },
+  {
+    "id": "dg-035",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "flower-sepal",
+    "image": "images/flower.png",
+    "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
+    "question": "What does the part labelled E do for the flower?",
+    "choices": [
+      "Protect the flower before it opens",
+      "Attract insects and birds",
+      "Capture pollen grains",
+      "Support the anther"
+    ],
+    "answer": 0,
+    "explanation": "Part E is the sepal. Sepals are green and protect the flower bud before it opens; after it opens they sit underneath."
+  },
+  {
+    "id": "dg-036",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "flower-filament",
+    "image": "images/flower.png",
+    "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
+    "question": "What is the job of the part labelled F?",
+    "choices": [
+      "Support the anther",
+      "Support the stigma",
+      "Make and store pollen",
+      "Hold the ovules"
+    ],
+    "answer": 0,
+    "explanation": "Part F is the filament, the thin stalk that holds up the anther. (The style is the stalk that holds up the stigma.)"
+  },
+  {
+    "id": "dg-037",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "flower-stigma",
+    "image": "images/flower.png",
+    "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
+    "question": "What does the part labelled B do for the flower?",
+    "choices": [
+      "Capture pollen grains",
+      "Make and store pollen",
+      "Support the anther",
+      "Hold the ovules"
+    ],
+    "answer": 0,
+    "explanation": "Part B is the stigma, the sticky 'lip' at the top of the pistil. Its stickiness captures pollen grains."
+  },
+  {
+    "id": "dg-038",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "flower-ovary",
+    "image": "images/flower.png",
+    "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
+    "question": "The yellow shape inside part D is an ovule. How are ovules different from pollen grains?",
+    "choices": [
+      "Ovules hold female cells; pollen holds male cells",
+      "Ovules hold male cells; pollen holds female cells",
+      "Both hold only male reproductive cells",
+      "Both hold only female reproductive cells"
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "explanation": "Ovules are sacs with female reproductive cells. Pollen grains are cases with male reproductive cells."
   }
 ]

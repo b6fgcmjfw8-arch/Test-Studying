@@ -2,12 +2,25 @@
 import { selectQuestions, DIFFICULTIES } from './select.js';
 import * as store from './store.js';
 import {
-  esc, inlineHtml, trusted, plain, LETTERS, pct, reducedMotion, formatDate, formatDateTime,
-  testAsset, themeFor, themeStyle,
+  esc, inlineHtml, trusted, plain, LETTERS, pct, reducedMotion, formatDateTime, formatRelative, shortDate,
+  testAsset, themeFor, themeStyle, choiceKind, answerLabel,
 } from './util.js';
 
 const app = document.getElementById('app');
 const TESTS_URL = 'tests/tests.json';
+const DAY = 86400000;
+
+// ---------------------------------------------------------------------------
+// Errors: a friendly sentence for her, technical details for a grown-up.
+// ---------------------------------------------------------------------------
+class AppError extends Error {
+  /** kind: 'network' | 'http' | 'data' | 'missing' | 'empty' */
+  constructor(kind, message, detail = '') {
+    super(message);
+    this.kind = kind;
+    this.detail = detail;
+  }
+}
 
 // ---------------------------------------------------------------------------
 // Data loading (cached per page load; "no-cache" revalidates so updates show up)
@@ -15,25 +28,30 @@ const TESTS_URL = 'tests/tests.json';
 let testsPromise = null;
 const bankPromises = new Map();
 
-async function fetchJson(url) {
+/** `what` is 'tests' (the list of tests) or 'questions' (one test's bank) – only used for wording. */
+async function fetchJson(url, what) {
+  const thing = what === 'tests' ? 'the tests' : "this test's questions";
   let res;
   try {
     res = await fetch(url, { cache: 'no-cache' });
-  } catch {
-    throw new Error(`Couldn't reach ${url}. Check your internet connection.`);
+  } catch (e) {
+    throw new AppError('network', `We couldn't reach the website to load ${thing}.`, `${url}: ${e && e.message ? e.message : e}`);
   }
-  if (!res.ok) throw new Error(`Couldn't load ${url} (error ${res.status}).`);
+  if (!res.ok) throw new AppError('http', `We couldn't load ${thing} right now.`, `${url} (error ${res.status})`);
   try {
     return await res.json();
   } catch {
-    throw new Error(`${url} isn't valid JSON.`);
+    throw new AppError('data', problemMessage(what), `${url} isn't valid JSON.`);
   }
 }
 
+const problemMessage = (what) =>
+  what === 'tests' ? 'The list of tests has a problem — please tell a parent.' : "This test's questions have a problem — please tell a parent.";
+
 function loadTests() {
   if (!testsPromise) {
-    testsPromise = fetchJson(TESTS_URL).then((list) => {
-      if (!Array.isArray(list)) throw new Error('tests.json should be a list of tests.');
+    testsPromise = fetchJson(TESTS_URL, 'tests').then((list) => {
+      if (!Array.isArray(list)) throw new AppError('data', problemMessage('tests'), 'tests.json should be a list of tests.');
       return list.filter((t) => t && typeof t.id === 'string' && typeof t.path === 'string');
     });
     testsPromise.catch(() => (testsPromise = null)); // allow retry
@@ -41,15 +59,15 @@ function loadTests() {
   return testsPromise;
 }
 
+const validQuestion = (q) =>
+  q && typeof q.id === 'string' && Array.isArray(q.choices) && q.choices.length >= 2 &&
+  Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.choices.length;
+
 function loadBank(test) {
   if (!bankPromises.has(test.id)) {
-    const p = fetchJson(test.path).then((qs) => {
-      if (!Array.isArray(qs)) throw new Error(`${test.path} should be a list of questions.`);
-      const ok = qs.filter(
-        (q) =>
-          q && typeof q.id === 'string' && Array.isArray(q.choices) && q.choices.length >= 2 &&
-          Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.choices.length,
-      );
+    const p = fetchJson(test.path, 'questions').then((qs) => {
+      if (!Array.isArray(qs)) throw new AppError('data', problemMessage('questions'), `${test.path} should be a list of questions.`);
+      const ok = qs.filter(validQuestion);
       store.pruneSeen(test.id, new Set(ok.map((q) => q.id)));
       return ok;
     });
@@ -72,7 +90,13 @@ let cleanup = null;
 
 function parseRoute() {
   const h = (location.hash || '#/').replace(/^#\/?/, '');
-  const parts = h.split('/').filter(Boolean).map(decodeURIComponent);
+  const parts = h.split('/').filter(Boolean).map((p) => {
+    try {
+      return decodeURIComponent(p);
+    } catch {
+      return p;
+    }
+  });
   return { name: parts[0] || 'home', arg: parts[1] || null };
 }
 
@@ -128,6 +152,11 @@ function wrapTables(root) {
     w.appendChild(t);
   });
   requestAnimationFrame(markScrollableTables);
+  // Layout can still change once pictures arrive and fonts settle; re-check then.
+  root.querySelectorAll('img').forEach((img) => {
+    if (!img.complete) img.addEventListener('load', () => requestAnimationFrame(markScrollableTables), { once: true });
+  });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => requestAnimationFrame(markScrollableTables));
 }
 
 /** Show a "swipe sideways" hint under tables that are wider than their box. */
@@ -140,19 +169,27 @@ function markScrollableTables() {
   });
 }
 
+function errorParts(err) {
+  if (err instanceof AppError) return err;
+  return { kind: 'other', message: 'Something went wrong.', detail: err && err.message ? err.message : String(err) };
+}
+
 function errorView(err) {
   console.warn(err);
+  const e = errorParts(err);
+  const network = e.kind === 'network';
   show(`
     <main class="page narrow">
       <section class="card error-card" role="alert">
-        <div class="error-card__icon" aria-hidden="true">🌧️</div>
-        <h1 tabindex="-1" data-autofocus>Oops — something didn't load</h1>
-        <p>${esc(err && err.message ? err.message : String(err))}</p>
-        <p class="muted">Check your internet connection and try again.</p>
-        <div class="btn-row">
-          <button class="btn btn-primary" type="button" data-action="reload">Try again</button>
-          <a class="btn btn-secondary" href="#/">Home</a>
+        <div class="error-card__icon" aria-hidden="true">${e.kind === 'missing' ? '🔎' : '🌧️'}</div>
+        <h1 tabindex="-1" data-autofocus>${e.kind === 'missing' ? "We couldn't find that test" : 'Oops — something went wrong'}</h1>
+        <p class="error-card__msg">${esc(e.message)}</p>
+        ${network ? '<p class="muted">Check your internet connection and try again.</p>' : ''}
+        <div class="btn-row btn-row--center">
+          ${e.kind === 'missing' ? '' : '<button class="btn btn-primary" type="button" data-action="reload">Try again</button>'}
+          <a class="btn ${e.kind === 'missing' ? 'btn-primary' : 'btn-secondary'}" href="#/">Home</a>
         </div>
+        ${e.detail ? `<details class="tech small muted"><summary>Details for a grown-up</summary><p>${esc(e.detail)}</p></details>` : ''}
       </section>
     </main>`);
 }
@@ -162,7 +199,7 @@ function loadingView() {
 }
 
 // ---------------------------------------------------------------------------
-// Home
+// Shared stats helpers
 // ---------------------------------------------------------------------------
 function summarize(history) {
   if (!history.length) return null;
@@ -171,11 +208,36 @@ function summarize(history) {
   return {
     attempts: history.length,
     best,
+    bestPct: Math.max(...pcts),
     last: history[history.length - 1],
+    prev: history.length > 1 ? history[history.length - 2] : null,
     avg: Math.round(pcts.reduce((s, x) => s + x, 0) / pcts.length),
   };
 }
 
+const MIN_TOPIC_SAMPLE = 3; // fewer answers than this = "not enough yet"
+
+/** Per-section accuracy across all attempts: [{ s, right, total, p }]. */
+function sectionStats(history) {
+  const sec = new Map();
+  for (const a of history) {
+    for (const row of Array.isArray(a.items) ? a.items : []) {
+      if (!Array.isArray(row)) continue;
+      const s = row[1] || 'Other';
+      const e = sec.get(s) || { right: 0, total: 0 };
+      e.total++;
+      e.right += row[2] ? 1 : 0;
+      sec.set(s, e);
+    }
+  }
+  return [...sec.entries()].map(([s, e]) => ({ s, ...e, p: pct(e.right, e.total) }));
+}
+
+const band = (p) => (p >= 80 ? 'good' : p >= 60 ? 'ok' : 'weak');
+
+// ---------------------------------------------------------------------------
+// Home
+// ---------------------------------------------------------------------------
 async function homeView(stale) {
   loadingView();
   const tests = await loadTests();
@@ -185,12 +247,49 @@ async function homeView(stale) {
   const cards = tests.map((t, i) => {
     const th = themeFor(t);
     const bank = banks[i];
-    const sum = summarize(store.getHistory(t.id));
-    const cur = store.getCurrent(t.id);
+    const h = store.getHistory(t.id);
+    const sum = summarize(h);
+    // A stored in-progress test that is corrupt or stale is dropped rather than offered.
+    const raw = store.getCurrent(t.id);
+    const cur = validCurrent(raw);
+    if (raw && !cur) store.clearCurrent(t.id);
     const per = t.questionsPerTest || 10;
     const done = cur ? cur.items.filter((x) => x.checked).length : 0;
-    const stat = (label, value, sub = '') =>
-      `<div class="stat"><dt>${label}</dt><dd>${value}${sub ? `<small>${sub}</small>` : ''}</dd></div>`;
+    const n = bank.ok ? bank.b.length : 0;
+
+    let info = '';
+    if (bank.ok && n) {
+      if (!sum) {
+        const topics = new Set(bank.b.map((q) => q.section).filter(Boolean)).size;
+        info = `<p class="test-card__intro"><span aria-hidden="true">🌱</span> ${n} questions${topics ? ` across ${topics} topics` : ''}. Each test picks ${Math.min(per, n)} you haven't seen yet.</p>`;
+      } else {
+        const ids = new Set(bank.b.map((q) => q.id));
+        const explored = Object.keys(store.getSeen(t.id)).filter((id) => ids.has(id)).length;
+        const lastP = pct(sum.last.score, sum.last.total);
+        let trend = '';
+        if (sum.prev) {
+          const d = lastP - pct(sum.prev.score, sum.prev.total);
+          if (d > 0) trend = `<span class="trend trend--up" title="Up from last time"><span aria-hidden="true">↑</span><span class="sr-only">up from the test before</span></span>`;
+          else if (d < 0) trend = `<span class="trend trend--down" title="Down from last time"><span aria-hidden="true">↓</span><span class="sr-only">down from the test before</span></span>`;
+        }
+        const weakest = sectionStats(h)
+          .filter((x) => x.total >= MIN_TOPIC_SAMPLE && x.p < 80)
+          .sort((a, b) => a.p - b.p || b.total - a.total)[0];
+        info = `
+          <dl class="stats stats--3">
+            <div class="stat"><dt>Best</dt><dd>${sum.bestPct}%<small>${sum.best.score}/${sum.best.total}</small></dd></div>
+            <div class="stat"><dt>Last</dt><dd>${lastP}%${trend}<small>${sum.last.score}/${sum.last.total}</small></dd></div>
+            <div class="stat stat--explored"><dt>Explored</dt><dd>${explored}<span class="stat__of"> / ${n}</span>
+              <span class="mini-bar" aria-hidden="true"><span style="width:${Math.max(2, pct(explored, n))}%"></span></span></dd></div>
+          </dl>
+          <p class="test-card__meta">${sum.attempts} ${sum.attempts === 1 ? 'test' : 'tests'} taken${
+            weakest
+              ? ` · Weakest topic: <b>${esc(weakest.s)}</b> <a href="#/history/${encodeURIComponent(t.id)}">review →</a>`
+              : ''
+          }</p>`;
+      }
+    }
+
     return `
       <article class="test-card" style="${themeStyle(t)}">
         <div class="test-card__head">
@@ -201,24 +300,19 @@ async function homeView(stale) {
           </div>
         </div>
         ${t.description ? `<p class="test-card__desc">${esc(t.description)}</p>` : ''}
-        <dl class="stats">
-          ${stat('Question bank', bank.ok ? bank.b.length : '—')}
-          ${stat('Best', sum ? `${pct(sum.best.score, sum.best.total)}%` : '—', sum ? `${sum.best.score}/${sum.best.total}` : '')}
-          ${stat('Last', sum ? `${pct(sum.last.score, sum.last.total)}%` : '—', sum ? `${sum.last.score}/${sum.last.total}` : '')}
-          ${stat('Tests taken', sum ? sum.attempts : 0)}
-        </dl>
+        ${info}
         ${
           !bank.ok
-            ? `<p class="notice notice--error" role="alert">Couldn't load the questions for this test. ${esc(bank.e.message)}</p>
+            ? `<p class="notice notice--error" role="alert">${esc(errorParts(bank.e).message)}</p>
                <button class="btn btn-secondary btn-block" type="button" data-action="reload">Try again</button>`
-            : bank.b.length === 0
+            : n === 0
               ? `<p class="notice">No questions yet — check back soon!</p>`
               : cur
-                ? `<p class="notice notice--resume">⏸️ You have a test in progress — ${done} of ${cur.items.length} answered.</p>
+                ? `<p class="notice notice--resume"><span aria-hidden="true">⏸️</span> You have a test in progress — ${done} of ${cur.items.length} answered.</p>
                    <a class="btn btn-primary btn-big btn-block" href="#/test/${encodeURIComponent(t.id)}">Continue test</a>
                    <button class="btn btn-quiet btn-block" type="button" data-action="restart" data-id="${esc(t.id)}">Start a new test instead</button>`
                 : `<a class="btn btn-primary btn-big btn-block" href="#/test/${encodeURIComponent(t.id)}">Start practice test <span aria-hidden="true">→</span></a>
-                   <p class="test-card__foot">${Math.min(per, bank.b.length)} questions · no timer · learn as you go</p>`
+                   <p class="test-card__foot">${Math.min(per, n)} questions · no timer · learn as you go</p>`
         }
       </article>`;
   });
@@ -228,7 +322,7 @@ async function homeView(stale) {
       <header class="hero">
         <div class="topbar">
           <span class="brand"><span class="brand__logo" aria-hidden="true">✏️</span> Practice Tests</span>
-          <a class="btn btn-quiet btn-small" href="#/history"><span aria-hidden="true">📈</span> History</a>
+          <a class="btn btn-quiet btn-small" href="#/history"><span aria-hidden="true">📊</span> History</a>
         </div>
         <h1 tabindex="-1" data-autofocus>Ready to practise? <span aria-hidden="true">✨</span></h1>
         <p class="hero__lead">Short tests, one question at a time. Check each answer, read why it's right, and watch your scores grow.</p>
@@ -261,33 +355,57 @@ function newTest(test, bank) {
   return cur;
 }
 
+/** Check a stored in-progress test; drop broken items. Returns null if nothing usable is left. */
 function validCurrent(cur) {
-  if (!cur || !Array.isArray(cur.items)) return null;
+  if (!cur || typeof cur !== 'object' || !Array.isArray(cur.items) || cur.finished) return null;
   cur.items = cur.items.filter(
     (it) =>
-      it && it.q && Array.isArray(it.q.choices) && Array.isArray(it.order) &&
+      it && validQuestion(it.q) && Array.isArray(it.order) &&
       it.order.length === it.q.choices.length &&
       [...it.order].sort((a, b) => a - b).every((v, i) => v === i),
   );
   if (!cur.items.length) return null;
+  cur.items.forEach((it) => {
+    if (it.picked != null && !(Number.isInteger(it.picked) && it.picked >= 0 && it.picked < it.q.choices.length)) it.picked = null;
+    if (it.picked == null) it.checked = false;
+  });
   cur.idx = Math.min(Math.max(0, cur.idx | 0), cur.items.length - 1);
   return cur;
+}
+
+/** Number of correct answers in a row ending at item `idx`. */
+function streakAt(cur, idx) {
+  let n = 0;
+  for (let i = idx; i >= 0; i--) {
+    const x = cur.items[i];
+    if (x.checked && x.picked === x.q.answer) n++;
+    else break;
+  }
+  return n;
 }
 
 async function quizView(testId, stale) {
   loadingView();
   const test = await findTest(testId);
   if (stale()) return;
-  if (!test) throw new Error(`There's no test called "${testId}".`);
-  let cur = validCurrent(store.getCurrent(test.id));
+  if (!test) throw new AppError('missing', "That test isn't on the list any more. Pick one from the home page.", `No test with id "${testId}" in tests.json.`);
+  const raw = store.getCurrent(test.id);
+  let cur = validCurrent(raw);
   if (!cur) {
+    if (raw) store.clearCurrent(test.id);
     const bank = await loadBank(test);
     if (stale()) return;
-    if (!bank.length) throw new Error('This test has no questions yet.');
+    if (!bank.length) throw new AppError('empty', 'This test has no questions yet. Check back soon!', `${test.path} has no valid questions.`);
     cur = newTest(test, bank);
   }
   const th = themeFor(test);
   const save = () => store.setCurrent(test.id, cur);
+
+  const setBarHeight = () => {
+    const bar = app.querySelector('.quiz-bar');
+    const quiz = app.querySelector('.quiz');
+    if (bar && quiz) quiz.style.setProperty('--quizbar-h', `${bar.offsetHeight}px`);
+  };
 
   const render = () => {
     const it = cur.items[cur.idx];
@@ -295,43 +413,49 @@ async function quizView(testId, stale) {
     const n = cur.items.length;
     const answered = cur.items.filter((x) => x.checked).length;
     const diff = DIFFICULTIES.includes(q.difficulty) ? q.difficulty : null;
+    const kind = choiceKind(q);
+    const stimulus =
+      (q.passage
+        ? `<section class="passage" aria-label="Read this first"><p class="passage__label"><span aria-hidden="true">📖</span> Read this first</p><div class="passage__body rich">${trusted(q.passage)}</div></section>`
+        : '') +
+      (q.image
+        ? `<figure class="q-figure">
+             <button class="q-figure__btn" type="button" data-action="zoom" aria-label="Enlarge picture">
+               <img src="${esc(testAsset(test, q.image))}" alt="${esc(q.imageAlt || '')}" decoding="async">
+               <span class="q-figure__hint" aria-hidden="true">🔍 Tap to zoom</span>
+             </button>
+           </figure>`
+        : '');
     show(
       `
-      <div class="quiz">
+      <div class="quiz${stimulus ? ' quiz--split' : ''}">
         <header class="quiz-bar">
           <div class="quiz-bar__inner">
             <button class="btn btn-quiet btn-small" type="button" data-action="quit"><span aria-hidden="true">✕</span> Quit</button>
             <p class="quiz-bar__title"><span aria-hidden="true">${th.emoji}</span> ${esc(test.title || test.id)}</p>
-            <p class="quiz-bar__count" aria-hidden="true">${cur.idx + 1}<span>/${n}</span></p>
+            <span aria-hidden="true"></span>
           </div>
           <div class="progress" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${answered}" aria-valuetext="${answered} of ${n} answered">
             <span style="width:${(100 * answered) / n}%"></span>
           </div>
         </header>
-        <main class="page quiz-main">
+        <main class="page quiz-main${stimulus ? ' has-stimulus' : ''}">
           <div class="q-meta">
             <h1 class="q-num" tabindex="-1" data-autofocus>Question ${cur.idx + 1} <span>of ${n}</span></h1>
             ${diff ? `<span class="badge badge--${diff}">${diff[0].toUpperCase() + diff.slice(1)}</span>` : ''}
           </div>
-          ${q.passage ? `<section class="passage" aria-label="Read this first"><p class="passage__label">📖 Read this</p><div class="passage__body rich">${trusted(q.passage)}</div></section>` : ''}
-          ${
-            q.image
-              ? `<figure class="q-figure">
-                   <button class="q-figure__btn" type="button" data-action="zoom" aria-label="Enlarge picture">
-                     <img src="${esc(testAsset(test, q.image))}" alt="${esc(q.imageAlt || '')}" decoding="async">
-                     <span class="q-figure__hint" aria-hidden="true">🔍 Tap to zoom</span>
-                   </button>
-                 </figure>`
-              : ''
-          }
-          <div class="q-text rich" id="q-text">${trusted(q.question)}</div>
-          <div class="choices" role="group" aria-labelledby="q-text">${choicesHtml(it)}</div>
-          <div id="feedback">${it.checked ? feedbackHtml(it) : ''}</div>
+          ${stimulus ? `<div class="q-stimulus">${stimulus}</div>` : ''}
+          <div class="q-work">
+            <div class="q-text rich" id="q-text">${trusted(q.question)}</div>
+            <div class="choices choices--${kind}" role="group" aria-labelledby="q-text">${choicesHtml(it)}</div>
+            <div id="feedback">${it.checked ? feedbackHtml(it, streakAt(cur, cur.idx)) : ''}</div>
+          </div>
         </main>
         <div class="action-bar"><div class="action-bar__inner">${actionHtml(it, cur.idx === n - 1)}</div></div>
       </div>`,
       { title: `Question ${cur.idx + 1} · ${test.title || 'Practice test'}`, style: themeStyle(test) },
     );
+    setBarHeight();
     app.querySelectorAll('.q-figure img').forEach((img) =>
       img.addEventListener('error', () => {
         img.closest('.q-figure').innerHTML = `<p class="notice notice--error">The picture for this question couldn't be loaded.</p>`;
@@ -344,7 +468,7 @@ async function quizView(testId, stale) {
     const it = cur.items[cur.idx];
     app.querySelector('.choices').innerHTML = choicesHtml(it);
     const fb = app.querySelector('#feedback');
-    fb.innerHTML = it.checked ? feedbackHtml(it) : '';
+    fb.innerHTML = it.checked ? feedbackHtml(it, streakAt(cur, cur.idx)) : '';
     wrapTables(fb);
     app.querySelector('.action-bar__inner').innerHTML = actionHtml(it, cur.idx === cur.items.length - 1);
     const answered = cur.items.filter((x) => x.checked).length;
@@ -356,7 +480,7 @@ async function quizView(testId, stale) {
 
   const pick = (k) => {
     const it = cur.items[cur.idx];
-    if (it.checked || k < 0 || k >= it.order.length) return;
+    if (cur.finished || it.checked || k < 0 || k >= it.order.length) return;
     it.picked = it.order[k];
     save();
     refresh();
@@ -366,7 +490,7 @@ async function quizView(testId, stale) {
 
   const check = () => {
     const it = cur.items[cur.idx];
-    if (it.checked || it.picked == null) return;
+    if (cur.finished || it.checked || it.picked == null) return;
     it.checked = true;
     store.markSeen(test.id, it.id);
     save();
@@ -376,10 +500,12 @@ async function quizView(testId, stale) {
       // Scroll so the whole feedback panel sits above the sticky action bar.
       requestAnimationFrame(() => {
         const bar = app.querySelector('.action-bar');
+        const top = app.querySelector('.quiz-bar');
         const r = fb.getBoundingClientRect();
         const bottomLimit = window.innerHeight - (bar ? bar.offsetHeight : 0) - 16;
+        const topLimit = (top ? top.offsetHeight : 72) + 12;
         let dy = r.bottom - bottomLimit;
-        if (r.top - dy < 72) dy = r.top - 72; // never push the top out of view
+        if (r.top - dy < topLimit) dy = r.top - topLimit; // never push the top out of view
         if (dy > 0) window.scrollBy({ top: dy, behavior: reducedMotion() ? 'auto' : 'smooth' });
       });
       const next = app.querySelector('[data-action="next"]');
@@ -389,7 +515,7 @@ async function quizView(testId, stale) {
 
   const next = () => {
     const it = cur.items[cur.idx];
-    if (!it.checked) return;
+    if (cur.finished || !it.checked) return;
     if (cur.idx < cur.items.length - 1) {
       cur.idx++;
       save();
@@ -408,12 +534,16 @@ async function quizView(testId, stale) {
     else if (a === 'next') next();
     else if (a === 'zoom') openZoom(el.querySelector('img'));
     else if (a === 'quit') {
+      const done = cur.items.filter((x) => x.checked).length;
       const ok = await confirmDialog({
         title: 'Quit this test?',
-        body: 'Your answers on this test won\'t be saved to your history.',
+        body: done
+          ? `You've answered ${done} of ${cur.items.length}. If you quit now, this test won't count.`
+          : "You haven't answered any questions yet. If you quit now, this test won't count.",
         ok: 'Quit test',
         cancel: 'Keep going',
-        danger: true,
+        okClass: 'btn-danger-quiet',
+        cancelClass: 'btn-primary',
       });
       if (ok) {
         store.clearCurrent(test.id);
@@ -424,8 +554,8 @@ async function quizView(testId, stale) {
   const onKey = (e) => {
     if (document.querySelector('.overlay') || e.metaKey || e.ctrlKey || e.altKey) return;
     const it = cur.items[cur.idx];
-    const k = LETTERS.indexOf(e.key.toUpperCase());
-    if (e.key.length === 1 && k >= 0 && k < it.order.length && !it.checked) {
+    const k = e.key.length === 1 ? keyToChoice(it, e.key) : -1;
+    if (k >= 0 && !it.checked) {
       e.preventDefault();
       pick(k);
     } else if (e.key === 'Enter' && !it.checked && it.picked != null && e.target.closest('.choice[aria-pressed="true"]')) {
@@ -438,17 +568,37 @@ async function quizView(testId, stale) {
       else check();
     }
   };
+  const onResize = () => setBarHeight();
   app.addEventListener('click', onClick);
   document.addEventListener('keydown', onKey);
+  window.addEventListener('resize', onResize);
   cleanup = () => {
     app.removeEventListener('click', onClick);
     document.removeEventListener('keydown', onKey);
+    window.removeEventListener('resize', onResize);
   };
   render();
 }
 
+/**
+ * Keyboard shortcut → displayed choice index. Normal questions use the A/B/C/D badges; diagram
+ * questions use the label printed on the card (so "E" picks the card that says E); True/False use T/F.
+ */
+function keyToChoice(it, key) {
+  const K = key.toUpperCase();
+  const kind = choiceKind(it.q);
+  if (kind === 'letters') return it.order.findIndex((orig) => plain(it.q.choices[orig]) === K);
+  if (kind === 'tf') {
+    if (K !== 'T' && K !== 'F') return -1;
+    return it.order.findIndex((orig) => plain(it.q.choices[orig]).toUpperCase()[0] === K);
+  }
+  const k = LETTERS.indexOf(K);
+  return k < it.order.length ? k : -1;
+}
+
 function choicesHtml(it) {
   const q = it.q;
+  const kind = choiceKind(q);
   return it.order
     .map((orig, k) => {
       const selected = it.picked === orig;
@@ -467,23 +617,30 @@ function choicesHtml(it) {
           sr = ' (your answer, incorrect)';
         } else cls += ' is-dim';
       } else if (selected) cls += ' is-selected';
+      const text = inlineHtml(q.choices[orig]);
+      const body =
+        kind === 'letters'
+          ? `<span class="choice__letter" aria-hidden="true">${text}</span><span class="sr-only">${text}${sr}</span>`
+          : kind === 'tf'
+            ? `<span class="choice__text">${text}<span class="sr-only">${sr}</span></span>`
+            : `<span class="choice__letter" aria-hidden="true">${LETTERS[k]}</span>
+               <span class="choice__text"><span class="sr-only">${LETTERS[k]}. </span>${text}<span class="sr-only">${sr}</span></span>`;
       return `<button class="${cls}" type="button" data-action="pick" data-k="${k}" aria-pressed="${selected}"${it.checked ? ' aria-disabled="true"' : ''}>
-          <span class="choice__letter" aria-hidden="true">${LETTERS[k]}</span>
-          <span class="choice__text"><span class="sr-only">${LETTERS[k]}. </span>${inlineHtml(q.choices[orig])}<span class="sr-only">${sr}</span></span>
+          ${body}
           <span class="choice__mark" aria-hidden="true">${mark}</span>
         </button>`;
     })
     .join('');
 }
 
-function feedbackHtml(it) {
+function feedbackHtml(it, streak = 0) {
   const q = it.q;
   const ok = it.picked === q.answer;
-  const k = it.order.indexOf(q.answer);
   return `
     <section class="feedback ${ok ? 'feedback--ok' : 'feedback--bad'}" role="status" aria-live="polite">
-      <h2 class="feedback__head"><span class="feedback__icon" aria-hidden="true">${ok ? '🎉' : '💡'}</span>${ok ? 'Correct!' : 'Not quite'}</h2>
-      ${ok ? '' : `<p class="feedback__answer">The answer is <b>${LETTERS[k]}. ${inlineHtml(q.choices[q.answer])}</b></p>`}
+      <h2 class="feedback__head"><span class="feedback__icon" aria-hidden="true">${ok ? '🎉' : '💡'}</span>${ok ? 'Correct!' : 'Not quite'}
+        ${ok && streak >= 3 ? `<span class="feedback__streak"><span aria-hidden="true">🔥</span> ${streak} in a row!</span>` : ''}</h2>
+      ${ok ? '' : `<p class="feedback__answer">The answer is <b>${answerLabel(q, it.order, q.answer)}</b></p>`}
       ${q.explanation ? `<div class="feedback__explain rich">${trusted(q.explanation)}</div>` : ''}
     </section>`;
 }
@@ -498,6 +655,11 @@ function actionHtml(it, last) {
 }
 
 function finish(test, cur) {
+  // Idempotent: a double tap on "See results" must not save the attempt twice.
+  if (cur.finished) return;
+  cur.finished = true;
+  const btn = app.querySelector('[data-action="next"]');
+  if (btn) btn.disabled = true;
   const items = cur.items.map((it) => ({
     q: it.q,
     order: it.order,
@@ -507,6 +669,7 @@ function finish(test, cur) {
   const score = items.filter((x) => x.correct).length;
   const missed = [...new Set(items.filter((x) => !x.correct).map((x) => x.q.section || 'Other'))];
   const at = Date.now();
+  store.clearCurrent(test.id);
   store.addHistory(test.id, {
     at,
     score,
@@ -515,7 +678,6 @@ function finish(test, cur) {
     items: items.map((x) => [x.q.id, x.q.section || 'Other', x.correct ? 1 : 0]),
   });
   store.setLastResult({ testId: test.id, at, score, total: items.length, items });
-  store.clearCurrent(test.id);
   // replace() so the back gesture from Results goes Home, not into a finished test.
   location.replace('#/results');
 }
@@ -529,6 +691,31 @@ function message(p) {
   if (p >= 70) return ['Great job! 💪', 'You know most of this. Review the topics below to make it even stronger.'];
   if (p >= 50) return ['Good effort! 👍', "You're getting there. Read the explanations below, then try a new test."];
   return ['Keep going! 🌱', 'Every practice test helps you learn. Check the explanations below — the next one will feel easier.'];
+}
+
+/** Progress chips for the results screen, compared with her earlier attempts. */
+function progressChips(testId, r) {
+  const h = store.getHistory(testId);
+  const before = h.filter((a) => a.at < r.at);
+  const p = pct(r.score, r.total);
+  const chips = [];
+  let newBest = false;
+  if (!before.length) {
+    chips.push('<span aria-hidden="true">🌱</span> First test done!');
+  } else {
+    const prevBest = Math.max(...before.map((a) => pct(a.score, a.total)));
+    if (p > prevBest) {
+      newBest = true;
+      chips.push('<span aria-hidden="true">🏆</span> New personal best!');
+    }
+    const last = before[before.length - 1];
+    const diff = last.total === r.total ? r.score - last.score : p - pct(last.score, last.total);
+    const unit = last.total === r.total ? '' : '%';
+    if (diff > 0) chips.push(`<span aria-hidden="true">⬆️</span> +${diff}${unit} since last time`);
+  }
+  const week = h.filter((a) => a.at > r.at - 7 * DAY && a.at <= r.at).length;
+  if (week >= 2) chips.push(`<span aria-hidden="true">🔥</span> ${week} tests this week`);
+  return { html: chips.map((c) => `<li class="chip--win">${c}</li>`).join(''), newBest };
 }
 
 async function resultsView(stale) {
@@ -550,18 +737,22 @@ async function resultsView(stale) {
   const topics = [...missedBySection.entries()].sort((a, b) => b[1] - a[1]);
   const R = 52;
   const C = 2 * Math.PI * R;
+  const ringBand = p >= 80 ? '' : p >= 50 ? ' score-ring--mid' : ' score-ring--low';
+  const chips = progressChips(test.id, r);
 
   const review = r.items
     .map((x, i) => {
       const q = x.q;
-      const yourK = x.order.indexOf(x.picked);
-      const rightK = x.order.indexOf(q.answer);
+      const ctx = q.passage ? plain(q.passage) : '';
       return `
-      <details class="review-item ${x.correct ? 'is-ok' : 'is-bad'}">
+      <details class="review-item ${x.correct ? 'is-ok' : 'is-bad'}" data-section="${esc(q.section || 'Other')}">
         <summary>
           <span class="review-item__icon" aria-hidden="true">${x.correct ? '✓' : '✗'}</span>
           <span class="review-item__num">${i + 1}</span>
-          <span class="review-item__q">${esc(plain(q.question))}</span>
+          <span class="review-item__text">
+            ${ctx ? `<span class="review-item__ctx"><span aria-hidden="true">📖</span> ${esc(ctx.length > 90 ? ctx.slice(0, 90) + '…' : ctx)}</span>` : ''}
+            <span class="review-item__q">${esc(plain(q.question))}</span>
+          </span>
           <span class="sr-only">${x.correct ? 'correct' : 'incorrect'}</span>
           <span class="review-item__chev" aria-hidden="true"></span>
         </summary>
@@ -570,8 +761,8 @@ async function resultsView(stale) {
           ${q.image ? `<img class="review-item__img" src="${esc(testAsset(test, q.image))}" alt="${esc(q.imageAlt || '')}" loading="lazy">` : ''}
           <div class="rich review-item__stem">${trusted(q.question)}</div>
           <dl class="answer-pair">
-            <div class="${x.correct ? 'is-ok' : 'is-bad'}"><dt>Your answer</dt><dd>${yourK >= 0 ? `${LETTERS[yourK]}. ${inlineHtml(q.choices[x.picked])}` : '—'}</dd></div>
-            ${x.correct ? '' : `<div class="is-ok"><dt>Correct answer</dt><dd>${LETTERS[rightK]}. ${inlineHtml(q.choices[q.answer])}</dd></div>`}
+            <div class="${x.correct ? 'is-ok' : 'is-bad'}"><dt>Your answer</dt><dd>${answerLabel(q, x.order, x.picked)}</dd></div>
+            ${x.correct ? '' : `<div class="is-ok"><dt>Correct answer</dt><dd>${answerLabel(q, x.order, q.answer)}</dd></div>`}
           </dl>
           ${q.explanation ? `<div class="explain rich"><b>Why:</b> ${trusted(q.explanation)}</div>` : ''}
           <p class="review-item__section">Topic: ${esc(q.section || 'Other')}</p>
@@ -585,33 +776,40 @@ async function resultsView(stale) {
     <main class="page results">
       <div class="topbar">
         <a class="btn btn-quiet btn-small" href="#/"><span aria-hidden="true">←</span> Home</a>
-        <a class="btn btn-quiet btn-small" href="#/history/${encodeURIComponent(test.id)}"><span aria-hidden="true">📈</span> History</a>
+        <a class="btn btn-quiet btn-small" href="#/history/${encodeURIComponent(test.id)}"><span aria-hidden="true">📊</span> History</a>
       </div>
       <section class="card score-card ${p >= 90 ? 'score-card--great' : ''}">
         <p class="score-card__test">${esc(test.subject ? test.subject + ' · ' : '')}${esc(test.title || '')}</p>
-        <div class="score-ring" role="img" aria-label="Score ${r.score} out of ${r.total}, ${p} percent">
+        <div class="score-ring${ringBand}" role="img" aria-label="Score ${r.score} out of ${r.total}, ${p} percent">
           <svg viewBox="0 0 120 120" aria-hidden="true">
             <circle class="score-ring__track" cx="60" cy="60" r="${R}"></circle>
             <circle class="score-ring__value" cx="60" cy="60" r="${R}" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - p / 100)}" style="--c:${C}"></circle>
           </svg>
-          <div class="score-ring__label" aria-hidden="true"><strong>${r.score}/${r.total}</strong><span>${p}%</span></div>
+          <div class="score-ring__label" aria-hidden="true"><strong>${r.score}<small>/${r.total}</small></strong><span>${p}%</span></div>
         </div>
         <h1 tabindex="-1" data-autofocus>${head}</h1>
         <p class="score-card__msg">${sub}</p>
+        ${chips.html ? `<ul class="win-chips">${chips.html}</ul>` : ''}
         <div class="btn-row btn-row--center">
           <button class="btn btn-primary btn-big" type="button" data-action="new-test">New practice test</button>
           <a class="btn btn-secondary btn-big" href="#/">Home</a>
         </div>
       </section>
 
-      <section class="card">
+      ${
+        topics.length
+          ? `<section class="card">
         <h2>Topics to review</h2>
-        ${
-          topics.length
-            ? `<ul class="topics">${topics.map(([s, n]) => `<li><span class="topics__name">${esc(s)}</span><span class="topics__count">${n} missed</span></li>`).join('')}</ul>`
-            : `<p class="muted">Nothing to review — you got every question right! 🙌</p>`
-        }
-      </section>
+        <p class="muted small">Tap a topic to jump to the question you missed.</p>
+        <ul class="topics">${topics
+          .map(
+            ([s, n]) =>
+              `<li><button class="topic-chip" type="button" data-action="topic" data-section="${esc(s)}">${esc(s)} <span class="topic-chip__count" aria-label="${n} missed">${n}</span></button></li>`,
+          )
+          .join('')}</ul>
+      </section>`
+          : ''
+      }
 
       <section class="card">
         <div class="card__head">
@@ -629,7 +827,8 @@ async function resultsView(stale) {
     </main>`,
     { title: `Results · ${r.score}/${r.total}`, style: themeStyle(test) },
   );
-  if (p >= 90) confetti();
+  if (p >= 90) confetti(90);
+  else if (chips.newBest) confetti(40);
 
   const onClick = (e) => {
     const el = e.target.closest('[data-action]');
@@ -642,6 +841,13 @@ async function resultsView(stale) {
       const open = !all.every((d) => d.open);
       all.forEach((d) => (d.open = open));
       el.textContent = open ? 'Close all' : 'Open all';
+    } else if (el.dataset.action === 'topic') {
+      const item = [...app.querySelectorAll('.review-item.is-bad')].find((d) => d.dataset.section === el.dataset.section);
+      if (item) {
+        item.open = true;
+        item.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'start' });
+        item.querySelector('summary').focus({ preventScroll: true });
+      }
     }
   };
   app.addEventListener('click', onClick);
@@ -651,13 +857,13 @@ async function resultsView(stale) {
   };
 }
 
-function confetti() {
+function confetti(count = 90) {
   if (reducedMotion()) return;
   const box = document.createElement('div');
   box.className = 'confetti';
   box.setAttribute('aria-hidden', 'true');
   const colors = ['#0f9d78', '#ffc93c', '#ff6b6b', '#4f6bed', '#c56cf0', '#2ec4b6', '#ff9f43'];
-  for (let i = 0; i < 90; i++) {
+  for (let i = 0; i < count; i++) {
     const s = document.createElement('i');
     s.style.left = `${Math.random() * 100}%`;
     s.style.background = colors[i % colors.length];
@@ -675,11 +881,13 @@ function confetti() {
 // ---------------------------------------------------------------------------
 // History
 // ---------------------------------------------------------------------------
+const CHART_SLOTS = 15;
+
 async function historyView(testId, stale) {
   loadingView();
   const tests = await loadTests();
   if (stale()) return;
-  if (!tests.length) throw new Error('No tests have been added yet.');
+  if (!tests.length) throw new AppError('empty', 'No tests have been added yet.');
   let test = tests.find((t) => t.id === testId);
   if (!test) {
     // Default to the most recently taken test.
@@ -713,38 +921,35 @@ async function historyView(testId, stale) {
         <a class="btn btn-primary btn-big" href="#/test/${encodeURIComponent(test.id)}">Start practice test</a>
       </section>`;
   } else {
-    const recent = h.slice(-15);
+    const first = Math.max(0, h.length - CHART_SLOTS);
+    const recent = h.slice(first);
+    const recentAvg = Math.round(recent.reduce((s, a) => s + pct(a.score, a.total), 0) / recent.length);
+    let lastDay = '';
     const bars = recent
-      .map((a) => {
+      .map((a, i) => {
         const p = pct(a.score, a.total);
+        const day = shortDate(a.at);
+        const showDay = day !== lastDay;
+        lastDay = day;
+        const isBest = p === sum.bestPct;
         return `<li class="chart__col">
-            <div class="chart__plot"><span class="chart__bar" style="height:${Math.max(p, 1)}%"><span class="chart__val" aria-hidden="true">${p}</span></span></div>
-            <span class="chart__date" aria-hidden="true">${esc(formatDate(a.at).replace(/^\w+,?\s*/, ''))}</span>
-            <span class="sr-only">${esc(formatDateTime(a.at))}: ${a.score} out of ${a.total}</span>
+            <div class="chart__plot"><span class="chart__bar chart__bar--${band(p)}" style="height:${Math.max(p, 1)}%"><span class="chart__val" aria-hidden="true">${isBest ? '<span class="chart__star">★</span>' : ''}${p}</span></span></div>
+            <span class="chart__label" aria-hidden="true">#${first + i + 1}${showDay ? `<span class="chart__date">${esc(day)}</span>` : ''}</span>
+            <span class="sr-only">Test ${first + i + 1}, ${esc(formatDateTime(a.at))}: ${a.score} out of ${a.total}${isBest ? ', best score' : ''}</span>
           </li>`;
       })
       .join('');
+    const empty = Array.from({ length: CHART_SLOTS - recent.length }, () => '<li class="chart__col chart__col--empty" aria-hidden="true"></li>').join('');
 
-    // Per-section accuracy across all attempts.
-    const sec = new Map();
-    for (const a of h) {
-      for (const row of Array.isArray(a.items) ? a.items : []) {
-        if (!Array.isArray(row)) continue;
-        const s = row[1] || 'Other';
-        const e = sec.get(s) || { right: 0, total: 0 };
-        e.total++;
-        e.right += row[2] ? 1 : 0;
-        sec.set(s, e);
-      }
-    }
-    const secRows = [...sec.entries()]
-      .map(([s, e]) => ({ s, ...e, p: pct(e.right, e.total) }))
-      .sort((a, b) => a.p - b.p || b.total - a.total || a.s.localeCompare(b.s))
+    // Per-section accuracy across all attempts. Topics with only 1–2 answers are "not enough yet".
+    const secRows = sectionStats(h)
+      .map((x) => ({ ...x, na: x.total < MIN_TOPIC_SAMPLE }))
+      .sort((a, b) => a.na - b.na || a.p - b.p || b.total - a.total || a.s.localeCompare(b.s))
       .map((x) => {
-        const level = x.p >= 80 ? 'good' : x.p >= 60 ? 'ok' : 'weak';
-        const tag = { good: '✓ Strong', ok: '↗ Getting there', weak: '⚠ Needs review' }[level];
+        const level = x.na ? 'na' : band(x.p);
+        const tag = { good: '✓ Strong', ok: '↗ Getting there', weak: '⚠ Needs review', na: 'Not enough yet' }[level];
         return `<li class="acc acc--${level}">
-            <div class="acc__top"><span class="acc__name">${esc(x.s)} <span class="acc__tag">${tag}</span></span><span class="acc__num">${x.right}/${x.total} · <b>${x.p}%</b></span></div>
+            <div class="acc__top"><span class="acc__name">${esc(x.s)} <span class="acc__tag">${tag}</span></span><span class="acc__num">${x.right} of ${x.total} right · <b>${x.p}%</b></span></div>
             <div class="acc__track"><span style="width:${Math.max(x.p, 2)}%"></span></div>
           </li>`;
       })
@@ -757,9 +962,9 @@ async function historyView(testId, stale) {
         const p = pct(a.score, a.total);
         const missed = Array.isArray(a.missed) ? a.missed : [];
         return `<li class="attempt">
-            <div class="attempt__score ${p >= 80 ? 'is-good' : p >= 60 ? 'is-ok' : 'is-weak'}"><strong>${a.score}/${a.total}</strong><span>${p}%</span></div>
+            <div class="attempt__score is-${band(p)}"><strong>${a.score}/${a.total}</strong><span>${p}%</span></div>
             <div class="attempt__info">
-              <p class="attempt__date">${esc(formatDateTime(a.at))}</p>
+              <p class="attempt__date">${esc(formatRelative(a.at))}</p>
               ${missed.length ? `<p class="attempt__missed"><span class="muted">Missed:</span> ${missed.map((s) => `<span class="chip">${esc(s)}</span>`).join(' ')}</p>` : `<p class="attempt__missed muted">No mistakes 🌟</p>`}
             </div>
           </li>`;
@@ -769,20 +974,23 @@ async function historyView(testId, stale) {
     body = `
       <dl class="stats stats--big">
         <div class="stat"><dt>Tests taken</dt><dd>${sum.attempts}</dd></div>
-        <div class="stat"><dt>Best</dt><dd>${pct(sum.best.score, sum.best.total)}%</dd></div>
+        <div class="stat"><dt>Best</dt><dd>${sum.bestPct}%</dd></div>
         <div class="stat"><dt>Average</dt><dd>${sum.avg}%</dd></div>
         <div class="stat"><dt>Last</dt><dd>${pct(sum.last.score, sum.last.total)}%</dd></div>
       </dl>
       <section class="card">
         <h2>Recent scores <span class="muted small">(last ${recent.length}, %)</span></h2>
-        <div class="chart" role="group" aria-label="Bar chart of the last ${recent.length} scores">
-          <div class="chart__grid" aria-hidden="true"><span style="top:0"><b>100</b></span><span style="top:50%"><b>50</b></span><span style="top:100%"><b>0</b></span></div>
-          <ol class="chart__bars">${bars}</ol>
+        <div class="chart" role="group" aria-label="Bar chart of the last ${recent.length} scores. Average ${recentAvg} percent.">
+          <div class="chart__grid" aria-hidden="true">
+            <span style="top:0"><b>100</b></span><span style="top:50%"><b>50</b></span><span style="top:100%"><b>0</b></span>
+            ${recent.length > 1 ? `<span class="chart__avg" style="top:${100 - recentAvg}%"><i>avg ${recentAvg}</i></span>` : ''}
+          </div>
+          <ol class="chart__bars">${bars}${empty}</ol>
         </div>
       </section>
       <section class="card">
         <h2>Accuracy by topic</h2>
-        <p class="muted small">All questions answered in finished tests, weakest topics first.</p>
+        <p class="muted small">All questions answered in finished tests, weakest topics first. Topics with fewer than ${MIN_TOPIC_SAMPLE} answers are listed last.</p>
         <ul class="acc-list">${secRows}</ul>
       </section>
       <section class="card">
@@ -801,7 +1009,7 @@ async function historyView(testId, stale) {
         <a class="btn btn-quiet btn-small" href="#/"><span aria-hidden="true">←</span> Home</a>
       </div>
       <header class="page-head">
-        <h1 tabindex="-1" data-autofocus><span aria-hidden="true">📈</span> History</h1>
+        <h1 tabindex="-1" data-autofocus><span aria-hidden="true">📊</span> History</h1>
         <p class="muted">${th.emoji} ${esc(test.subject ? test.subject + ' · ' : '')}${esc(test.title || test.id)}</p>
       </header>
       ${tabs}
@@ -818,7 +1026,7 @@ async function historyView(testId, stale) {
       body: `This deletes all saved scores for "${esc(test.title || test.id)}". This can't be undone.`,
       ok: 'Clear history',
       cancel: 'Cancel',
-      danger: true,
+      okClass: 'btn-danger',
     });
     if (ok) {
       store.clearHistory(test.id);
@@ -832,14 +1040,17 @@ async function historyView(testId, stale) {
 // ---------------------------------------------------------------------------
 // Overlays: confirm dialog + image zoom
 // ---------------------------------------------------------------------------
-let lastFocus = null;
-
 function closeOverlays() {
-  document.querySelectorAll('.overlay').forEach((o) => o.dispatchEvent(new CustomEvent('close-overlay')));
+  document.querySelectorAll('.overlay').forEach((o) => o.dispatchEvent(new CustomEvent('close-overlay', { detail: { route: true } })));
 }
 
+const topOverlay = () => {
+  const all = document.querySelectorAll('.overlay');
+  return all.length ? all[all.length - 1] : null;
+};
+
 function openOverlay(className, html, label) {
-  lastFocus = document.activeElement;
+  const lastFocus = document.activeElement;
   const o = document.createElement('div');
   o.className = `overlay ${className}`;
   o.setAttribute('role', 'dialog');
@@ -849,22 +1060,23 @@ function openOverlay(className, html, label) {
   document.body.appendChild(o);
   document.body.classList.add('has-overlay');
   app.setAttribute('aria-hidden', 'true');
-  const close = () => {
-    o.remove();
-    if (!document.querySelector('.overlay')) {
-      document.body.classList.remove('has-overlay');
-      app.removeAttribute('aria-hidden');
-    }
-    if (lastFocus && document.contains(lastFocus)) lastFocus.focus({ preventScroll: true });
-  };
-  o.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') o.dispatchEvent(new CustomEvent('close-overlay'));
-    if (e.key === 'Tab') {
-      // keep focus inside the dialog
+
+  // Listen on the document (not the overlay) so Escape and the Tab trap still work when focus
+  // has dropped to <body>, e.g. after tapping the zoomed picture.
+  const onKey = (e) => {
+    if (topOverlay() !== o) return;
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      e.stopPropagation();
+      o.dispatchEvent(new CustomEvent('close-overlay'));
+    } else if (e.key === 'Tab') {
       const f = [...o.querySelectorAll('button, [href], [tabindex]:not([tabindex="-1"])')];
       if (!f.length) return;
       const i = f.indexOf(document.activeElement);
-      if (e.shiftKey && i <= 0) {
+      if (i < 0) {
+        e.preventDefault();
+        (e.shiftKey ? f[f.length - 1] : f[0]).focus();
+      } else if (e.shiftKey && i === 0) {
         e.preventDefault();
         f[f.length - 1].focus();
       } else if (!e.shiftKey && i === f.length - 1) {
@@ -872,11 +1084,25 @@ function openOverlay(className, html, label) {
         f[0].focus();
       }
     }
-  });
+  };
+  document.addEventListener('keydown', onKey, true);
+
+  let closed = false;
+  const close = () => {
+    if (closed) return;
+    closed = true;
+    document.removeEventListener('keydown', onKey, true);
+    o.remove();
+    if (!document.querySelector('.overlay')) {
+      document.body.classList.remove('has-overlay');
+      app.removeAttribute('aria-hidden');
+    }
+    if (lastFocus && document.contains(lastFocus) && lastFocus !== document.body) lastFocus.focus({ preventScroll: true });
+  };
   return { o, close };
 }
 
-function confirmDialog({ title, body, ok = 'OK', cancel = 'Cancel', danger = false }) {
+function confirmDialog({ title, body, ok = 'OK', cancel = 'Cancel', okClass = 'btn-primary', cancelClass = 'btn-secondary' }) {
   return new Promise((resolve) => {
     const { o, close } = openOverlay(
       'overlay--dialog',
@@ -884,8 +1110,8 @@ function confirmDialog({ title, body, ok = 'OK', cancel = 'Cancel', danger = fal
          <h2 class="dialog__title">${esc(title)}</h2>
          <p class="dialog__body">${body}</p>
          <div class="dialog__actions">
-           <button class="btn btn-secondary" type="button" data-r="0">${esc(cancel)}</button>
-           <button class="btn ${danger ? 'btn-danger' : 'btn-primary'}" type="button" data-r="1">${esc(ok)}</button>
+           <button class="btn ${okClass}" type="button" data-r="1">${esc(ok)}</button>
+           <button class="btn ${cancelClass}" type="button" data-r="0">${esc(cancel)}</button>
          </div>
        </div>`,
       title,
@@ -903,26 +1129,58 @@ function confirmDialog({ title, body, ok = 'OK', cancel = 'Cancel', danger = fal
       if (b) finish(b.dataset.r === '1');
       else if (e.target === o) finish(false);
     });
+    // The safe choice ("Keep going" / "Cancel") gets focus.
     o.querySelector('[data-r="0"]').focus();
   });
 }
 
+/**
+ * Full-screen picture. Opening it adds a history entry (same URL), so the iPad back swipe just
+ * closes the picture instead of leaving the quiz.
+ */
 function openZoom(img) {
   if (!img) return;
   const { o, close } = openOverlay(
     'overlay--zoom',
     `<div class="zoom__bar">
-       <span class="zoom__hint">Pinch or tap the picture to zoom</span>
+       <span class="zoom__hint">Pinch to zoom · tap to enlarge</span>
        <button class="btn btn-small zoom__close" type="button" data-close>✕ Close</button>
      </div>
-     <div class="zoom__stage"><img src="${esc(img.getAttribute('src'))}" alt="${esc(img.alt)}"></div>`,
+     <div class="zoom__stage" tabindex="-1"><img src="${esc(img.getAttribute('src'))}" alt="${esc(img.alt)}"></div>`,
     'Enlarged picture',
   );
-  o.addEventListener('close-overlay', close);
+  let pushed = false;
+  try {
+    history.pushState({ tsqZoom: true }, '');
+    pushed = true;
+  } catch {
+    /* ignore */
+  }
+  const onPop = () => {
+    pushed = false;
+    shut();
+  };
+  const shut = () => {
+    window.removeEventListener('popstate', onPop);
+    close();
+  };
+  // Closing from the UI: step back over our history entry (that fires popstate → shut).
+  const closeFromUi = () => {
+    if (pushed && history.state && history.state.tsqZoom) history.back();
+    else shut();
+  };
+  window.addEventListener('popstate', onPop);
+  o.addEventListener('close-overlay', (e) => {
+    // Closed by Escape: also drop the history entry. Closed by a route change: just close.
+    if (e.detail && e.detail.route) shut();
+    else closeFromUi();
+  });
   o.addEventListener('click', (e) => {
-    if (e.target.closest('[data-close]')) close();
-    else if (e.target.tagName === 'IMG') o.classList.toggle('is-zoomed');
-    else if (e.target.classList.contains('zoom__stage') && !o.classList.contains('is-zoomed')) close();
+    if (e.target.closest('[data-close]')) closeFromUi();
+    else if (e.target.tagName === 'IMG') {
+      o.classList.toggle('is-zoomed');
+      o.querySelector('.zoom__stage').focus({ preventScroll: true });
+    } else if (e.target.classList.contains('zoom__stage') && !o.classList.contains('is-zoomed')) closeFromUi();
   });
   o.querySelector('[data-close]').focus();
 }
