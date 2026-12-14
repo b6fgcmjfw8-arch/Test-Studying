@@ -1,0 +1,11 @@
+[
+  {
+    "id": "science7-plants",
+    "title": "Plants for Food and Fibre",
+    "subject": "Science 7",
+    "description": "Plant structures and processes, reproduction, soil, uses of plants, pests and sustainability.",
+    "path": "tests/science7-plants/questions.json",
+    "questionsPerTest": 10,
+    "mix": { "easy": 3, "medium": 4, "hard": 3 }
+  }
+]
