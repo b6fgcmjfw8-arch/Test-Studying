@@ -1,0 +1,498 @@
+[
+  {
+    "id": "pt-001",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "practice-test",
+    "group": "seed-plants",
+    "question": "Which of the following is not true about seeds?",
+    "choices": [
+      "Cones are types of seed clusters.",
+      "Seeds contain an embryo plant.",
+      "Seeds contain a small food supply.",
+      "All plants produce seeds."
+    ],
+    "answer": 3,
+    "explanation": "Not every plant makes seeds (ferns, for example, do not). Seed plants are one group, and their seeds hold an embryo and a food supply."
+  },
+  {
+    "id": "pt-002",
+    "section": "Plant Structures",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "practice-test",
+    "group": "seed-plants",
+    "passage": "<p>Flowers<br>Leaves<br>Roots<br>Stems<br>Seeds</p>",
+    "question": "What is the best heading for the list in the box?",
+    "choices": [
+      "Parts of Plants",
+      "Parts of Seed Plants",
+      "Parts of Organisms",
+      "Parts of Ferns"
+    ],
+    "answer": 1,
+    "explanation": "Flowers and seeds are only made by seed plants, so \"Parts of Seed Plants\" fits the whole list best."
+  },
+  {
+    "id": "pt-003",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "practice-test",
+    "passage": "<p>Water travels from the roots to the leaves through tiny tubes called vascular bundles. Water particles are attracted to one another. This attraction causes the water particles to “stick” to one another. The water particles are also attracted to the sides of the tiny tubes. This attraction, along with the attraction between the water particles themselves, helps to move the water up inside the plant.</p>",
+    "question": "The process described is referred to as",
+    "choices": [
+      "capillary action.",
+      "osmosis.",
+      "transpiration.",
+      "diffusion."
+    ],
+    "answer": 0,
+    "explanation": "Capillary action is when water particles stick to each other and to the sides of the tiny tubes, which helps pull water up from the roots."
+  },
+  {
+    "id": "pt-004",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "The main purpose of cellular respiration is",
+    "choices": [
+      "to produce food for the plant.",
+      "to release energy from food the plant has stored.",
+      "to produce oxygen.",
+      "to use water."
+    ],
+    "answer": 1,
+    "explanation": "Cellular respiration turns sugar and oxygen into carbon dioxide, water and ENERGY. Making food and oxygen is the job of photosynthesis."
+  },
+  {
+    "id": "pt-005",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "Substances move in and out of a cell through",
+    "choices": [
+      "pores.",
+      "chloroplasts.",
+      "the cell’s nucleus.",
+      "chlorophyll."
+    ],
+    "answer": 0,
+    "explanation": "Tiny openings (pores) let substances pass in and out of a cell. Chloroplasts and chlorophyll are used for photosynthesis, not for letting things through."
+  },
+  {
+    "id": "pt-006",
+    "section": "Plant Processes",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "practice-test",
+    "group": "osmosis-diffusion",
+    "question": "The movement of a substance from an area of higher concentration to an area of lower concentration is",
+    "choices": [
+      "diffusion.",
+      "transpiration.",
+      "evaporation.",
+      "active transport."
+    ],
+    "answer": 0,
+    "explanation": "Diffusion is particles moving from where there are lots of them (high concentration) to where there are few (low concentration)."
+  },
+  {
+    "id": "pt-007",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "A plant absorbs water from the soil to its roots through the process of",
+    "choices": [
+      "transpiration.",
+      "photosynthesis.",
+      "osmosis.",
+      "cellular respiration."
+    ],
+    "answer": 2,
+    "explanation": "Osmosis is the diffusion of water through a membrane. Water moves from the wet soil into the root cells this way."
+  },
+  {
+    "id": "pt-008",
+    "section": "Plant Processes",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "Gas exchange in plants occurs when",
+    "choices": [
+      "carbon dioxide and oxygen enter and leave the plant.",
+      "carbon dioxide and nitrogen trade places in a plant.",
+      "gases leave the plant through the roots.",
+      "stems and leaves are unable to take in gases from the air."
+    ],
+    "answer": 0,
+    "explanation": "Gas exchange means gases go in and out. Plants let carbon dioxide and oxygen in and out through the stomata in their leaves."
+  },
+  {
+    "id": "pt-009",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "A seedling is able to carry out photosynthesis when",
+    "choices": [
+      "it has developed roots.",
+      "it has germinated.",
+      "it has used up all the stored food from the seed.",
+      "it has developed roots and leaves."
+    ],
+    "answer": 3,
+    "explanation": "A seedling needs roots to take in water and leaves to trap sunlight before it can make its own food by photosynthesis."
+  },
+  {
+    "id": "pt-010",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "Bees are important for fruit farmers because",
+    "choices": [
+      "they keep away many harmful insects.",
+      "they discourage fruit from being picked before it is ripe.",
+      "they pollinate the flowers on the fruit trees.",
+      "it is not possible to harvest fruit without bees first stinging each piece of fruit."
+    ],
+    "answer": 2,
+    "explanation": "Bees carry pollen from flower to flower. The bee spreads pollen over more crops than any other insect, and fruit forms only after flowers are pollinated."
+  },
+  {
+    "id": "pt-011",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "Which of the following are necessary for seeds to germinate?",
+    "choices": [
+      "warmth and moisture.",
+      "moisture and sunlight.",
+      "warmth and sunlight.",
+      "soil and sunlight."
+    ],
+    "answer": 0,
+    "explanation": "A seed stays inactive until the right conditions (warmth and moisture) let it germinate. It doesn't need sunlight yet because it uses its own stored food."
+  },
+  {
+    "id": "pt-012",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "Runners, rhizomes, cuttings, and suckers are all",
+    "choices": [
+      "varieties of potatoes.",
+      "types of vegetative reproduction.",
+      "ways of using seeds to propagate plants.",
+      "no longer used by farmers to reproduce seed plants."
+    ],
+    "answer": 1,
+    "explanation": "Each of these grows a new plant from a parent's stem or root without seeds. That is vegetative (asexual) reproduction."
+  },
+  {
+    "id": "pt-013",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "practice-test",
+    "passage": "<p>Ben went to visit his cousin at Elmpoint Colony. At Elmpoint they grew sunflowers in their garden. He was surprised to see that the flower of the sunflower followed the sun as it made its way across the sky each day. It always faced the sun.</p>",
+    "question": "The sunflower following the sun as it crossed the sky each day is an example of",
+    "choices": [
+      "an adaptation.",
+      "selective breeding.",
+      "condensation.",
+      "a pioneer species."
+    ],
+    "answer": 0,
+    "explanation": "Turning to face the sun helps the sunflower get more light. A feature that helps a plant survive in its environment is an adaptation."
+  },
+  {
+    "id": "pt-014",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "Which of the following tells about things that all plants need?",
+    "choices": [
+      "water, nutrients, space, soil",
+      "nutrients, sunlight, soil, space",
+      "space, soil, sunlight, space",
+      "light, water, nutrients, space"
+    ],
+    "answer": 3,
+    "explanation": "The notes say all plants need the right amount of light, water, nutrients and space. Soil is not on the list, since hydroponic plants grow without it."
+  },
+  {
+    "id": "pt-015",
+    "section": "Plants in the Environment",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "practice-test",
+    "passage": "<ul><li>Provide oxygen</li><li>Provide shelter</li><li>Build up soil</li><li>Prevent soil erosion</li><li>__________</li></ul>",
+    "question": "Judy’s teacher asked her to make a list of the roles that plants play in the environment. When she showed the list to her teacher, Judy’s teacher said she was missing one thing. Which of the following was Judy missing?",
+    "choices": [
+      "provides food",
+      "consumes other organisms",
+      "gets rid of bacteria",
+      "leaves shed water"
+    ],
+    "answer": 0,
+    "explanation": "Plants are producers: they make their own food and become food for other living things. That role is missing from Judy's list."
+  },
+  {
+    "id": "pt-016",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "Which of the following is not a use of plants for fibre?",
+    "choices": [
+      "making cotton into thread and weaving into cloth",
+      "eating the fruit from an apple tree",
+      "using the husks of coconuts as insulation",
+      "cutting logs into lumber to make furniture"
+    ],
+    "answer": 1,
+    "explanation": "Fibre is plant tissue used for things like cloth, insulation and lumber. Eating an apple uses the plant for food, not fibre."
+  },
+  {
+    "id": "pt-017",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "practice-test",
+    "group": "spruce-scurvy",
+    "passage": "<p>In 1535, Haudenosaunee people showed Jacques Cartier and his men how to cure scurvy with a tea made from white spruce and hemlock.</p>",
+    "question": "From the information you can conclude that the Haudenosaunee knew",
+    "choices": [
+      "how to keep the European explorers from their lands.",
+      "why it was necessary to eat fresh fruits and vegetables each day.",
+      "how to use plants to make medicines.",
+      "how to use plants as poisons."
+    ],
+    "answer": 2,
+    "explanation": "A tea made from white spruce and hemlock that cures scurvy is a medicine. So the Haudenosaunee knew how to make medicines from plants."
+  },
+  {
+    "id": "pt-018",
+    "section": "Sustainability",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "One of the keys to making living resources sustainable is to",
+    "choices": [
+      "use all of the resource up before other countries use it.",
+      "take only what you need.",
+      "use clear cutting when harvesting trees.",
+      "make sure other people do not use what you want to use."
+    ],
+    "answer": 1,
+    "explanation": "Sustainable means a resource can last far into the future. Taking only what you need leaves enough to grow back."
+  },
+  {
+    "id": "pt-019",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "Humus is",
+    "choices": [
+      "loam soil.",
+      "found only in northern parts of Alberta.",
+      "partly decomposed organic matter.",
+      "plant matter found along river banks."
+    ],
+    "answer": 2,
+    "explanation": "Humus is soil made of partly decayed organic matter: dead plants and animals that decomposers have started to break down."
+  },
+  {
+    "id": "pt-020",
+    "section": "Soil",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "practice-test",
+    "passage": "<p>The gardener asked Peter to make a list of the characteristics of clay soil. Here is Peter’s list.</p><p>i. Feels slippery when wet<br>ii. Sticks together if you squeeze it when it is wet<br>iii. Lots of mineral particles and little humus<br>iv. Particles have a coarse texture<br>v. Holds water very well</p>",
+    "question": "The gardener told Peter that one thing on his list was incorrect. Which item was it?",
+    "choices": [
+      "i",
+      "ii",
+      "iii",
+      "iv"
+    ],
+    "answer": 3,
+    "shuffle": false,
+    "explanation": "Clay soil has a FINE texture with very small particles, so \"coarse texture\" is wrong. All the other items describe clay correctly."
+  },
+  {
+    "id": "pt-021",
+    "section": "Soil Practices",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "Irrigation can degrade soil because",
+    "choices": [
+      "it can cause dissolved salts to make their way to the surface, leaving a white powdery coating on the soil’s surface.",
+      "it can dissolve minerals present in the soil.",
+      "it can speed up the life cycle of a plant.",
+      "it supports more plant growth in a particular area."
+    ],
+    "answer": 0,
+    "explanation": "Too much irrigation water brings dissolved salts up to the surface, where they leave a white crust (salinization), and salty soil can act like a drought. Water dissolving minerals is not the harm by itself; the salt left on top is."
+  },
+  {
+    "id": "pt-022",
+    "section": "Soil Practices",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "When crop rotation is being practiced, the best plants to use would be those that",
+    "choices": [
+      "use the same types of nutrients.",
+      "use different types of nutrients.",
+      "require irrigation.",
+      "require a great deal of fertilizer."
+    ],
+    "answer": 1,
+    "explanation": "In crop rotation, each crop uses nutrients the other crops don't need, which keeps the balance of nutrients in the soil."
+  },
+  {
+    "id": "pt-023",
+    "section": "Yield & Technology",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "Hydroponics, irrigation, and greenhouses are alike because",
+    "choices": [
+      "they reduce the amount of work a farmer has to do.",
+      "they are not practised by farmers in northern Alberta.",
+      "they all use technology to produce and harvest plants.",
+      "they reduce the amount it costs to raise a crop."
+    ],
+    "answer": 2,
+    "explanation": "All three are technologies that control growing conditions (water, nutrients, temperature) to grow plants and increase yield."
+  },
+  {
+    "id": "pt-024",
+    "section": "Selective Breeding",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "The goal of selective breeding is",
+    "choices": [
+      "to always get the largest plants possible.",
+      "to develop varieties of plants with specific traits.",
+      "to make plants more alike.",
+      "genetic engineering."
+    ],
+    "answer": 1,
+    "explanation": "Selective breeding means choosing plants with the traits people want (like disease resistance or hardiness) and breeding them to make new varieties."
+  },
+  {
+    "id": "pt-025",
+    "section": "Selective Breeding",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "practice-test",
+    "passage": "<p>In western Canada, canola is grown. The yellow flowers produce pods containing tiny round seeds. Each seed contains about 40% oil which is valued because of its health benefits. Through genetic engineering, canola plants can be protected against insect damage and some herbicides. There is some concern that canola plants might cross-pollinate with wild mustard and produce a “super weed.” A super weed might not be easily controlled.</p>",
+    "question": "From the above you can infer that experts are concerned about",
+    "choices": [
+      "an unintended consequence.",
+      "wild mustard taking over the canola crop.",
+      "the lessening of the health benefits of canola.",
+      "farmers not being able to plant the genetically engineered canola."
+    ],
+    "answer": 0,
+    "explanation": "Nobody planned to make a \"super weed.\" A side effect that people did not plan or think about is an unintended consequence."
+  },
+  {
+    "id": "pt-026",
+    "section": "Pests & Pest Control",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "practice-test",
+    "group": "grasshopper-table",
+    "passage": "<p>Scientists decided to compare how well an insecticide killed grasshoppers with how well biological control was in killing grasshoppers. They made a chart to show their results.</p><table><tr><th>Time</th><th>Using Insecticide (number of grasshoppers/m<sup>2</sup>)</th><th>Using Biological Control (number of grasshoppers/m<sup>2</sup>)</th></tr><tr><td>Before treatment</td><td>50</td><td>50</td></tr><tr><td>After one day of treatment</td><td>5</td><td>45</td></tr><tr><td>After three days of treatment</td><td>15</td><td>30</td></tr><tr><td>After one week of treatment</td><td>18</td><td>20</td></tr><tr><td>After three weeks of treatment</td><td>20</td><td>20</td></tr></table>",
+    "question": "From the information above you can conclude that",
+    "choices": [
+      "biological control is not effective in reducing the number of grasshoppers.",
+      "insecticides are not effective in reducing the number of grasshoppers.",
+      "insecticides are harmful to the health of other organisms.",
+      "biological control takes longer to work than insecticides."
+    ],
+    "answer": 3,
+    "explanation": "Biological control took about a week to bring the grasshoppers down to 20, while the insecticide cut them to 5 in one day. So biological control works, but more slowly."
+  },
+  {
+    "id": "pt-027",
+    "section": "Pests & Pest Control",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "practice-test",
+    "group": "grasshopper-table",
+    "passage": "<p>Scientists decided to compare how well an insecticide killed grasshoppers with how well biological control was in killing grasshoppers. They made a chart to show their results.</p><table><tr><th>Time</th><th>Using Insecticide (number of grasshoppers/m<sup>2</sup>)</th><th>Using Biological Control (number of grasshoppers/m<sup>2</sup>)</th></tr><tr><td>Before treatment</td><td>50</td><td>50</td></tr><tr><td>After one day of treatment</td><td>5</td><td>45</td></tr><tr><td>After three days of treatment</td><td>15</td><td>30</td></tr><tr><td>After one week of treatment</td><td>18</td><td>20</td></tr><tr><td>After three weeks of treatment</td><td>20</td><td>20</td></tr></table>",
+    "question": "From the information above you can conclude that",
+    "choices": [
+      "biological control is better than insecticides.",
+      "insecticides work more quickly than biological control.",
+      "biological control does not really work.",
+      "insecticides are harmful to the environment."
+    ],
+    "answer": 1,
+    "explanation": "After one day, the insecticide left only 5 grasshoppers but biological control still had 45, so insecticides work faster. The table says nothing about which is better or about harm to the environment."
+  },
+  {
+    "id": "pt-028",
+    "section": "Sustainability",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "Environmental management is",
+    "choices": [
+      "balancing the needs of humans with the needs of the environment.",
+      "using monoculture as a farming practice.",
+      "only necessary in countries where the population is low.",
+      "is not practised in Canada because of Canada’s rich soils."
+    ],
+    "answer": 0,
+    "explanation": "The notes define environmental management as balancing the needs of humans with the needs of the environment."
+  },
+  {
+    "id": "pt-029",
+    "section": "Sustainability",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "An economic benefit of sustainable management practices is that",
+    "choices": [
+      "fields can be taken out of production until they are more fertile.",
+      "more people will move to cities because there will be less farm work.",
+      "the same field can be very productive for years to come.",
+      "farmers will get more for some crops than others."
+    ],
+    "answer": 2,
+    "explanation": "Economic means money. Sustainable practices keep the soil healthy, so the same field keeps producing good crops (and income) for many years."
+  },
+  {
+    "id": "pt-030",
+    "section": "Sustainability",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "practice-test",
+    "question": "A social benefit of good environmental management is",
+    "choices": [
+      "a farmer will be able to provide jobs for people who work for the farmer, enabling them to help build the community in which they work.",
+      "farmers will move to cities because they are no longer able to farm.",
+      "crop rotation will mean that people will have less choice in the foods they eat.",
+      "people will use fewer chemicals."
+    ],
+    "answer": 0,
+    "explanation": "Social benefits are about people and communities. A farm that can keep going provides jobs, which helps build the community."
+  }
+]

@@ -1,0 +1,706 @@
+[
+  {
+    "id": "sp-001",
+    "section": "Plant Structures",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which group of plants is the largest group of plants in the world?",
+    "choices": [
+      "Seed plants",
+      "Mosses",
+      "Ferns",
+      "Algae"
+    ],
+    "answer": 0,
+    "explanation": "Seed plants are the largest group of plants in the world. They have roots, stems, leaves, and flowers or cones."
+  },
+  {
+    "id": "sp-002",
+    "section": "Plant Structures",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which plant structure absorbs water from the soil and anchors the plant?",
+    "choices": [
+      "Roots",
+      "Leaves",
+      "Flowers",
+      "Seeds"
+    ],
+    "answer": 0,
+    "explanation": "Roots absorb water and dissolved nutrients, and they anchor the plant in the soil."
+  },
+  {
+    "id": "sp-003",
+    "section": "Plant Structures",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which plant structure produces food for the plant?",
+    "choices": [
+      "Leaves",
+      "Roots",
+      "Seeds",
+      "Cones"
+    ],
+    "answer": 0,
+    "explanation": "Leaves make the plant's food. They trap the sun's energy to do it."
+  },
+  {
+    "id": "sp-004",
+    "section": "Plant Structures",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What two things are found inside a seed?",
+    "choices": [
+      "An embryo and a food supply",
+      "Pollen and nectar",
+      "Root hairs and soil",
+      "Petals and sepals"
+    ],
+    "answer": 0,
+    "explanation": "A seed holds an embryo that will grow into a new plant, plus a food supply for that embryo."
+  },
+  {
+    "id": "sp-005",
+    "section": "Plant Processes",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What is the name of the green pigment in leaves?",
+    "choices": [
+      "Chlorophyll",
+      "Cotyledon",
+      "Xylem",
+      "Nectar"
+    ],
+    "answer": 0,
+    "explanation": "Chlorophyll is the pigment that makes leaves green. It helps trap the sun's energy."
+  },
+  {
+    "id": "sp-006",
+    "section": "Plant Processes",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What is the loss of water from a plant through evaporation called?",
+    "choices": [
+      "Transpiration",
+      "Osmosis",
+      "Active transport",
+      "Photosynthesis"
+    ],
+    "answer": 0,
+    "explanation": "Transpiration is the loss of water through evaporation, mostly from the leaves."
+  },
+  {
+    "id": "sp-007",
+    "section": "Plant Processes",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "In photosynthesis, leaves use carbon dioxide and water to make sugar. Which gas do they give off?",
+    "choices": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "answer": 0,
+    "explanation": "Photosynthesis makes sugar and gives off oxygen. Carbon dioxide is taken in, not given off."
+  },
+  {
+    "id": "sp-008",
+    "section": "Plant Processes",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which process uses energy to move nutrients in and out of a plant?",
+    "choices": [
+      "Active transport",
+      "Diffusion",
+      "Osmosis",
+      "Capillary action"
+    ],
+    "answer": 0,
+    "explanation": "Active transport is the process that needs energy. It lets the plant get nutrients no matter the concentration."
+  },
+  {
+    "id": "sp-009",
+    "section": "Plant Structures",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which plant structure provides a pathway for water and food to move through the plant?",
+    "choices": [
+      "Stem",
+      "Seed",
+      "Flower",
+      "Cone"
+    ],
+    "answer": 0,
+    "explanation": "The stem is the plant's pathway. It carries water and food between the roots and the leaves."
+  },
+  {
+    "id": "sp-010",
+    "section": "Plant Structures",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What is the main job of a flower?",
+    "choices": [
+      "Reproduction",
+      "Making food",
+      "Anchoring the plant",
+      "Storing water"
+    ],
+    "answer": 0,
+    "explanation": "A flower usually has both male and female parts, so its job is reproduction (making seeds)."
+  },
+  {
+    "id": "sp-011",
+    "section": "Plant Structures",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Seed plants have roots, stems, leaves, and either flowers or ____.",
+    "choices": [
+      "Cones",
+      "Bulbs",
+      "Spores",
+      "Tubers"
+    ],
+    "answer": 0,
+    "explanation": "Seed plants have roots, stems, leaves, and either flowers or cones. Cone-bearing trees like pines make their seeds in cones."
+  },
+  {
+    "id": "sp-012",
+    "section": "Plant Structures",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "True or false: Leaves allow water to exit the plant.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "explanation": "True. Leaves let water leave the plant as water vapour. This loss of water is transpiration."
+  },
+  {
+    "id": "sp-013",
+    "section": "Plant Processes",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "True or false: Cellular respiration releases oxygen into the air.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "explanation": "False. Cellular respiration lets oxygen IN and releases carbon dioxide. Photosynthesis is the process that gives off oxygen."
+  },
+  {
+    "id": "sp-014",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Osmosis is a special type of which other process?",
+    "choices": [
+      "Diffusion",
+      "Transpiration",
+      "Photosynthesis",
+      "Active transport"
+    ],
+    "answer": 0,
+    "explanation": "Osmosis is the diffusion of water through a differentially permeable membrane, so it is a kind of diffusion."
+  },
+  {
+    "id": "sp-015",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "tf",
+    "source": "new",
+    "question": "True or false: Osmosis is the movement of any particles from high to low concentration.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "explanation": "False. That describes diffusion. Osmosis is only WATER moving through a differentially permeable membrane."
+  },
+  {
+    "id": "sp-016",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Ava ties a clear plastic bag around some leaves on a plant. The next day, there are water drops inside the bag. Which process caused this?",
+    "choices": [
+      "Transpiration",
+      "Osmosis",
+      "Photosynthesis",
+      "Active transport"
+    ],
+    "answer": 0,
+    "explanation": "The leaves lost water by evaporation, which is transpiration. The water vapour collected inside the bag as drops."
+  },
+  {
+    "id": "sp-017",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Noah puts a celery stalk in red-coloured water. Later, the red colour has moved up the thin tubes in the stem to the leaves. Which process helps pull the water up the thin tubes?",
+    "choices": [
+      "Capillary action",
+      "Photosynthesis",
+      "Active transport",
+      "Cellular respiration"
+    ],
+    "answer": 0,
+    "explanation": "Water particles are attracted to each other and to the sides of the tubes, so capillary action pulls water up the stem."
+  },
+  {
+    "id": "sp-018",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A plant lets oxygen into its cells and releases carbon dioxide. What is this gas exchange process called?",
+    "choices": [
+      "Cellular respiration",
+      "Photosynthesis",
+      "Transpiration",
+      "Osmosis"
+    ],
+    "answer": 0,
+    "explanation": "Cellular respiration is a gas exchange process: the plant lets oxygen into its cells and releases carbon dioxide. Photosynthesis does the opposite and gives off oxygen."
+  },
+  {
+    "id": "sp-019",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which is the word equation for cellular respiration?",
+    "choices": [
+      "Sugar + Oxygen → Carbon Dioxide + Water + Energy",
+      "Carbon Dioxide + Water + Energy → Sugar + Oxygen",
+      "Sugar + Carbon Dioxide → Oxygen + Water + Energy",
+      "Sugar + Water → Carbon Dioxide + Oxygen + Energy"
+    ],
+    "answer": 0,
+    "explanation": "Cellular respiration uses food (sugar) and oxygen and releases carbon dioxide, water and energy."
+  },
+  {
+    "id": "sp-020",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "What happens when the guard cells of a leaf absorb water?",
+    "choices": [
+      "They swell and open the stoma",
+      "They shrink and close the stoma",
+      "They turn green and make chlorophyll",
+      "They carry the water down to the roots"
+    ],
+    "answer": 0,
+    "explanation": "When guard cells absorb water they swell, which opens the stoma. This lets carbon dioxide in and water vapour out."
+  },
+  {
+    "id": "sp-021",
+    "section": "Plant Structures",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which plant structure takes in and releases oxygen and carbon dioxide?",
+    "choices": [
+      "Leaves",
+      "Roots",
+      "Seeds",
+      "Flowers"
+    ],
+    "answer": 0,
+    "explanation": "Leaves take in and release oxygen and carbon dioxide. They also make food and let water exit the plant."
+  },
+  {
+    "id": "sp-022",
+    "section": "Plant Structures",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A plant's stem is crushed in one spot, but the plant still stands up straight. A few days later, the leaves above the crushed spot wilt. Which job of the stem was blocked?",
+    "choices": [
+      "Carrying water and food",
+      "Supporting the leaves",
+      "Storing extra food",
+      "Anchoring the plant"
+    ],
+    "answer": 0,
+    "explanation": "The stem is the pathway that carries water up to the leaves. The plant still stands, so support was not lost, but water could not get past the crushed spot, so the leaves wilted."
+  },
+  {
+    "id": "sp-023",
+    "section": "Plant Structures",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A spruce tree has no flowers, but it still makes seeds. Which structure does it use to make its seeds?",
+    "choices": [
+      "Cones",
+      "Tubers",
+      "Root hairs",
+      "Petals"
+    ],
+    "answer": 0,
+    "explanation": "Seed plants make seeds in either flowers or cones. Trees like spruce and pine make their seeds in cones."
+  },
+  {
+    "id": "sp-024",
+    "section": "Plant Structures",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A seed plant that makes its seeds in flowers is called",
+    "choices": [
+      "an angiosperm.",
+      "a gymnosperm.",
+      "an embryo.",
+      "a pollinator."
+    ],
+    "answer": 0,
+    "explanation": "Flowering seed plants are angiosperms. Seed plants that use cones are gymnosperms."
+  },
+  {
+    "id": "sp-025",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Fertilizer particles in the soil are crowded where the farmer spread them. Slowly they spread out to where there are fewer particles. What is this movement called?",
+    "choices": [
+      "Diffusion",
+      "Osmosis",
+      "Transpiration",
+      "Capillary action"
+    ],
+    "answer": 0,
+    "explanation": "Diffusion is particles moving from high concentration to low concentration. Osmosis is only for water."
+  },
+  {
+    "id": "sp-026",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Photosynthesis stops at night. Which process does a plant still carry out at night to use its food?",
+    "choices": [
+      "Cellular respiration",
+      "Transpiration",
+      "Capillary action",
+      "Osmosis"
+    ],
+    "answer": 0,
+    "explanation": "Photosynthesis makes food but needs sunlight, so it stops at night. Cellular respiration is the process that uses food, and it keeps going at night."
+  },
+  {
+    "id": "sp-027",
+    "section": "Plant Structures",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Water moves up the stem through which tissue?",
+    "choices": [
+      "Xylem",
+      "Phloem",
+      "Chlorophyll",
+      "Stoma"
+    ],
+    "answer": 0,
+    "explanation": "Water travels from the roots to the top of the plant through the xylem tissue in the stem."
+  },
+  {
+    "id": "sp-028",
+    "section": "Plant Structures",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Why do seed plants produce seeds?",
+    "choices": [
+      "To make new plants",
+      "To store extra water",
+      "To take in carbon dioxide",
+      "To anchor the plant"
+    ],
+    "answer": 0,
+    "explanation": "Seeds are for reproduction. Each seed holds an embryo that can grow into a new plant, plus food for it."
+  },
+  {
+    "id": "sp-029",
+    "section": "Plant Processes",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Water is moved from the roots to the top of a plant by three processes working together. Which of these is NOT one of them?",
+    "choices": [
+      "Photosynthesis",
+      "Capillary action",
+      "Osmosis",
+      "Transpiration"
+    ],
+    "answer": 0,
+    "explanation": "Capillary action, osmosis and transpiration move water up the plant. Photosynthesis uses water to make food; it does not move it."
+  },
+  {
+    "id": "sp-030",
+    "section": "Plant Processes",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "passage": "<table><tr><th>Process</th><th>Uses</th><th>Gives off</th></tr><tr><td>Photosynthesis</td><td>carbon dioxide, water and the sun's energy</td><td>sugar and oxygen</td></tr><tr><td>Cellular respiration</td><td>sugar and oxygen</td><td>________</td></tr></table>",
+    "question": "What belongs in the blank in the table?",
+    "choices": [
+      "Carbon dioxide, water and energy",
+      "Oxygen, water and energy",
+      "Sugar and oxygen",
+      "Chlorophyll and sunlight"
+    ],
+    "answer": 0,
+    "explanation": "The word equation for cellular respiration is Sugar + Oxygen → Carbon Dioxide + Water + Energy."
+  },
+  {
+    "id": "sp-031",
+    "section": "Plant Processes",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Maria leaves a healthy plant in a dark closet for three weeks. Why will the plant run low on food?",
+    "choices": [
+      "It cannot trap the sun's energy to make sugar",
+      "Its roots cannot absorb oxygen in the dark",
+      "Its stem stops carrying water to the leaves",
+      "Its guard cells stop releasing carbon dioxide"
+    ],
+    "answer": 0,
+    "explanation": "Photosynthesis needs the sun's energy to make sugar. With no light, the leaves cannot make new food."
+  },
+  {
+    "id": "sp-032",
+    "section": "Plant Structures",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "A gardener accidentally cuts most of the roots of a tomato plant. The next day the plant is wilting and a light wind tips it over. Which two root jobs were lost?",
+    "choices": [
+      "Absorbing water and anchoring the plant",
+      "Making food and releasing oxygen",
+      "Supporting leaves and holding seeds",
+      "Attracting insects and making pollen"
+    ],
+    "answer": 0,
+    "explanation": "Roots absorb water (so the plant wilted without them) and anchor the plant (so it tipped over)."
+  },
+  {
+    "id": "sp-033",
+    "section": "Plant Structures",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "passage": "Jayden made a list of the functions of a stem:<br>i. Provides a pathway for water and food<br>ii. Supports the leaves and reproductive structures<br>iii. Stores food, like a potato does<br>iv. Contains an embryo that grows into a new plant",
+    "question": "Which item on Jayden's list is NOT a function of the stem?",
+    "choices": [
+      "i",
+      "ii",
+      "iii",
+      "iv"
+    ],
+    "answer": 3,
+    "shuffle": false,
+    "explanation": "Seeds, not stems, contain the embryo. The stem carries water and food, supports leaves and flowers, and can store food."
+  },
+  {
+    "id": "sp-034",
+    "section": "Plant Processes",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "On a hot, windy day, a plant loses a lot of water from its leaves. Which process is this, and where does the water leave?",
+    "choices": [
+      "Transpiration, through the stomata",
+      "Osmosis, through the roots",
+      "Photosynthesis, through the petals",
+      "Active transport, through the xylem"
+    ],
+    "answer": 0,
+    "explanation": "Losing water by evaporation is transpiration. Water vapour leaves through the open stomata in the leaves."
+  },
+  {
+    "id": "sp-035",
+    "section": "Plant Processes",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "passage": "Jordan made three flash cards:<br><b>Card 1:</b> Water particles are attracted to each other and to the sides of tiny tubes.<br><b>Card 2:</b> Particles move from an area of high concentration to an area of low concentration.<br><b>Card 3:</b> Water diffuses through a differentially permeable membrane.",
+    "question": "Which answer names Jordan's three flash cards in order (1, 2, 3)?",
+    "choices": [
+      "Capillary action, diffusion, osmosis",
+      "Osmosis, diffusion, capillary action",
+      "Capillary action, osmosis, diffusion",
+      "Diffusion, capillary action, osmosis"
+    ],
+    "answer": 0,
+    "explanation": "Card 1 is capillary action (sticky water). Card 2 is diffusion (any particles). Card 3 is osmosis (water through a membrane)."
+  },
+  {
+    "id": "sp-036",
+    "section": "Plant Structures",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Which list shows the path water takes as it moves through a plant?",
+    "choices": [
+      "Soil → roots → stem → leaves → air",
+      "Soil → leaves → stem → roots → air",
+      "Air → leaves → roots → stem → soil",
+      "Soil → stem → roots → leaves → air"
+    ],
+    "answer": 0,
+    "explanation": "Roots absorb water from the soil, the stem carries it up, and leaves let it exit into the air as water vapour."
+  },
+  {
+    "id": "sp-037",
+    "section": "Plant Structures",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "A bean seed is planted and starts to grow. Before its first leaves open, where does the young plant get its food?",
+    "choices": [
+      "From the food supply stored in the seed",
+      "From photosynthesis in its leaves",
+      "From sugar it absorbs from the soil",
+      "From oxygen it takes in through its stem"
+    ],
+    "answer": 0,
+    "explanation": "A seed carries a food supply for the embryo. Once the leaves grow, the seedling can make its own food by photosynthesis."
+  },
+  {
+    "id": "sp-038",
+    "section": "Plant Processes",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Sam says, \"Plants only take in carbon dioxide. They never need oxygen.\" Which fact shows Sam is wrong?",
+    "choices": [
+      "Cellular respiration lets oxygen into the cells",
+      "Photosynthesis gives off oxygen into the air",
+      "Transpiration lets water vapour out of the leaves",
+      "Chlorophyll traps energy from the sun"
+    ],
+    "answer": 0,
+    "explanation": "In cellular respiration, plants let oxygen into their cells and release carbon dioxide, so plants DO need oxygen."
+  },
+  {
+    "id": "sp-039",
+    "section": "Plant Structures",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Which structure is matched with the WRONG function?",
+    "choices": [
+      "Roots – produce food for the plant",
+      "Stem – supports the leaves",
+      "Leaves – allow water to exit the plant",
+      "Seeds – contain an embryo"
+    ],
+    "answer": 0,
+    "explanation": "Leaves, not roots, make the plant's food. Roots absorb water and anchor the plant."
+  },
+  {
+    "id": "sp-040",
+    "section": "Plant Processes",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "A root cell already has more of a certain nutrient than the soil around it, but the plant still takes in more. Which process makes this possible?",
+    "choices": [
+      "Active transport",
+      "Diffusion",
+      "Osmosis",
+      "Transpiration"
+    ],
+    "answer": 0,
+    "explanation": "Diffusion only moves particles from high to low concentration. Active transport uses energy to get nutrients no matter the concentration."
+  },
+  {
+    "id": "sp-041",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which two things do leaves use in photosynthesis to make sugar?",
+    "choices": [
+      "Carbon dioxide and water",
+      "Sugar and oxygen",
+      "Oxygen and water",
+      "Carbon dioxide and oxygen"
+    ],
+    "answer": 0,
+    "explanation": "Leaves use carbon dioxide and water, plus the sun's energy, to make sugar and give off oxygen. Sugar and oxygen are what cellular respiration uses."
+  },
+  {
+    "id": "sp-042",
+    "section": "Plant Structures",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which two structures do the same job in different seed plants?",
+    "choices": [
+      "Flowers and cones",
+      "Roots and leaves",
+      "Roots and flowers",
+      "Leaves and cones"
+    ],
+    "answer": 0,
+    "explanation": "Flowers and cones are both for reproduction. Flowering plants make seeds in flowers, and trees like pines make seeds in cones."
+  },
+  {
+    "id": "sp-043",
+    "section": "Plant Structures",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "True or false: Each flower usually has both male and female parts for reproduction.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "explanation": "True. A flower usually has both male parts (that make pollen) and female parts (that hold the ovules)."
+  },
+  {
+    "id": "sp-044",
+    "section": "Plant Processes",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "The sun's energy is trapped in the leaves. What kind of energy is it changed into?",
+    "choices": [
+      "Chemical energy",
+      "Electrical energy",
+      "Sound energy",
+      "Motion energy"
+    ],
+    "answer": 0,
+    "explanation": "The notes say the sun's energy is trapped in the leaves and changed into a kind of chemical energy. The plant uses it in photosynthesis to make sugar."
+  }
+]

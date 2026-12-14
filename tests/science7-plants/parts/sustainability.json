@@ -1,0 +1,1129 @@
+[
+  {
+    "id": "su-001",
+    "section": "Yield & Technology",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What is yield?",
+    "choices": [
+      "The number of seeds planted in a field",
+      "The amount of useful plant part per plant",
+      "The amount of water a plant needs",
+      "The height a plant reaches when grown"
+    ],
+    "answer": 1,
+    "explanation": "Yield is the amount of useful plant part per plant, such as the grain on a wheat plant."
+  },
+  {
+    "id": "su-002",
+    "section": "Yield & Technology",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What is the name for growing plants without soil, in a water solution?",
+    "choices": [
+      "Irrigation",
+      "Crop rotation",
+      "Hydroponics",
+      "Summer fallow"
+    ],
+    "answer": 2,
+    "explanation": "Hydroponics is a way of growing plants without soil, with their roots in a water solution."
+  },
+  {
+    "id": "su-003",
+    "section": "Yield & Technology",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "A greenhouse is an example of",
+    "choices": [
+      "an artificial environment",
+      "a natural ecosystem",
+      "a biological control",
+      "a monoculture"
+    ],
+    "answer": 0,
+    "explanation": "In a greenhouse, people control the growing conditions, so it is an artificial environment."
+  },
+  {
+    "id": "su-004",
+    "section": "Yield & Technology",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "Adding fertilizer to a crop can increase its yield because it gives the plants more nutrients.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "explanation": "Fertilizing adds nutrients to the soil, which helps plants grow and produce more."
+  },
+  {
+    "id": "su-005",
+    "section": "Yield & Technology",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "How does spraying a herbicide on a wheat field help increase the yield of the wheat?",
+    "choices": [
+      "It kills insects that eat the wheat",
+      "It adds nutrients that the wheat needs",
+      "It removes other plants that compete with the wheat",
+      "It keeps the wheat field warmer at night"
+    ],
+    "answer": 2,
+    "explanation": "Herbicides get rid of unwanted plants, so the crop has less competition for water, nutrients, light and space."
+  },
+  {
+    "id": "su-006",
+    "section": "Pests & Pest Control",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Pesticides that kill selected insects are also called",
+    "choices": [
+      "insecticides",
+      "fungicides",
+      "herbicides",
+      "fertilizers"
+    ],
+    "answer": 0,
+    "explanation": "The notes call pesticides that kill selected insects insecticides. Herbicides kill plants and fungicides kill fungus."
+  },
+  {
+    "id": "su-007",
+    "section": "Yield & Technology",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A grower in Alberta wants to grow tomatoes in January. Which technology would help the most?",
+    "choices": [
+      "Summer fallow",
+      "Crop rotation",
+      "Biological control",
+      "A greenhouse"
+    ],
+    "answer": 3,
+    "explanation": "A greenhouse is an artificial environment where temperature, light and nutrients can be controlled, even in winter."
+  },
+  {
+    "id": "su-008",
+    "section": "Yield & Technology",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "passage": "<p>Four students each describe a way to increase yield:</p><ul><li><b>Ana:</b> Get rid of the weeds growing in the crop.</li><li><b>Ben:</b> Grow lettuce with its roots in a water solution instead of soil.</li><li><b>Cara:</b> Get rid of the insects eating the leaves.</li><li><b>Dev:</b> Add nutrients to the soil before planting.</li></ul>",
+    "question": "Which student is describing a herbicide, and which is describing a pesticide?",
+    "choices": [
+      "Herbicide: Ana; Pesticide: Cara",
+      "Herbicide: Cara; Pesticide: Ana",
+      "Herbicide: Dev; Pesticide: Cara",
+      "Herbicide: Ana; Pesticide: Ben"
+    ],
+    "answer": 0,
+    "explanation": "Herbicides get rid of unwanted plants (Ana's weeds) and pesticides get rid of insects that feed on crops (Cara). Ben describes hydroponics and Dev describes fertilizing."
+  },
+  {
+    "id": "su-009",
+    "section": "Yield & Technology",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "yield-useful-part",
+    "question": "A farmer grows potatoes. Which measurement would best show the yield of her potato crop?",
+    "choices": [
+      "The height of each potato plant",
+      "The mass of potatoes from each plant",
+      "The number of leaves on each plant",
+      "The number of flowers on each plant"
+    ],
+    "answer": 1,
+    "explanation": "Yield is the amount of USEFUL plant part per plant. For a potato plant, the useful part is the potatoes, not the leaves or flowers."
+  },
+  {
+    "id": "su-010",
+    "section": "Yield & Technology",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "yield-useful-part",
+    "passage": "<table><tr><th></th><th>Field A</th><th>Field B</th></tr><tr><td>Average plant height</td><td>95 cm</td><td>80 cm</td></tr><tr><td>Average grain per plant</td><td>2 g</td><td>3 g</td></tr></table>",
+    "question": "Two fields of wheat were grown in different ways. Which conclusion and reason are correct?",
+    "choices": [
+      "Field A had the higher yield because its plants were 15 cm taller",
+      "Field B had the higher yield because it made more grain per plant",
+      "Field A had the higher yield because it made 2 g of grain per plant",
+      "Field B had the higher yield because its plants were 15 cm shorter"
+    ],
+    "answer": 1,
+    "explanation": "Yield is the amount of useful plant part per plant. For wheat the useful part is the grain, so Field B had the higher yield."
+  },
+  {
+    "id": "su-011",
+    "section": "Selective Breeding",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What is a variety?",
+    "choices": [
+      "A group of different species living together",
+      "A subset (smaller group) of a species",
+      "A chemical that kills selected plants",
+      "A plant grown in a water solution"
+    ],
+    "answer": 1,
+    "explanation": "A variety is a subset of a species. It has special traits that make it different from other varieties."
+  },
+  {
+    "id": "su-012",
+    "section": "Selective Breeding",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "How many varieties of apples are grown in the world?",
+    "choices": [
+      "Over 75",
+      "Over 750",
+      "Over 7500",
+      "Over 75 000"
+    ],
+    "answer": 2,
+    "explanation": "There are over 7500 varieties of apples in the world, and about 2500 of them are grown in North America."
+  },
+  {
+    "id": "su-013",
+    "section": "Selective Breeding",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What is selective breeding?",
+    "choices": [
+      "Choosing plants with certain characteristics and having them reproduce",
+      "Growing plants without soil in a water solution",
+      "Planting a different crop in a field each year",
+      "Using a pest's natural predators to control it"
+    ],
+    "answer": 0,
+    "explanation": "In selective breeding, people choose plants with the characteristics they want and encourage those plants to reproduce."
+  },
+  {
+    "id": "su-014",
+    "section": "Selective Breeding",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What is a hybrid?",
+    "choices": [
+      "A pest brought in from another country",
+      "A plant grown without any soil",
+      "The offspring of parents with different traits",
+      "A chemical that kills fungus on plants"
+    ],
+    "answer": 2,
+    "explanation": "A hybrid is the offspring of two parents that have different traits."
+  },
+  {
+    "id": "su-015",
+    "section": "Selective Breeding",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Canola was developed by selective breeding from which plant?",
+    "choices": [
+      "Rapeseed",
+      "Wild mustard",
+      "Dandelion",
+      "Quack grass"
+    ],
+    "answer": 0,
+    "explanation": "Canola came from a plant called rapeseed. It was bred to make seeds with a good-tasting oil."
+  },
+  {
+    "id": "su-016",
+    "section": "Selective Breeding",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A plant breeder develops a new variety of wheat that can survive cold Alberta winters. This wheat was bred for its",
+    "choices": [
+      "appearance",
+      "yield",
+      "hardiness",
+      "disease resistance"
+    ],
+    "answer": 2,
+    "explanation": "Hardiness is a plant's ability to withstand certain environmental conditions, like cold weather."
+  },
+  {
+    "id": "su-017",
+    "section": "Selective Breeding",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "How is genetic engineering different from selective breeding?",
+    "choices": [
+      "Genetic engineering chooses which plants reproduce; selective breeding changes genes inside a cell",
+      "Genetic engineering changes genetic material inside a cell; selective breeding chooses which plants reproduce",
+      "Genetic engineering is done only in fields; selective breeding is done only in labs",
+      "Genetic engineering uses only wild plants; selective breeding uses only crop plants"
+    ],
+    "answer": 1,
+    "explanation": "In genetic engineering, scientists go inside a plant cell and change or combine its genes. In selective breeding, people just choose which plants get to reproduce."
+  },
+  {
+    "id": "su-018",
+    "section": "Selective Breeding",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which word is another name for genetic modification?",
+    "choices": [
+      "Bioaccumulation",
+      "Biological control",
+      "Biodiversity",
+      "Biotechnology"
+    ],
+    "answer": 3,
+    "explanation": "Changing a plant's genes inside its cells is called genetic modification, genetic engineering or biotechnology."
+  },
+  {
+    "id": "su-019",
+    "section": "Selective Breeding",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Why are some people worried that canola could create 'super weeds'?",
+    "choices": [
+      "Canola seeds are carried far by the wind",
+      "Canola might cross-pollinate with wild mustard",
+      "Canola roots grow into neighbouring fields",
+      "Canola is eaten by too many insects"
+    ],
+    "answer": 1,
+    "explanation": "Canola is resistant to disease, drought and certain chemicals. If it cross-pollinates with wild mustard, the weeds could get those traits too."
+  },
+  {
+    "id": "su-020",
+    "section": "Selective Breeding",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A seed company sells a new wheat variety. It has a very high yield, but it needs extra fertilizer and special pesticide treatments. What problem could this new variety cause?",
+    "choices": [
+      "It could grow only inside greenhouses",
+      "It could need less water than older wheat",
+      "It could raise costs and harm the environment",
+      "It could break the insect and disease cycle"
+    ],
+    "answer": 2,
+    "explanation": "New varieties can cause new problems. Needing more fertilizer and pesticides raises costs for the grower and can harm the environment."
+  },
+  {
+    "id": "su-021",
+    "section": "Selective Breeding",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Which of these is NOT a trait that plant breeders usually try to develop?",
+    "choices": [
+      "Resisting disease",
+      "Producing more food",
+      "Growing in colder climates",
+      "Spreading quickly into nearby fields"
+    ],
+    "answer": 3,
+    "explanation": "Breeders want traits like disease resistance, higher yield and hardiness. A plant that spreads into other fields would act like a weed."
+  },
+  {
+    "id": "su-022",
+    "section": "Selective Breeding",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "passage": "<p>All apple trees belong to one species. Honeycrisp is one kind of apple. Honeycrisp apples are crisp and juicy.</p>",
+    "question": "Read the passage. Which choice matches each term correctly?",
+    "choices": [
+      "Species: apple; Variety: Honeycrisp; Trait: crisp",
+      "Species: Honeycrisp; Variety: apple; Trait: crisp",
+      "Species: apple; Variety: crisp; Trait: Honeycrisp",
+      "Species: crisp; Variety: Honeycrisp; Trait: apple"
+    ],
+    "answer": 0,
+    "explanation": "All apples are one species. Honeycrisp is a variety (a subset of the species), and being crisp is a trait that makes it different from other varieties."
+  },
+  {
+    "id": "su-023",
+    "section": "Pests & Pest Control",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What is a pest?",
+    "choices": [
+      "Any organism that helps a plant make seeds",
+      "Any organism that causes plants to produce less",
+      "Any plant that grows in a natural ecosystem",
+      "Any insect that lives in the soil"
+    ],
+    "answer": 1,
+    "explanation": "A pest is any organism that causes plants to produce less than they otherwise would."
+  },
+  {
+    "id": "su-024",
+    "section": "Pests & Pest Control",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Weeds are called 'thieves' because they steal",
+    "choices": [
+      "moisture, nutrients, light and space",
+      "pollen, nectar, seeds and fruit",
+      "leaves, stems, roots and flowers",
+      "oxygen, carbon dioxide, heat and wind"
+    ],
+    "answer": 0,
+    "explanation": "Weeds take moisture, nutrients, light and space away from the crop plants."
+  },
+  {
+    "id": "su-025",
+    "section": "Pests & Pest Control",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Dandelions were first brought to North America from Europe to be used as",
+    "choices": [
+      "a medicine",
+      "a fibre for rope",
+      "a salad vegetable",
+      "a lawn decoration"
+    ],
+    "answer": 2,
+    "explanation": "Dandelions were brought from Europe as a salad vegetable. With no natural controls, they spread coast to coast."
+  },
+  {
+    "id": "su-026",
+    "section": "Pests & Pest Control",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Using a pest's natural predators to keep its numbers down is called",
+    "choices": [
+      "chemical control",
+      "biological control",
+      "crop rotation",
+      "summer fallow"
+    ],
+    "answer": 1,
+    "explanation": "Biological control uses a pest's natural enemies (predators) to control it."
+  },
+  {
+    "id": "su-027",
+    "section": "Pests & Pest Control",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which dandelion feature helps it escape being cut by a lawn mower?",
+    "choices": [
+      "Its long taproot",
+      "Its broad leaves",
+      "Its short flower stalks",
+      "Its wind-carried seeds"
+    ],
+    "answer": 2,
+    "explanation": "Dandelions have short flower stalks, so the lawn mower often misses them."
+  },
+  {
+    "id": "su-028",
+    "section": "Pests & Pest Control",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What did the European bark-boring beetle bring with it to North America?",
+    "choices": [
+      "A weed called quack grass",
+      "A fungus called Dutch elm disease",
+      "An insect called the aphid",
+      "A weed called thistle"
+    ],
+    "answer": 1,
+    "explanation": "The beetle came in a shipment of logs and brought the fungus that causes Dutch elm disease, which killed most native elm trees."
+  },
+  {
+    "id": "su-029",
+    "section": "Pests & Pest Control",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A farmer sees a disease spreading on the leaves of his wheat. Which chemical should he use?",
+    "choices": [
+      "A herbicide",
+      "An insecticide",
+      "A fertilizer",
+      "A fungicide"
+    ],
+    "answer": 3,
+    "explanation": "Fungicides kill diseases and fungus growing on plants. Herbicides kill plants and insecticides kill insects."
+  },
+  {
+    "id": "su-030",
+    "section": "Pests & Pest Control",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Using a natural predator to control a pest works well only if",
+    "choices": [
+      "the predator has its own predators",
+      "the predator also eats the crop",
+      "insecticide is sprayed at the same time",
+      "the field has only one crop"
+    ],
+    "answer": 0,
+    "explanation": "Biological control is effective as long as the predator species has its own predators, so it does not become a pest itself."
+  },
+  {
+    "id": "su-031",
+    "section": "Pests & Pest Control",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "What is bioaccumulation?",
+    "choices": [
+      "Pests slowly becoming able to survive a chemical",
+      "Chemicals left behind in the soil and water",
+      "Chemicals building up in organisms as they move up the food chain",
+      "Pesticides killing helpful organisms by mistake"
+    ],
+    "answer": 2,
+    "explanation": "In bioaccumulation, chemicals build up as they pass from level to level in the food chain."
+  },
+  {
+    "id": "su-032",
+    "section": "Pests & Pest Control",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A farmer sprays the same insecticide every year. After several years, it no longer kills many of the insects. Which problem is this?",
+    "choices": [
+      "Bioaccumulation",
+      "Resistant species",
+      "Soil residue",
+      "Harming non-target organisms"
+    ],
+    "answer": 1,
+    "explanation": "Over time, pests can develop resistance to the chemicals used on them, so the chemical stops working well."
+  },
+  {
+    "id": "su-033",
+    "section": "Pests & Pest Control",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "What is one disadvantage of using herbicides?",
+    "choices": [
+      "They can kill plants that animals eat",
+      "They take many years to start working",
+      "They add too many nutrients to the soil",
+      "They make the soil too tightly packed"
+    ],
+    "answer": 0,
+    "explanation": "Herbicides kill unwanted plants, but those plants may be food for other organisms, and the chemicals can pollute."
+  },
+  {
+    "id": "su-034",
+    "section": "Pests & Pest Control",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "passage": "<p>A field is sprayed with a pesticide.</p><p>Plants → insects → frogs → hawks</p>",
+    "question": "In this food chain, which organism would be harmed the MOST by bioaccumulation?",
+    "choices": [
+      "The plants",
+      "The insects",
+      "The frogs",
+      "The hawks"
+    ],
+    "answer": 3,
+    "shuffle": false,
+    "explanation": "With bioaccumulation, the chemical builds up at each level of the food chain, so the organism at the top (the hawk) is most affected."
+  },
+  {
+    "id": "su-035",
+    "section": "Pests & Pest Control",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "passage": "<p>A pesticide was sprayed on a crop to kill insects. Rain washed some of it off the plants into the soil. The chemical does not break down easily. Earthworms living in the soil began to die.</p>",
+    "question": "Which TWO problems with pesticides does this story show?",
+    "choices": [
+      "Bioaccumulation and resistant species",
+      "Soil residue and harming non-target organisms",
+      "Resistant species and soil residue",
+      "Bioaccumulation and harming non-target organisms"
+    ],
+    "answer": 1,
+    "explanation": "The chemical stayed in the soil (soil residue), and it killed earthworms, which were never meant to be harmed (non-target organisms)."
+  },
+  {
+    "id": "su-036",
+    "section": "Pests & Pest Control",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Which choice gives one correct advantage AND one correct disadvantage of biological control?",
+    "choices": [
+      "Advantage: works fast on large outbreaks. Disadvantage: pollutes water.",
+      "Advantage: kills every pest. Disadvantage: can kill pollinators.",
+      "Advantage: no polluting chemicals. Disadvantage: some pests remain.",
+      "Advantage: adds nutrients to soil. Disadvantage: leaves soil residue."
+    ],
+    "answer": 2,
+    "explanation": "Biological control uses no chemicals that pollute, but it takes time, does not get rid of all the pests and is not good for large outbreaks."
+  },
+  {
+    "id": "su-037",
+    "section": "Pests & Pest Control",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Quack grass, thistles and chickweed became serious weed problems in Canada. Why did they become such a problem?",
+    "choices": [
+      "They were bred to resist the herbicides farmers use",
+      "They came from other countries with no natural predators",
+      "They were planted on purpose as crops every year",
+      "They need much more fertilizer than other plants"
+    ],
+    "answer": 1,
+    "explanation": "These are exotic pests. They were brought in from other countries and had no natural predators or controls here, so they spread."
+  },
+  {
+    "id": "su-038",
+    "section": "Sustainability",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "How do organic farmers add nutrients to their soil?",
+    "choices": [
+      "With chemical fertilizer",
+      "With manure and compost",
+      "With herbicides",
+      "With fungicides"
+    ],
+    "answer": 1,
+    "explanation": "Organic farmers do not use chemical fertilizers. They add nutrients with manure and compost."
+  },
+  {
+    "id": "su-039",
+    "section": "Sustainability",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "Organic food is grown using chemical fertilizers and chemical pesticides.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "explanation": "Organic food is grown WITHOUT chemical fertilizers and chemical pesticides."
+  },
+  {
+    "id": "su-040",
+    "section": "Sustainability",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "A sustainable practice is one that can be kept going for the foreseeable future.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "explanation": "Sustainable means it can be maintained for the foreseeable future, so it will continue for a long time."
+  },
+  {
+    "id": "su-041",
+    "section": "Sustainability",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "How does monoculture affect biodiversity?",
+    "choices": [
+      "It raises biodiversity because there are more plants",
+      "It lowers biodiversity because only one habitat is available",
+      "It raises biodiversity because pests have more food",
+      "It does not change biodiversity at all"
+    ],
+    "answer": 1,
+    "explanation": "In a monoculture, a field has only one type of plant, so there is only one habitat. This lowers biodiversity."
+  },
+  {
+    "id": "su-042",
+    "section": "Sustainability",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Why might a farmer choose to grow a monoculture?",
+    "choices": [
+      "It makes harvesting easier and lowers costs",
+      "It increases the number of habitats on the farm",
+      "It keeps pests from finding their favourite food",
+      "It adds nutrients back into the soil"
+    ],
+    "answer": 0,
+    "explanation": "A monoculture is good for the farmer because harvesting is easier and the overall cost is lower."
+  },
+  {
+    "id": "su-043",
+    "section": "Sustainability",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which is a benefit of crop rotation?",
+    "choices": [
+      "It gives pests a large supply of their favourite food",
+      "It breaks the cycle of insects and diseases",
+      "It lets the farmer use more chemical pesticide",
+      "It lowers yield to protect the soil"
+    ],
+    "answer": 1,
+    "explanation": "Changing the crop each year breaks the insect and disease cycle. It also improves soil and can raise yield by up to 15%."
+  },
+  {
+    "id": "su-044",
+    "section": "Sustainability",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A company builds new roads into a forest. How might these roads affect wildlife?",
+    "choices": [
+      "They give animals more places to hide from predators",
+      "They destroy habitat and disrupt migration patterns",
+      "They increase the number of trees in the forest",
+      "They keep people and noise away from animals"
+    ],
+    "answer": 1,
+    "explanation": "Forestry roads destroy habitat, disrupt migration and make it easier for predators to catch prey in the open."
+  },
+  {
+    "id": "su-045",
+    "section": "Sustainability",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "A farmer grows only potatoes on all of his fields. Why might he end up using MORE pesticide?",
+    "choices": [
+      "The pests become resistant to the pesticide right away",
+      "Pests have lots of their favourite food and multiply",
+      "Potatoes need pesticide to add nutrients to the soil",
+      "Rain washes the pesticide into the soil each year"
+    ],
+    "answer": 1,
+    "explanation": "A monoculture gives certain pests lots of their favourite food. Their population grows, so more pesticide is used."
+  },
+  {
+    "id": "su-046",
+    "section": "Sustainability",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "passage": "<p>A farmer switches to a new practice. Here is what happens:</p><p>1. Less pollution goes into a nearby river.<br>2. The farm's yield goes up.<br>3. The food is healthier for the people who eat it.</p>",
+    "question": "Which list correctly labels the three consequences in order?",
+    "choices": [
+      "Environmental, economic, social",
+      "Economic, social, environmental",
+      "Social, environmental, economic",
+      "Environmental, social, economic"
+    ],
+    "answer": 0,
+    "explanation": "Pollution is an environmental consequence, yield is an economic consequence, and consumer health is a social consequence."
+  },
+  {
+    "id": "su-047",
+    "section": "Sustainability",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "A farmer wants to use fewer chemicals on her farm. Which plan would help the most?",
+    "choices": [
+      "Plant one crop everywhere and spray weeds after they make seeds",
+      "Use good seeds, clean equipment and plant a variety of crops",
+      "Skip cleaning equipment and plant the same crop every year",
+      "Let weeds grow along property lines and use cheap seeds"
+    ],
+    "answer": 1,
+    "explanation": "Good seeds, clean equipment and a variety of crops (not a monoculture) all reduce the need for chemicals."
+  },
+  {
+    "id": "su-048",
+    "section": "Sustainability",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Which is the best example of an unintended consequence?",
+    "choices": [
+      "Dandelions were brought in for salads, and they spread everywhere",
+      "A farmer rotated his crops, and his yield went up as planned",
+      "Canola was bred for good oil, and it made good-tasting oil",
+      "A grower built a greenhouse, and grew tomatoes in the winter"
+    ],
+    "answer": 0,
+    "explanation": "An unintended consequence is a result people did not plan for. Dandelions were meant for salads, but with no natural controls they became a weed everywhere."
+  },
+  {
+    "id": "su-049",
+    "section": "Pests & Pest Control",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which kind of pest causes infections that can destroy all or part of a plant?",
+    "choices": [
+      "Fungi",
+      "Weeds",
+      "Insects",
+      "Earthworms"
+    ],
+    "answer": 0,
+    "explanation": "Fungi cause infections that can destroy all or part of a plant. Insects eat the plant and weeds steal from it."
+  },
+  {
+    "id": "su-050",
+    "section": "Pests & Pest Control",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Insect pests are called consumers because they",
+    "choices": [
+      "eat some or all of the plant",
+      "steal moisture and light from the crop",
+      "cause infections in the plant",
+      "carry pollen between flowers"
+    ],
+    "answer": 0,
+    "explanation": "Insects are consumers because they eat some or all of the plant. Weeds are the 'thieves' and fungi cause infections."
+  },
+  {
+    "id": "su-051",
+    "section": "Pests & Pest Control",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "A pest is an organism that makes plants produce less. Which of these is NOT a pest?",
+    "choices": [
+      "Aphids eating the leaves of a crop",
+      "Quack grass growing in a wheat field",
+      "A fungus spreading on wheat leaves",
+      "Bees visiting flowers in an apple orchard"
+    ],
+    "answer": 3,
+    "explanation": "Organisms that are helpful to people are not pests. Bees pollinate the apple flowers, so they help the farmer."
+  },
+  {
+    "id": "su-052",
+    "section": "Pests & Pest Control",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "How do a dandelion's broad leaves help it succeed as a weed?",
+    "choices": [
+      "They shade other plants close by",
+      "They store food deep underground",
+      "They help its seeds travel on the wind",
+      "They hold the plant firmly in the soil"
+    ],
+    "answer": 0,
+    "explanation": "A dandelion's broad leaves shade the plants close by, so those plants get less light."
+  },
+  {
+    "id": "su-053",
+    "section": "Pests & Pest Control",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "Dandelions can grow well only in rich loam soil.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "explanation": "Dandelions are very adaptable. They grow well in any kind of soil."
+  },
+  {
+    "id": "su-054",
+    "section": "Pests & Pest Control",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "nonchem-control",
+    "question": "Maya finds a few beetles on her bean plants. She does not want to use chemicals. What should she do?",
+    "choices": [
+      "Pick the beetles off by hand",
+      "Spray the plants with insecticide",
+      "Plough the bean plants under",
+      "Add fertilizer to the soil"
+    ],
+    "answer": 0,
+    "explanation": "Small pests can be picked off the crop by hand. This controls them without any chemicals."
+  },
+  {
+    "id": "su-055",
+    "section": "Pests & Pest Control",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "nonchem-control",
+    "passage": "<p>A farmer has three pest problems:</p><p><b>1.</b> Deer come into the field to eat the crop.<br><b>2.</b> A few beetles are on some of the plants.<br><b>3.</b> Weeds are growing between the rows.</p>",
+    "question": "Which non-chemical control best matches each problem?",
+    "choices": [
+      "1: scare them away; 2: pick them off by hand; 3: use a cultivator",
+      "1: pick them off by hand; 2: scare them away; 3: use a cultivator",
+      "1: scare them away; 2: use a cultivator; 3: pick them off by hand",
+      "1: use a cultivator; 2: scare them away; 3: pick them off by hand"
+    ],
+    "answer": 0,
+    "explanation": "Large pests like deer can be chased or scared away, small pests can be picked off by hand, and machines like cultivators uproot weeds."
+  },
+  {
+    "id": "su-056",
+    "section": "Pests & Pest Control",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Regular summer fallow was once used to control pests. What was its main drawback?",
+    "choices": [
+      "It led to damage of the soil",
+      "It killed pollinators such as bees",
+      "It left chemical residue in the water",
+      "It made the pests resistant to it"
+    ],
+    "answer": 0,
+    "explanation": "Summer fallow helped control pests, but doing it regularly damaged the soil."
+  },
+  {
+    "id": "su-057",
+    "section": "Pests & Pest Control",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A farmer sprays a pesticide to kill aphids. Ladybird beetles in the field are also killed by the spray. Which problem is this?",
+    "choices": [
+      "Harming non-target organisms",
+      "Bioaccumulation",
+      "Resistant species",
+      "Soil residue"
+    ],
+    "answer": 0,
+    "explanation": "The ladybird beetles were never meant to be harmed. Killing organisms that were not the target is called harming non-target organisms."
+  },
+  {
+    "id": "su-058",
+    "section": "Pests & Pest Control",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Pesticides get rid of insects that feed on crops. What is one disadvantage of using them?",
+    "choices": [
+      "They can also kill pollinators like bees",
+      "They do not work on large outbreaks",
+      "They also kill the crop plants",
+      "They add too much salt to the soil"
+    ],
+    "answer": 0,
+    "explanation": "Pesticides can also kill helpful insects such as pollinators, and they can pollute. Not working on large outbreaks is a problem with biological control."
+  },
+  {
+    "id": "su-059",
+    "section": "Sustainability",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Which list gives ONLY pest controls that an organic farmer would use?",
+    "choices": [
+      "Crop rotation, mulching and companion planting",
+      "Crop rotation, mulching and herbicides",
+      "Tilling, fungicides and hand-picking insects",
+      "Companion planting, insecticides and tilling"
+    ],
+    "answer": 0,
+    "explanation": "Organic farmers do not use chemical pesticides. They control pests with crop rotation, tilling, mulching, companion planting and removing insects by hand."
+  },
+  {
+    "id": "su-060",
+    "section": "Sustainability",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "What is one drawback of organic farming?",
+    "choices": [
+      "It can be more expensive",
+      "The food is lower in quality",
+      "It harms the environment more",
+      "It is less safe for the farmer"
+    ],
+    "answer": 0,
+    "explanation": "Organic farming can cost more, but the food quality is better, the environment is less harmed and it is safer for the farmer."
+  },
+  {
+    "id": "su-061",
+    "section": "Sustainability",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "More people start hiking and camping in a forest. How might this affect some wildlife?",
+    "choices": [
+      "Animals move away to avoid the noise and people",
+      "The forest gains new habitat for the animals",
+      "Animals no longer need to migrate",
+      "Predators find it harder to catch prey"
+    ],
+    "answer": 0,
+    "explanation": "People using a forest for fun can disturb wildlife. Some animals move away to avoid the noise and the people."
+  },
+  {
+    "id": "su-062",
+    "section": "Sustainability",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A town wants land for new farms but also wants to protect the animals living there. Trying to meet both needs is called",
+    "choices": [
+      "environmental management",
+      "monoculture",
+      "biological control",
+      "selective breeding"
+    ],
+    "answer": 0,
+    "explanation": "Environmental management means balancing the needs of humans with the needs of the environment."
+  },
+  {
+    "id": "su-063",
+    "section": "Sustainability",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Unintended consequences often happen when people",
+    "choices": [
+      "do not know or think about all the factors",
+      "study every effect before they act",
+      "use only natural ways to control pests",
+      "plant a variety of crops on their farm"
+    ],
+    "answer": 0,
+    "explanation": "Unintended consequences happen when we don't know, or don't think about, all of the factors in a situation."
+  },
+  {
+    "id": "su-064",
+    "section": "Sustainability",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "Cleaning farm equipment can help reduce the need for chemicals.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "explanation": "Clean equipment is less likely to carry weeds and pests from one field to another, so fewer chemicals are needed."
+  },
+  {
+    "id": "su-065",
+    "section": "Sustainability",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Which of these is NOT a benefit of crop rotation?",
+    "choices": [
+      "It improves soil structure",
+      "It controls problem weeds",
+      "It keeps nutrients from being used up",
+      "It makes harvesting one crop easier"
+    ],
+    "answer": 3,
+    "explanation": "Crop rotation improves soil, controls weeds and stops nutrients from running out. Easier harvesting of one crop is a reason farmers choose a monoculture."
+  },
+  {
+    "id": "su-066",
+    "section": "Sustainability",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "For ten years a farmer has planted only wheat in one field. Now insect pests are increasing and the soil is low in nutrients. Which change would help with BOTH problems?",
+    "choices": [
+      "Planting a different crop each year",
+      "Adding more chemical fertilizer",
+      "Spraying more insecticide",
+      "Leaving the field in summer fallow"
+    ],
+    "answer": 0,
+    "explanation": "Crop rotation breaks the insect and disease cycle and stops nutrients in the soil from running out. Fertilizer or insecticide would only help one problem."
+  },
+  {
+    "id": "su-067",
+    "section": "Sustainability",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "A company builds roads into a forest so it can harvest trees. Which result was most likely NOT planned?",
+    "choices": [
+      "Predators catch prey more easily in the open",
+      "Trucks can carry the logs out of the forest",
+      "Workers can reach the trees they will cut",
+      "Crews can drive in to replant trees"
+    ],
+    "answer": 0,
+    "explanation": "Roads are built to bring in people and equipment. Making it easier for predators to catch prey in the open is an unintended consequence."
+  },
+  {
+    "id": "su-068",
+    "section": "Selective Breeding",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Sweetheart cherries were developed at a research station in Summerland, B.C. They are an example of plants bred for their",
+    "choices": [
+      "appearance",
+      "hardiness",
+      "yield",
+      "disease resistance"
+    ],
+    "answer": 0,
+    "explanation": "Plants are also bred for how they look. Sweetheart cherries are the notes' example of breeding for appearance."
+  },
+  {
+    "id": "su-069",
+    "section": "Selective Breeding",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which statement best describes a trait?",
+    "choices": [
+      "A special characteristic that sets one variety apart",
+      "A group of organisms that can reproduce together",
+      "A smaller group that is part of a species",
+      "The offspring of parents that are different"
+    ],
+    "answer": 0,
+    "explanation": "A trait is a special characteristic that makes one variety different from other varieties. A species is the group, and a variety is a subset of it."
+  },
+  {
+    "id": "su-070",
+    "section": "Selective Breeding",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "In genetic modification, genes from one plant are combined with genes from another plant. What is the result?",
+    "choices": [
+      "A new plant with characteristics from both plants",
+      "A copy of the first plant with no changes",
+      "A plant that can grow without any soil",
+      "A plant with only the second plant's characteristics"
+    ],
+    "answer": 0,
+    "explanation": "Genetic modification combines genetic material from two plants to make a new plant that has characteristics from both."
+  }
+]

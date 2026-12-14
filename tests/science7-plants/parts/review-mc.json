@@ -1,0 +1,487 @@
+[
+  {
+    "id": "rv-001",
+    "section": "Soil Practices",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "Which of the following nutrients is not an essential nutrient for plants?",
+    "choices": [
+      "Calcium",
+      "Phosphorus",
+      "Iron",
+      "Potassium"
+    ],
+    "answer": 2,
+    "explanation": "The 6 basic nutrients plants need from soil are nitrogen, phosphorus, potassium, sulphur, calcium and magnesium. Iron is not on that list."
+  },
+  {
+    "id": "rv-002",
+    "section": "Plants in the Environment",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "review-mc",
+    "group": "photosynthesis-oxygen",
+    "question": "Plants play a major role in the oxygen cycle because of the following process:",
+    "choices": [
+      "Osmosis",
+      "Capillary Action",
+      "Photosynthesis",
+      "Cellular Respiration"
+    ],
+    "answer": 2,
+    "explanation": "In photosynthesis, plants use carbon dioxide and water to make sugar and give off oxygen for other living things to breathe."
+  },
+  {
+    "id": "rv-003",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "Pollen is to the Anther, as Ovules are to the ____",
+    "choices": [
+      "Anther",
+      "Ovary",
+      "Stigma",
+      "Seed"
+    ],
+    "answer": 1,
+    "explanation": "Pollen is made and stored in the anther. Ovules are held inside the ovary, the swollen base of the pistil."
+  },
+  {
+    "id": "rv-004",
+    "section": "Plant Processes",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "The small green units floating around a plant cell are responsible for converting light energy into chemical energy through photosynthesis. What are they?",
+    "choices": [
+      "Stomata",
+      "Mitochondria",
+      "Chloroplasts",
+      "Photosynthesizers"
+    ],
+    "answer": 2,
+    "explanation": "Chloroplasts hold the green pigment chlorophyll, which traps the sun's energy and changes it into chemical energy."
+  },
+  {
+    "id": "rv-005",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "The process of snipping a branch from a plant and immersing it in a glass of water allowing it to grow roots, it is part of what vegetative reproduction technique?",
+    "choices": [
+      "Grafting",
+      "Cutting",
+      "Placing",
+      "Root running"
+    ],
+    "answer": 1,
+    "explanation": "A cutting is a small piece of a plant (part of a stem with a few leaves) that can grow roots and become a new plant. Grafting joins a cutting onto another plant."
+  },
+  {
+    "id": "rv-006",
+    "section": "Yield & Technology",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "Growing plants inside a greenhouse using pipes and pumps that pump nutrient rich water is a form of:",
+    "choices": [
+      "Plowing",
+      "Seed dispersal",
+      "Greenhouse sprinkler",
+      "Hydroponics"
+    ],
+    "answer": 3,
+    "explanation": "Hydroponics means growing plants without soil, in water that has nutrients mixed in."
+  },
+  {
+    "id": "rv-007",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "A soil that is a good balance between mineral and organic particles is:",
+    "choices": [
+      "Clay soil",
+      "Humus",
+      "Loam soil",
+      "Sandy soil"
+    ],
+    "answer": 2,
+    "explanation": "Loam soil has a balance of mineral particles and organic matter, so it has lots of nutrients for plants."
+  },
+  {
+    "id": "rv-008",
+    "section": "Soil Practices",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "review-mc",
+    "group": "plowing",
+    "question": "The process of cutting into the soil and turning the top layer over, breaking up the soil, and creating more air spaces and making it less compacted is called:",
+    "choices": [
+      "Farming",
+      "Cutting",
+      "Plowing",
+      "Filtering"
+    ],
+    "answer": 2,
+    "explanation": "Plowing turns over the top layer of soil, which adds air and loosens packed soil."
+  },
+  {
+    "id": "rv-009",
+    "section": "Selective Breeding",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "________ distinguishes plants from other variety of plants",
+    "choices": [
+      "Yield",
+      "Soil type",
+      "Variety",
+      "Trait"
+    ],
+    "answer": 3,
+    "explanation": "A trait is a special characteristic. Each variety has particular traits that make it different from other varieties."
+  },
+  {
+    "id": "rv-010",
+    "section": "Soil",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "This type of soil is dark brown and absorbs water well",
+    "choices": [
+      "Clay Soil",
+      "Loam Soil",
+      "Mineral Soil",
+      "Humus Soil"
+    ],
+    "answer": 1,
+    "explanation": "In the notes' soil table, loam is the soil that is dark brown or black and absorbs water very well. Sandy soil is light brown, and clay's colour depends on the minerals it contains."
+  },
+  {
+    "id": "rv-011",
+    "section": "Selective Breeding",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "A hereditary unit that is transferred from parent to offspring is _________ (Hint: think pants!)",
+    "choices": [
+      "DNA",
+      "Gene",
+      "Cell",
+      "Embryo"
+    ],
+    "answer": 1,
+    "explanation": "Genes are the bits of genetic material passed from parents to offspring that control traits. (Genes sounds like \"jeans\"!)"
+  },
+  {
+    "id": "rv-012",
+    "section": "Selective Breeding",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "The process which combines genetic material to create a desired characteristic in an organism is called:",
+    "choices": [
+      "Gene diversity",
+      "Gene technology",
+      "Genetic engineering",
+      "Genetic cross breeding"
+    ],
+    "answer": 2,
+    "explanation": "In genetic engineering, scientists combine genes from different plants to make a new plant with the characteristics they want."
+  },
+  {
+    "id": "rv-013",
+    "section": "Plant Processes",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "review-mc",
+    "group": "photosynthesis-oxygen",
+    "question": "Which process do plants undertake to create oxygen.",
+    "choices": [
+      "Osmosis",
+      "Capillary Action",
+      "Photosynthesis",
+      "Cellular respiration"
+    ],
+    "answer": 2,
+    "explanation": "Photosynthesis uses carbon dioxide, water and sunlight to make sugar, and it gives off oxygen."
+  },
+  {
+    "id": "rv-014",
+    "section": "Soil Practices",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "Too much ___________ ____________ can cause the plant to burn from high concentration of salts outside the plant cell",
+    "choices": [
+      "Abiotic fertilizer",
+      "Biotic fertilizer",
+      "Organic fertilizer",
+      "Chemical Fertilizer"
+    ],
+    "answer": 3,
+    "explanation": "Chemical fertilizer is very concentrated. Too much puts lots of salts outside the plant's cells, so water moves out of the cells by osmosis and the plant \"burns.\""
+  },
+  {
+    "id": "rv-015",
+    "section": "Pests & Pest Control",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "review-mc",
+    "group": "herbicide-pesticide",
+    "question": "Unwanted insects can eat many parts of a plant, causing significant damage. What is used by farmers to prevent insects from damaging plants?",
+    "choices": [
+      "Bugacide",
+      "Herbicide",
+      "Pesticide",
+      "Anticide"
+    ],
+    "answer": 2,
+    "explanation": "Pesticides (insecticides) are chemicals that kill selected insects. Herbicides kill plants instead."
+  },
+  {
+    "id": "rv-016",
+    "section": "Pests & Pest Control",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "review-mc",
+    "group": "herbicide-pesticide",
+    "question": "Some plants can be a nuisance for farmers. What is used by farmers to prevent weeds from growing?",
+    "choices": [
+      "Bugacide",
+      "Herbicide",
+      "Pesticide",
+      "Weedicide"
+    ],
+    "answer": 1,
+    "explanation": "Herbicides are chemicals that kill selected plants, like weeds. (\"Herb\" means plant.)"
+  },
+  {
+    "id": "rv-017",
+    "section": "Selective Breeding",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "review-mc",
+    "group": "selective-breeding-term",
+    "question": "Modern day strawberries are a lot larger than the strawberries found in the wild. Over time farmers have selected to breed strawberries that are large. This is called",
+    "choices": [
+      "Cross Breeding",
+      "Selective Breeding",
+      "Genetic Breeding",
+      "Trait Breeding"
+    ],
+    "answer": 1,
+    "explanation": "Choosing plants with a trait you want (like big berries) and letting only those plants reproduce is selective breeding."
+  },
+  {
+    "id": "rv-018",
+    "section": "Soil Practices",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "In order to make money farmers grow one particular crop in an area, this is called:",
+    "choices": [
+      "Unicrops",
+      "Uniculture",
+      "Monoculture",
+      "Monocrop"
+    ],
+    "answer": 2,
+    "explanation": "Growing only one type of crop in an area is called monoculture. It makes harvesting easier and lowers costs."
+  },
+  {
+    "id": "rv-019",
+    "section": "Selective Breeding",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "A group of organisms that all have similar appearance, anatomy, and physiology due to common ancestry are called?",
+    "choices": [
+      "subgroup",
+      "species",
+      "variety",
+      "selection"
+    ],
+    "answer": 1,
+    "explanation": "A species is a group of organisms with similar traits that can reproduce with each other. A variety is a smaller group inside a species."
+  },
+  {
+    "id": "rv-020",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "review-mc",
+    "group": "osmosis-diffusion",
+    "question": "Osmosis is the movement of:",
+    "choices": [
+      "Particles - from a high concentration to low concentration",
+      "Particles - from a low concentration to high concentration",
+      "Water - from a high concentration to low concentration",
+      "Water - from a low concentration to high concentration"
+    ],
+    "answer": 2,
+    "explanation": "Osmosis is the diffusion of WATER through a membrane, from where there is more water to where there is less."
+  },
+  {
+    "id": "rv-021",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "review-mc",
+    "group": "osmosis-diffusion",
+    "question": "Diffusion is the movement of:",
+    "choices": [
+      "Particles - from a high concentration to low concentration",
+      "Particles - from a low concentration to high concentration",
+      "Water - from a high concentration to low concentration",
+      "Water - from a low concentration to high concentration"
+    ],
+    "answer": 0,
+    "explanation": "Diffusion is the movement of any particles from where there are many (high concentration) to where there are few (low concentration)."
+  },
+  {
+    "id": "rv-022",
+    "section": "Plant Processes",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "The three processes that allow water to be drawn up a plant stem are:",
+    "choices": [
+      "Stomata, Osmosis, Transpiration",
+      "Capillary Action, Diffusion, Transpiration",
+      "Stomata, Diffusion, Transpiration",
+      "Capillary Action, Osmosis, Transpiration"
+    ],
+    "answer": 3,
+    "explanation": "Osmosis brings water into the roots, capillary action moves it up the stem, and water leaves through the leaves by transpiration. Osmosis is the kind of diffusion that moves WATER, so it fits better than diffusion, and stomata are openings, not a process."
+  },
+  {
+    "id": "rv-023",
+    "section": "Selective Breeding",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "review-mc",
+    "group": "selective-breeding-term",
+    "question": "A plant that is selected because it is more resistant to disease is an example of?",
+    "choices": [
+      "Personal preference",
+      "Selective preference",
+      "Personal breeding",
+      "Selective breeding"
+    ],
+    "answer": 3,
+    "explanation": "Plants are selectively bred for traits like resistance to disease. People choose those plants and let them reproduce."
+  },
+  {
+    "id": "rv-024",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "Before planting a brand new crop farmers will clear the land, how does this increase the yield of the crop?",
+    "choices": [
+      "Increases soil nutrients",
+      "Increase competition",
+      "Decreases competition",
+      "Decreases soil nutrients"
+    ],
+    "answer": 2,
+    "explanation": "Clearing the land removes other plants, so the crop doesn't have to compete with them for water, nutrients, light and space."
+  },
+  {
+    "id": "rv-025",
+    "section": "Soil Practices",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "review-mc",
+    "question": "When farmers plant a different crop in a particular field every year to let the soil build up nutrients and reduce harmful bacteria in the soil it is called:",
+    "choices": [
+      "Crop rotation",
+      "Cropping",
+      "Crop Change",
+      "Ploughing"
+    ],
+    "answer": 0,
+    "explanation": "Crop rotation means planting a different crop in a field each year, which keeps a balance of nutrients in the soil."
+  },
+  {
+    "id": "rv-026",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "tf",
+    "source": "review-mc",
+    "question": "Stomata are small holes on the bottom of leaves that allow water to enter the plant",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "explanation": "False. Stomata let carbon dioxide IN and water vapour OUT. Water enters the plant through the roots."
+  },
+  {
+    "id": "rv-027",
+    "section": "Reproduction & Life Cycle",
+    "difficulty": "medium",
+    "type": "tf",
+    "source": "review-mc",
+    "question": "Plant embryos are part of the seed",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "explanation": "True. A seed has three parts: the embryo (the tiny living plant), the food supply and the seed coat."
+  },
+  {
+    "id": "rv-028",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "tf",
+    "source": "review-mc",
+    "question": "Farmers can control the exact amount of nutrients in organic fertilizer",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "explanation": "False. Organic fertilizers like manure and compost are natural, so farmers can't control exactly how much of each nutrient they contain."
+  },
+  {
+    "id": "rv-029",
+    "section": "Soil Practices",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "review-mc",
+    "group": "plowing",
+    "question": "Ploughing the soil turns the soil over making it less compact and allows air to enter the soil",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "explanation": "True. Ploughing turns over and breaks up the top layer of soil, so it is less packed and air can get in."
+  },
+  {
+    "id": "rv-030",
+    "section": "Soil Practices",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "review-mc",
+    "question": "Irrigation is the act of using streams, pipes, pumps and sprinklers to transport water to areas where it is needed",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "explanation": "True. Irrigation brings water to crops so there is enough moisture in the soil for them to grow, especially in dry areas."
+  }
+]

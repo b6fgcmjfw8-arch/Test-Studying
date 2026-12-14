@@ -1,0 +1,1000 @@
+[
+  {
+    "id": "so-001",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Soil is made up of which two main things?",
+    "choices": [
+      "Water and air",
+      "Minerals and organic matter",
+      "Sand and salt",
+      "Roots and seeds"
+    ],
+    "answer": 1,
+    "explanation": "Soil particles are made of minerals (broken-down rock) and organic matter (decaying or decayed living things)."
+  },
+  {
+    "id": "so-002",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "The minerals in soil come from",
+    "choices": [
+      "decaying leaves.",
+      "animal waste.",
+      "broken-down rock.",
+      "rainwater."
+    ],
+    "answer": 2,
+    "explanation": "Minerals in soil are broken-down rock. Leaves and animal waste are organic matter."
+  },
+  {
+    "id": "so-003",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What is organic matter in soil?",
+    "choices": [
+      "Decaying or decayed living things",
+      "Tiny pieces of broken-down rock",
+      "Salt left behind by water",
+      "Air trapped between particles"
+    ],
+    "answer": 0,
+    "explanation": "Organic matter is decaying or decayed living things, like dead plants and animals."
+  },
+  {
+    "id": "so-004",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which of these is one of the five factors that determine how soils develop?",
+    "choices": [
+      "Fertilizer",
+      "Irrigation",
+      "Pesticides",
+      "Climate"
+    ],
+    "answer": 3,
+    "explanation": "The five factors are parent material, climate, vegetation, landscape and time. Fertilizer, irrigation and pesticides are things people add."
+  },
+  {
+    "id": "so-005",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which of these is one of the main types of decomposers in soil?",
+    "choices": [
+      "Ladybugs",
+      "Fungi",
+      "Mosses",
+      "Bees"
+    ],
+    "answer": 1,
+    "explanation": "The main decomposers are bacteria, fungi (like moulds and mushrooms), actinomycetes and earthworms."
+  },
+  {
+    "id": "so-006",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "How do earthworm tunnels help the soil?",
+    "choices": [
+      "They add air to the soil.",
+      "They add salt to the soil.",
+      "They make the soil harder.",
+      "They keep water out of the soil."
+    ],
+    "answer": 0,
+    "explanation": "Earthworms dig tunnels as they eat and mix the soil. The tunnels let air into the soil."
+  },
+  {
+    "id": "so-007",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which type of soil feels crumbly, soft and feathery?",
+    "choices": [
+      "Sandy soil",
+      "Clay soil",
+      "Loam soil"
+    ],
+    "answer": 2,
+    "explanation": "Loam feels crumbly and soft. Sandy soil runs between your fingers and dry clay is very hard."
+  },
+  {
+    "id": "so-008",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which type of soil runs between your fingers and has few lumps?",
+    "choices": [
+      "Sandy soil",
+      "Clay soil",
+      "Loam soil"
+    ],
+    "answer": 0,
+    "explanation": "Sandy soil has few lumps and runs between your fingers. It will not stay together when squeezed."
+  },
+  {
+    "id": "so-009",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which is one way soil helps plants?",
+    "choices": [
+      "It gives roots a place to anchor.",
+      "It makes sugar for the plant.",
+      "It gives the plant sunlight.",
+      "It lets the leaves take in air."
+    ],
+    "answer": 0,
+    "explanation": "Soil gives plants a place to sink their roots and anchor themselves. Plants make their own sugar in their leaves, not in the soil."
+  },
+  {
+    "id": "so-010",
+    "section": "Soil Practices",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What does monoculture mean?",
+    "choices": [
+      "Growing many crops mixed in one field",
+      "Growing only one type of crop in an area",
+      "Planting a different crop each year",
+      "Growing crops without any soil"
+    ],
+    "answer": 1,
+    "explanation": "Monoculture is growing only one type of crop in a particular area. Most farmers do this."
+  },
+  {
+    "id": "so-011",
+    "section": "Soil Practices",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "fert-nitrogen",
+    "question": "On a bag of fertilizer, the FIRST number tells the amount of which nutrient?",
+    "choices": [
+      "Nitrogen",
+      "Phosphorus",
+      "Potassium",
+      "Calcium"
+    ],
+    "answer": 0,
+    "explanation": "The three numbers are always in the order nitrogen, phosphorus, potassium (N-P-K)."
+  },
+  {
+    "id": "so-012",
+    "section": "Soil Practices",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "A white crusty ring of salt around a pond is a sign of which soil problem?",
+    "choices": [
+      "Erosion",
+      "Salinization",
+      "Summer fallow",
+      "Monoculture"
+    ],
+    "answer": 1,
+    "explanation": "The white crust is salt that ran off the land. Salty soil is called salinization."
+  },
+  {
+    "id": "so-013",
+    "section": "Soil Practices",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What are shelterbelts?",
+    "choices": [
+      "Ditches that carry water",
+      "Rows of trees",
+      "Piles of crop stubble",
+      "Fences around a field"
+    ],
+    "answer": 1,
+    "explanation": "Shelterbelts are rows of trees. They slow the wind so it does not blow the soil away."
+  },
+  {
+    "id": "so-014",
+    "section": "Soil Practices",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "Zero tillage helps control the growth of weeds.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "explanation": "True. Zero tillage keeps a cover of plants on the soil to stop erosion, and it also helps control weeds."
+  },
+  {
+    "id": "so-015",
+    "section": "Soil",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Maria's compost pile of leaves has started to break down, but it is not fully decayed yet. Soil that contains this kind of material is called",
+    "choices": [
+      "humus.",
+      "clay.",
+      "sand.",
+      "parent material."
+    ],
+    "answer": 0,
+    "explanation": "Humus is soil that contains partly decayed organic matter, like half-rotted leaves."
+  },
+  {
+    "id": "so-016",
+    "section": "Soil",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which soil development factor decides the amount and type of organic matter in the soil?",
+    "choices": [
+      "Parent material",
+      "Landscape",
+      "Vegetation",
+      "Time"
+    ],
+    "answer": 2,
+    "explanation": "Vegetation (the plants growing there) decides how much and what kind of organic matter gets into the soil."
+  },
+  {
+    "id": "so-017",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Ploughing adds air to the soil. What can happen if a field is ploughed too much?",
+    "choices": [
+      "The soil particles become too fine.",
+      "The soil gains extra organic matter.",
+      "The soil forms a tight ball.",
+      "The soil holds more nutrients."
+    ],
+    "answer": 0,
+    "explanation": "Over-ploughing breaks the soil into particles that are too fine and close together."
+  },
+  {
+    "id": "so-018",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Decomposers turn dead plants and animals into humus. How does humus help roots grow?",
+    "choices": [
+      "It traps water and air.",
+      "It adds minerals from rock.",
+      "It makes the particles finer.",
+      "It keeps salt away from roots."
+    ],
+    "answer": 0,
+    "explanation": "Humus traps water and air in the soil, which roots need to grow."
+  },
+  {
+    "id": "so-019",
+    "section": "Soil",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Earthworms make mucus (slime). How does the mucus help the soil?",
+    "choices": [
+      "It kills harmful bacteria.",
+      "It helps stick soil particles together.",
+      "It dries out wet soil.",
+      "It turns rock into minerals."
+    ],
+    "answer": 1,
+    "explanation": "The mucus from earthworms helps stick soil particles together. Their tunnels also add air."
+  },
+  {
+    "id": "so-020",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Farmers use very large machinery to seed and harvest large pieces of land. What does this mainly help them do?",
+    "choices": [
+      "Make more money than they spend",
+      "Add more organic matter to the soil",
+      "Keep salt from building up in the soil",
+      "Plant a different crop every year"
+    ],
+    "answer": 0,
+    "explanation": "To be economically sustainable, farmers must make more money from their crops than they spend. Very large machines let them seed and harvest large pieces of land."
+  },
+  {
+    "id": "so-021",
+    "section": "Soil",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "When moistened and squeezed, which soil stays together in a tight ball?",
+    "choices": [
+      "Sandy soil",
+      "Clay soil",
+      "Loam soil"
+    ],
+    "answer": 1,
+    "explanation": "Clay sticks together in a tight ball. Loam makes a loose ball, and sandy soil falls apart."
+  },
+  {
+    "id": "so-022",
+    "section": "Soil",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Why does sandy soil dry out so quickly?",
+    "choices": [
+      "It has large spaces between its particles.",
+      "It has very small pore spaces.",
+      "It is full of humus.",
+      "It is dark brown or black."
+    ],
+    "answer": 0,
+    "explanation": "Sandy soil has large spaces between particles, so water drains through and it does not hold water well."
+  },
+  {
+    "id": "so-023",
+    "section": "Soil",
+    "difficulty": "medium",
+    "type": "tf",
+    "source": "new",
+    "question": "Loam is the best soil for every kind of plant.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "explanation": "False. Loam is best for most plants, but not all plants grow well in it. Plants are adapted to different soils."
+  },
+  {
+    "id": "so-024",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Urea and ammonia are added to fertilizers as a source of which nutrient?",
+    "choices": [
+      "Potassium",
+      "Phosphorus",
+      "Calcium",
+      "Nitrogen"
+    ],
+    "answer": 3,
+    "explanation": "Urea and ammonia are both sources of nitrogen, which helps leaves grow and stay green."
+  },
+  {
+    "id": "so-025",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A gardener wants her flowers to be bigger and more colourful. Which nutrient should her fertilizer be high in?",
+    "choices": [
+      "Nitrogen",
+      "Potassium",
+      "Phosphorus",
+      "Magnesium"
+    ],
+    "answer": 1,
+    "explanation": "Potassium (potash) is used by plants for flower colour and size. It also helps strengthen the plant."
+  },
+  {
+    "id": "so-026",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "What is summer fallow?",
+    "choices": [
+      "Cultivating a field without planting a crop",
+      "Planting a different crop in a field every year",
+      "Planting rows of trees to block the wind",
+      "Seeding a field without ploughing it first"
+    ],
+    "answer": 0,
+    "explanation": "Summer fallow means not planting a crop and cultivating the land to control weeds. It controls weeds but damages soil."
+  },
+  {
+    "id": "so-027",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which two things lead to more salinization?",
+    "choices": [
+      "Too many shelterbelts and too much humus",
+      "Not enough vegetation and too much irrigation",
+      "Too much vegetation and too little irrigation",
+      "Zero tillage and crop rotation"
+    ],
+    "answer": 1,
+    "explanation": "Salinization increases when there are not enough plants to use up water, or when too much water is added by irrigation."
+  },
+  {
+    "id": "so-028",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Clearing the land makes it easier to plant crops. What is one problem it can cause?",
+    "choices": [
+      "It can lead to soil erosion.",
+      "It increases competition for crops.",
+      "It makes the soil a tight ball.",
+      "It adds too much potassium."
+    ],
+    "answer": 0,
+    "explanation": "With the plants removed, nothing holds the soil in place, so clearing land can lead to erosion."
+  },
+  {
+    "id": "so-029",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Fertilizing adds nutrients to the soil. What is one drawback of using fertilizer?",
+    "choices": [
+      "It can pollute.",
+      "It reduces competition.",
+      "It makes particles too fine.",
+      "It removes air from the soil."
+    ],
+    "answer": 0,
+    "explanation": "Fertilizer adds nutrients, but it can pollute, and too much chemical fertilizer can even burn plants."
+  },
+  {
+    "id": "so-030",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "After trees are harvested, foresters often leave branches and other debris on the cut area. Why?",
+    "choices": [
+      "To lower erosion and add organic matter",
+      "To attract pollinators to the area",
+      "To feed animals living in the forest",
+      "To keep the soil from getting too wet"
+    ],
+    "answer": 0,
+    "explanation": "Debris is left on cut areas to lower erosion and add organic matter to the soil. Replanting comes next."
+  },
+  {
+    "id": "so-031",
+    "section": "Soil",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "passage": "<table><tr><th>Sample</th><th>Colour</th><th>Feel</th><th>Squeeze test (moist)</th></tr><tr><td>1</td><td>Light brown</td><td>Runs between fingers</td><td>Falls apart</td></tr><tr><td>2</td><td>Dark brown</td><td>Crumbly</td><td>Loose ball</td></tr><tr><td>3</td><td>Colour of its minerals</td><td>Slippery when wet</td><td>Tight ball</td></tr></table>",
+    "question": "A class tested three soil samples. Which sample would be best for growing most garden plants?",
+    "choices": [
+      "Sample 1",
+      "Sample 2",
+      "Sample 3"
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "explanation": "Sample 2 is loam: dark, crumbly and forms a loose ball. Loam has a balance of minerals and organic matter and lots of nutrients."
+  },
+  {
+    "id": "so-032",
+    "section": "Soil",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Which of these is NOT a characteristic of loam soil?",
+    "choices": [
+      "It is dark brown or black.",
+      "It has lots of nutrients for plants.",
+      "It forms a tight ball when squeezed.",
+      "It absorbs water very well."
+    ],
+    "answer": 2,
+    "explanation": "Loam forms a LOOSE ball when squeezed. Clay is the soil that forms a tight ball."
+  },
+  {
+    "id": "so-033",
+    "section": "Soil",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Jacob's garden soil is light brown, dries quickly, and his plants grow poorly because there is little food for them. Which change would most likely make his soil more like loam?",
+    "choices": [
+      "Mixing in more sand",
+      "Mixing in compost",
+      "Packing the soil down tightly",
+      "Adding salt to the soil"
+    ],
+    "answer": 1,
+    "explanation": "His soil sounds sandy: mostly minerals with little food. Compost is organic matter, and loam has a balance of minerals and organic matter."
+  },
+  {
+    "id": "so-034",
+    "section": "Soil",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Forest A is in a warm, wet place. Forest B is in a cold, dry place. Dead leaves break down much faster in Forest A. Which soil development factor best explains this difference?",
+    "choices": [
+      "Parent material",
+      "Landscape",
+      "Time",
+      "Climate"
+    ],
+    "answer": 3,
+    "explanation": "Climate decides what plants grow and how fast they grow and decompose."
+  },
+  {
+    "id": "so-035",
+    "section": "Soil",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "After a rain, puddles stay on Ava's garden for days. When the soil finally dries, it is very hard. What type of soil does she most likely have, and why?",
+    "choices": [
+      "Clay, because its tiny pore spaces hold water",
+      "Sandy, because its large spaces hold water",
+      "Loam, because it is mostly minerals",
+      "Sandy, because it has lots of humus"
+    ],
+    "answer": 0,
+    "explanation": "Clay has a fine texture and small pore size, so it holds water. Dry clay is very hard."
+  },
+  {
+    "id": "so-036",
+    "section": "Soil Practices",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "A farmer sees a white crust around a pond (slough) on his land. His crops nearby grow poorly, as if there were a drought. There are very few plants on that part of the field. What is the best way to fix this problem?",
+    "choices": [
+      "Irrigate the field more often",
+      "Plough the field more often",
+      "Replant the area with vegetation",
+      "Leave the field in summer fallow"
+    ],
+    "answer": 2,
+    "explanation": "This is salinization. Replanting lets plants use up the water before it dissolves salt in the soil and carries it away."
+  },
+  {
+    "id": "so-037",
+    "section": "Soil Practices",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Ploughing too often and regular summer fallow both leave the soil surface bare. What are TWO results of this?",
+    "choices": [
+      "Organic matter breaks down faster, and topsoil erodes",
+      "Salt is removed, and the soil forms a tight ball",
+      "More weeds grow, and the soil gains humus",
+      "The soil holds more water, and it gets darker"
+    ],
+    "answer": 0,
+    "explanation": "Bare soil gets more sun and heat, so bacteria decompose organic matter faster. Sun and wind then erode the topsoil."
+  },
+  {
+    "id": "so-038",
+    "section": "Soil Practices",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "soil-saving-practices",
+    "question": "Which of these is NOT a way farmers save soil from erosion?",
+    "choices": [
+      "Planting shelterbelts",
+      "Using zero tillage",
+      "Using a Noble blade and drill",
+      "Regular summer fallow"
+    ],
+    "answer": 3,
+    "explanation": "Regular summer fallow leaves soil bare and damages it. Shelterbelts, zero tillage and the Noble blade and drill all help protect soil."
+  },
+  {
+    "id": "so-039",
+    "section": "Soil Practices",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "fert-nitrogen",
+    "question": "A fertilizer bag is labelled 20-10-10. The first number is the highest. Which result would this fertilizer mostly help with?",
+    "choices": [
+      "Leafy plants with greener leaves",
+      "Stronger roots and more fruit",
+      "Bigger, more colourful flowers",
+      "Less salt in the soil"
+    ],
+    "answer": 0,
+    "explanation": "The first number is nitrogen, which plants use for leaf growth and greener leaves."
+  },
+  {
+    "id": "so-040",
+    "section": "Soil Practices",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "irrigation-drawback",
+    "question": "Which farming practice is matched with its correct benefit (+) and drawback (−)?",
+    "choices": [
+      "Irrigation: + crops grow in dry areas; − can saturate the soil",
+      "Ploughing: + adds nutrients; − causes salinization",
+      "Fertilizing: + reduces competition; − makes particles too fine",
+      "Clearing land: + adds air to soil; − can pollute water"
+    ],
+    "answer": 0,
+    "explanation": "Irrigation lets crops grow in dry areas, but it can saturate the soil and cause alkali (salt) to form."
+  },
+  {
+    "id": "so-041",
+    "section": "Soil Practices",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "For years, a farmer grew wheat in the same field. Now she changes crops each year, includes a forage crop, and spreads manure from her cattle. What is the most likely result?",
+    "choices": [
+      "The soil gains organic matter and keeps a better balance of nutrients.",
+      "The soil loses nutrients faster because the crops keep changing.",
+      "The soil becomes salty because manure adds salt.",
+      "The soil turns into clay because forage crops have deep roots."
+    ],
+    "answer": 0,
+    "explanation": "This is crop rotation. Forage crops and manure add organic matter, and different crops use different nutrients."
+  },
+  {
+    "id": "so-042",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A field has slowly lost most of its organic matter over many years. Which TWO problems are most likely?",
+    "choices": [
+      "Poor plant growth and soil erosion",
+      "Salty soil and a white crust",
+      "More humus and darker soil",
+      "Wetter soil and more earthworms"
+    ],
+    "answer": 0,
+    "explanation": "Without organic matter, the soil lacks nutrients so plants grow poorly, and the soil erodes more easily."
+  },
+  {
+    "id": "so-043",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Plants need six basic nutrients from the soil. Which list names only nutrients from those six?",
+    "choices": [
+      "Nitrogen, calcium, sulphur",
+      "Nitrogen, sugar, calcium",
+      "Salt, potassium, magnesium",
+      "Phosphorus, chlorophyll, sulphur"
+    ],
+    "answer": 0,
+    "explanation": "The six basic nutrients are nitrogen, phosphorus, potassium, sulphur, calcium and magnesium. Sugar is made by the plant, salt harms soil, and chlorophyll is in leaves."
+  },
+  {
+    "id": "so-044",
+    "section": "Soil Practices",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "fert-phosphorus",
+    "question": "Which nutrient do plants use to grow more fruit and a strong root system?",
+    "choices": [
+      "Nitrogen",
+      "Phosphorus",
+      "Potassium",
+      "Sulphur"
+    ],
+    "answer": 1,
+    "explanation": "Phosphorus helps plants develop fruit and grow strong roots. It is the second number on a fertilizer bag."
+  },
+  {
+    "id": "so-045",
+    "section": "Soil Practices",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "fert-phosphorus",
+    "question": "Ana grows strawberries. She wants more fruit and stronger roots. Which fertilizer label should she choose?",
+    "choices": [
+      "30-10-10",
+      "10-30-10",
+      "10-10-30",
+      "20-5-20"
+    ],
+    "answer": 1,
+    "explanation": "The second number is phosphorus, which helps fruit develop and builds strong roots. 10-30-10 has the most phosphorus."
+  },
+  {
+    "id": "so-046",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which soil development factor is the mineral matter, such as rock, that soil forms from?",
+    "choices": [
+      "Climate",
+      "Vegetation",
+      "Parent material",
+      "Landscape"
+    ],
+    "answer": 2,
+    "explanation": "Parent material is the mineral matter, like rock, that soil forms from. It is one of the five soil development factors."
+  },
+  {
+    "id": "so-047",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "The processes that build soil happen very slowly, over many years. Which soil development factor is this?",
+    "choices": [
+      "Time",
+      "Climate",
+      "Landscape",
+      "Vegetation"
+    ],
+    "answer": 0,
+    "explanation": "Time is a soil development factor because all the processes that make soil happen over long periods of time."
+  },
+  {
+    "id": "so-048",
+    "section": "Soil",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Which soil development factor is matched with what it does?",
+    "choices": [
+      "Landscape: helps to prevent erosion",
+      "Time: decides the type of organic matter",
+      "Vegetation: is the rock that soil forms from",
+      "Parent material: decides how fast things decompose"
+    ],
+    "answer": 0,
+    "explanation": "Landscape helps prevent erosion. Vegetation decides the organic matter, parent material is the rock, and climate affects how fast things decompose."
+  },
+  {
+    "id": "so-049",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Your notes say soil is a community. What does this mean?",
+    "choices": [
+      "It is home to billions of organisms.",
+      "It is shared by many farmers.",
+      "It is made only of rock pieces.",
+      "It is the same in every place."
+    ],
+    "answer": 0,
+    "explanation": "Soil is a community because billions of living things, like bacteria, fungi and earthworms, live in it."
+  },
+  {
+    "id": "so-050",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "Soil is a natural resource, like water and minerals.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "explanation": "True. Soil is a natural resource. Healthy soil is needed to grow plants for food and fibre."
+  },
+  {
+    "id": "so-051",
+    "section": "Soil",
+    "difficulty": "medium",
+    "type": "tf",
+    "source": "new",
+    "group": "actinomycetes",
+    "question": "Actinomycetes are a type of earthworm that lives in soil.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "explanation": "False. Actinomycetes are tiny decomposers that are a special type of bacteria, not earthworms."
+  },
+  {
+    "id": "so-052",
+    "section": "Soil",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which decomposers, such as moulds and mushrooms, make nutrients available to plants?",
+    "choices": [
+      "Bacteria",
+      "Fungi",
+      "Earthworms",
+      "Actinomycetes"
+    ],
+    "answer": 1,
+    "explanation": "Fungi include moulds and mushrooms. They break down dead things and make nutrients available to plants."
+  },
+  {
+    "id": "so-053",
+    "section": "Soil",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "What decides the colour of clay soil?",
+    "choices": [
+      "The minerals it contains",
+      "The amount of humus in it",
+      "How much water it holds",
+      "The plants growing on it"
+    ],
+    "answer": 0,
+    "explanation": "The colour of clay is determined by the minerals it contains. Clay is mostly minerals with little humus."
+  },
+  {
+    "id": "so-054",
+    "section": "Soil",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which of these describes clay soil?",
+    "choices": [
+      "Feels slippery when wet",
+      "Runs between your fingers",
+      "Soft and feathery",
+      "Light brown and dries quickly"
+    ],
+    "answer": 0,
+    "explanation": "Clay feels slippery when wet, and dry clay is very hard. Sandy soil runs between your fingers and loam is soft and feathery."
+  },
+  {
+    "id": "so-055",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "How does a cover of plants on the soil surface help stop erosion?",
+    "choices": [
+      "It slows runoff and anchors the soil.",
+      "It loosens the soil and adds air.",
+      "It speeds up runoff and drains the soil.",
+      "It adds salt that holds the soil together."
+    ],
+    "answer": 0,
+    "explanation": "Plants slow down water runoff so more water soaks in, and their roots anchor the soil so the wind cannot blow it away."
+  },
+  {
+    "id": "so-056",
+    "section": "Soil Practices",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "The Noble blade and drill is special farm equipment that replaced which tool?",
+    "choices": [
+      "Irrigation canals",
+      "Traditional ploughs",
+      "Shelterbelts",
+      "Large harvesters"
+    ],
+    "answer": 1,
+    "explanation": "The Noble blade and drill replaced traditional ploughs. It helps save the soil from erosion."
+  },
+  {
+    "id": "so-057",
+    "section": "Soil Practices",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "soil-saving-practices",
+    "question": "A farmer wants to protect her soil from erosion. Which plan uses ONLY soil-saving practices?",
+    "choices": [
+      "Zero tillage, shelterbelts, modifying waterways",
+      "Shelterbelts, summer fallow, crop rotation",
+      "Zero tillage, extra ploughing, shelterbelts",
+      "Crop rotation, clearing land, zero tillage"
+    ],
+    "answer": 0,
+    "explanation": "Zero tillage, shelterbelts and modifying waterways all help save soil. Summer fallow, too much ploughing and clearing land can lead to erosion."
+  },
+  {
+    "id": "so-058",
+    "section": "Soil Practices",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "A forestry company cuts the trees on a hillside next to a creek. Which plan would best protect the soil?",
+    "choices": [
+      "Replant the area and leave plants by the creek",
+      "Burn all debris and clear plants by the creek",
+      "Remove all debris and leave the ground bare",
+      "Plough the cut area and plant one crop"
+    ],
+    "answer": 0,
+    "explanation": "Removing trees can lead to erosion. Foresters replant after harvest and leave the vegetation near waterways undisturbed."
+  },
+  {
+    "id": "so-059",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "clearing-land",
+    "question": "Which farming practice makes planting easier and reduces competition for the crop, but can lead to erosion?",
+    "choices": [
+      "Clearing the land",
+      "Irrigation",
+      "Fertilizing",
+      "Crop rotation"
+    ],
+    "answer": 0,
+    "explanation": "Clearing the land removes other plants, so the crop has less competition. But with no plants holding the soil, it can erode."
+  },
+  {
+    "id": "so-060",
+    "section": "Soil Practices",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "irrigation-drawback",
+    "question": "Irrigation lets farmers grow crops in dry areas. What is one drawback of irrigation?",
+    "choices": [
+      "It can saturate the soil and cause alkali to form.",
+      "It can make the soil particles too fine.",
+      "It can kill insects that pollinate crops.",
+      "It can increase competition from weeds."
+    ],
+    "answer": 0,
+    "explanation": "Too much irrigation water can saturate (soak) the soil and cause alkali (salt) to form. Making particles too fine is a problem caused by ploughing too much."
+  },
+  {
+    "id": "so-061",
+    "section": "Soil",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "actinomycetes",
+    "question": "Tiny actinomycetes in the soil are a special type of which decomposer?",
+    "choices": [
+      "Bacteria",
+      "Fungi",
+      "Earthworms",
+      "Mushrooms"
+    ],
+    "answer": 0,
+    "explanation": "Actinomycetes are a special type of bacteria. Bacteria, fungi, actinomycetes and earthworms are the four main decomposers in soil."
+  },
+  {
+    "id": "so-062",
+    "section": "Soil Practices",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "soil-saving-practices",
+    "question": "Which practice helps save soil from erosion?",
+    "choices": [
+      "Modifying waterways",
+      "Regular summer fallow",
+      "Clearing the land",
+      "Ploughing too often"
+    ],
+    "answer": 0,
+    "explanation": "Modifying waterways is one way farmers save soil, along with shelterbelts, zero tillage and crop rotation. Summer fallow, clearing land and too much ploughing can lead to erosion."
+  }
+]

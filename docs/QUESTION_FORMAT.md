@@ -58,6 +58,7 @@ Field rules:
 | `difficulty` | yes | `easy` \| `medium` \| `hard` |
 | `type` | yes | `mc` (3–5 choices, normally 4) or `tf` (choices exactly `["True","False"]`) |
 | `source` | yes | `new` \| `practice-test` \| `review-mc` |
+| `group` | no | short tag shared by questions that give each other away (same data table, same fact with the same choices). A test never contains two questions from the same group. |
 | `passage` | no | context box (scenario, data table, list) |
 | `image`, `imageAlt` | no | path relative to the test folder |
 | `question` | yes | the stem |

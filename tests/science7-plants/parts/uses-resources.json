@@ -1,0 +1,1012 @@
+[
+  {
+    "id": "ur-001",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Nearly 75% of the world's food supply is based on how many major crops?",
+    "choices": [
+      "Three",
+      "Seven",
+      "Twelve",
+      "Twenty"
+    ],
+    "answer": 1,
+    "explanation": "Seven major crops (wheat, rice, maize, potatoes, barley, cassava and sorghum) make up nearly 75% of the world's food."
+  },
+  {
+    "id": "ur-002",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Chocolate is made from the fruit of which tree?",
+    "choices": [
+      "Rubber tree",
+      "Cinchona tree",
+      "Cocoa tree",
+      "White willow"
+    ],
+    "answer": 2,
+    "explanation": "Chocolate comes from the fruit of the cocoa tree. The cocoa beans are roasted, shelled and crushed."
+  },
+  {
+    "id": "ur-003",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "sugar-beet",
+    "question": "About half of the world's sugar comes from which part of the sugar beet?",
+    "choices": [
+      "The leaves",
+      "The roots",
+      "The flowers",
+      "The seeds"
+    ],
+    "answer": 1,
+    "explanation": "Sugar beets store their sugar in their roots. About half of the world's sugar comes from them."
+  },
+  {
+    "id": "ur-004",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What is fibre?",
+    "choices": [
+      "Plant tissue from the stem, leaves, seeds or roots",
+      "Oil that is pressed out of plant seeds",
+      "Sugar that a plant stores in its roots",
+      "A gas that leaves give off in sunlight"
+    ],
+    "answer": 0,
+    "explanation": "Fibre is the tissue of plants from the stem, leaves, seeds or roots. We use it for clothing, paper and shelter."
+  },
+  {
+    "id": "ur-005",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Cotton fibres come from which part of the cotton plant?",
+    "choices": [
+      "The stem",
+      "The roots",
+      "The leaves",
+      "The seeds"
+    ],
+    "answer": 3,
+    "explanation": "Cotton fibres grow on the plant's seeds. (Flax is the plant whose fibres come from the stem.)"
+  },
+  {
+    "id": "ur-006",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Natural rubber comes from which tree?",
+    "choices": [
+      "Brazilian rubber tree",
+      "Western red cedar",
+      "Lodgepole pine",
+      "Cinchona tree"
+    ],
+    "answer": 0,
+    "explanation": "Natural rubber comes from the Brazilian rubber tree. Rubber is one of the most important plant products people use."
+  },
+  {
+    "id": "ur-007",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "medicine-pairs",
+    "question": "Quinine is a medicine used to prevent malaria. Which plant does it come from?",
+    "choices": [
+      "Opium poppy",
+      "Ginger root",
+      "Cinchona tree",
+      "White spruce"
+    ],
+    "answer": 2,
+    "explanation": "Quinine comes from the cinchona tree and is used to prevent malaria."
+  },
+  {
+    "id": "ur-008",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "True or false: Over 7000 medicines contain ingredients made from plants.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "explanation": "True. Many medicines, over 7000, use ingredients from plants. Herbal remedies like ginger tea are one example."
+  },
+  {
+    "id": "ur-009",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Seaweed is used in soup broths and sushi. Which substance does seaweed contain?",
+    "choices": [
+      "Quinine",
+      "Iodine",
+      "Codeine",
+      "Ethanol"
+    ],
+    "answer": 1,
+    "explanation": "Seaweed contains iodine. It is used in soup broths and sushi."
+  },
+  {
+    "id": "ur-010",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "About 78% of vegetable oil is made from which crop?",
+    "choices": [
+      "Canola",
+      "Sugar beets",
+      "Cocoa",
+      "Seaweed"
+    ],
+    "answer": 0,
+    "explanation": "78% of vegetable oil comes from canola. The oil is pressed from canola seeds."
+  },
+  {
+    "id": "ur-011",
+    "section": "Managing Living Resources",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What are living resources?",
+    "choices": [
+      "Rocks and minerals dug out of the ground",
+      "Fuels such as oil, gas and coal",
+      "Living things that can be used for human needs",
+      "Only the wild animals that live in forests"
+    ],
+    "answer": 2,
+    "explanation": "Living resources are living things, such as trees, berry bushes and bison, that can be used for human needs."
+  },
+  {
+    "id": "ur-012",
+    "section": "Managing Living Resources",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "About how much of the world's forests are in Canada?",
+    "choices": [
+      "About 1%",
+      "About 10%",
+      "About 50%",
+      "About 75%"
+    ],
+    "answer": 1,
+    "explanation": "Canada has about 10% of the world's forests."
+  },
+  {
+    "id": "ur-013",
+    "section": "Managing Living Resources",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "In Alberta, the food industry earns more money than every other industry except one. Which one?",
+    "choices": [
+      "Oil and gas",
+      "Tourism",
+      "Fishing",
+      "Car making"
+    ],
+    "answer": 0,
+    "explanation": "The food industry in Alberta is second only to oil and gas in earnings. Alberta crops are worth almost $3 billion."
+  },
+  {
+    "id": "ur-014",
+    "section": "Managing Living Resources",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "forest-replant",
+    "question": "After a forest is harvested, how is replanting done?",
+    "choices": [
+      "By dropping seeds from a helicopter",
+      "By hand",
+      "By large planting machines",
+      "By letting farm animals spread seeds"
+    ],
+    "answer": 1,
+    "explanation": "Replanting is always done by hand. Helicopters are used to drop fertilizer, not to plant trees."
+  },
+  {
+    "id": "ur-015",
+    "section": "Managing Living Resources",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which of these is an Alberta tree species valued for lumber and paper?",
+    "choices": [
+      "Cocoa tree",
+      "Cinchona tree",
+      "Lodgepole pine",
+      "Brazilian rubber tree"
+    ],
+    "answer": 2,
+    "explanation": "Lodgepole pine is one of Alberta's most valued trees for lumber and paper, along with white spruce, black spruce, aspen, tamarack and white birch."
+  },
+  {
+    "id": "ur-016",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which list contains ONLY crops from the seven major food crops of the world?",
+    "choices": [
+      "Wheat, canola and cocoa",
+      "Wheat, rice and potatoes",
+      "Rice, cotton and flax",
+      "Potatoes, sugar beets and hemp"
+    ],
+    "answer": 1,
+    "explanation": "The seven major crops are wheat, rice, maize (corn), potatoes, barley, cassava and sorghum. Wheat, rice and potatoes are all on that list."
+  },
+  {
+    "id": "ur-017",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Alginate, agar and carrageenan are used to thicken foods like ice cream and jellies. Where do they come from?",
+    "choices": [
+      "Canola seeds",
+      "Seaweed",
+      "Cocoa beans",
+      "Sugar beet roots"
+    ],
+    "answer": 1,
+    "explanation": "Seaweed products such as alginate, agar and carrageenan are often used to thicken foods."
+  },
+  {
+    "id": "ur-018",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Margarine, shortening, potato chips and french fries are often made using oil from which plant?",
+    "choices": [
+      "Cocoa",
+      "Seaweed",
+      "Canola",
+      "Sugar beet"
+    ],
+    "answer": 2,
+    "explanation": "Canola oil is pressed from canola seeds and is used for salad oil, frying oil, margarine, shortening, baked goods, chips and fries."
+  },
+  {
+    "id": "ur-019",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "The Aboriginal people of the west coast wove cloth from the bark of which tree?",
+    "choices": [
+      "White birch",
+      "Lodgepole pine",
+      "Western red cedar",
+      "White willow"
+    ],
+    "answer": 2,
+    "explanation": "West coast Aboriginal people wove cloth from the bark of the western red cedar tree. This is a use of plants for fibre."
+  },
+  {
+    "id": "ur-020",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "sugar-beet",
+    "question": "How is sugar made from sugar beets?",
+    "choices": [
+      "The leaves are dried, ground and boiled in water",
+      "The roots are shredded and heated in water",
+      "The seeds are roasted, shelled and crushed",
+      "The stems are crushed and the juice is dried in the sun"
+    ],
+    "answer": 1,
+    "explanation": "The sugar is in the roots. The roots are shredded and heated in running water, and the clear liquid crystallizes into sugar."
+  },
+  {
+    "id": "ur-021",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Why is cotton called the world's most important non-edible plant?",
+    "choices": [
+      "Its fibres absorb moisture and then let it evaporate easily",
+      "Its fibres are three times stronger than flax fibres",
+      "It can be harvested in a year and recycled seven times",
+      "Its stem is used to make linseed oil for paint"
+    ],
+    "answer": 0,
+    "explanation": "Cotton fibres absorb moisture and let it evaporate easily, which makes cotton great for clothing."
+  },
+  {
+    "id": "ur-022",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which fibre plant has smooth, straight fibres from its stem that are two to three times stronger than cotton?",
+    "choices": [
+      "Hemp",
+      "Flax",
+      "Canola",
+      "Western red cedar"
+    ],
+    "answer": 1,
+    "explanation": "Flax fibres come from the stem and are two to three times stronger than cotton. Flax is used for linen and linseed oil."
+  },
+  {
+    "id": "ur-023",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "tf",
+    "source": "new",
+    "question": "True or false: Cotton is the oldest cultivated fibre plant in the world.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "explanation": "False. Hemp is the oldest cultivated fibre plant. Early jeans, sails and ropes were made from hemp."
+  },
+  {
+    "id": "ur-024",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which of these is a synthetic (manufactured) fibre?",
+    "choices": [
+      "Cotton",
+      "Hemp",
+      "Flax",
+      "Nylon"
+    ],
+    "answer": 3,
+    "explanation": "Nylon and polyester are synthetic fibres made by people. Cotton, hemp and flax are natural fibres from plants."
+  },
+  {
+    "id": "ur-025",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "medicine-pairs",
+    "question": "Tea made from ginger root is used to:",
+    "choices": [
+      "prevent malaria",
+      "soothe an upset stomach",
+      "treat kidney problems",
+      "make cough medicine"
+    ],
+    "answer": 1,
+    "explanation": "Ginger root tea is used to soothe an upset stomach. Quinine prevents malaria and codeine is used in cough medicine."
+  },
+  {
+    "id": "ur-026",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which pair correctly matches a plant material with the fuel it can make?",
+    "choices": [
+      "Sugar → ethanol, wood → methanol",
+      "Sugar → methanol, wood → ethanol",
+      "Sugar → coal, wood → ethanol",
+      "Sugar → methanol, wood → coal"
+    ],
+    "answer": 0,
+    "explanation": "Sugar can be turned into ethanol, and wood can make methanol, which is also called wood alcohol."
+  },
+  {
+    "id": "ur-027",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "plant-use-groups",
+    "question": "Aloe, Aspirin and eucalyptus are all examples of which use of plants?",
+    "choices": [
+      "Fibre",
+      "Fuel",
+      "Medicine",
+      "Construction"
+    ],
+    "answer": 2,
+    "explanation": "Aloe, Aspirin and eucalyptus are all medicines. Plants are used for food, fibre, medicine and other products."
+  },
+  {
+    "id": "ur-028",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Lubricants are oils that help machine parts move smoothly. Which plants provide oils used as lubricants?",
+    "choices": [
+      "Coconut and castor bean",
+      "Cotton and flax",
+      "Wheat and barley",
+      "Cocoa and sugar beet"
+    ],
+    "answer": 0,
+    "explanation": "Oils pressed from coconuts and castor beans are used as lubricants to help machine parts move smoothly."
+  },
+  {
+    "id": "ur-029",
+    "section": "Managing Living Resources",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which statement best describes sustainability?",
+    "choices": [
+      "Harvesting as many trees as possible each year",
+      "Keeping an ecological balance over the long term",
+      "Selling all extra crops to other countries",
+      "Growing only the crop that earns the most money"
+    ],
+    "answer": 1,
+    "explanation": "Sustainability means keeping an ecological balance so our living resources stay healthy for a long time."
+  },
+  {
+    "id": "ur-030",
+    "section": "Managing Living Resources",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A forester removes only some chosen trees from an area and leaves the rest standing. What is this called?",
+    "choices": [
+      "Clear cutting",
+      "Controlled burning",
+      "Selective harvesting",
+      "Replanting"
+    ],
+    "answer": 2,
+    "explanation": "Selective harvesting removes only selected trees. Clear cutting removes all the trees in an area."
+  },
+  {
+    "id": "ur-031",
+    "section": "Managing Living Resources",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Settlers in the prairie provinces turned nearly all of the grassland into cropland. What did this do to the native plants?",
+    "choices": [
+      "It destroyed many native plant species",
+      "It added new native species to the prairie",
+      "It made the soil better for native grasses",
+      "It protected native plants from grazing"
+    ],
+    "answer": 0,
+    "explanation": "Converting grassland to cropland destroyed the natural vegetation and native plant species that had been there for a thousand years."
+  },
+  {
+    "id": "ur-032",
+    "section": "Managing Living Resources",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Who is working together to develop practices that reduce the harm caused when we harvest plants for food and fibre?",
+    "choices": [
+      "Scientists, farmers and foresters",
+      "Farmers, bankers and shoppers",
+      "Miners, foresters and oil workers",
+      "Scientists, miners and truck drivers"
+    ],
+    "answer": 0,
+    "explanation": "Scientists, farmers and foresters work together to find better ways to manage our living resources."
+  },
+  {
+    "id": "ur-033",
+    "section": "Uses of Plants",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Which of these is NOT a reason that hemp is better for the environment?",
+    "choices": [
+      "It uses less land area than trees",
+      "It can be harvested in one year",
+      "It is easily attacked by insect pests",
+      "It chokes out weeds naturally"
+    ],
+    "answer": 2,
+    "explanation": "Hemp is not prone to insect pests, so this is NOT true. The other choices are real reasons hemp is good for the environment."
+  },
+  {
+    "id": "ur-034",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Fuel made from plants is economical, but it is not energy efficient. Why?",
+    "choices": [
+      "Growing plants and converting them to fuel use a lot of energy",
+      "Plants have no stored energy in them until they are burned",
+      "Plant fuels burn away too quickly to heat a home for long",
+      "Plants grown for fuel can only be harvested every ten years"
+    ],
+    "answer": 0,
+    "explanation": "Growing the plants takes a lot of energy, and much of the energy is lost when the plants are converted into fuel."
+  },
+  {
+    "id": "ur-035",
+    "section": "Managing Living Resources",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "passage": "Alberta has about <b>60 million hectares</b> of land. Over <b>20 million hectares</b> of it is now farmland.",
+    "question": "About what fraction of Alberta's land is now farmland?",
+    "choices": [
+      "About one tenth",
+      "About one third",
+      "About one half",
+      "About three quarters"
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "explanation": "20 million out of 60 million hectares is 20/60, which is about one third."
+  },
+  {
+    "id": "ur-036",
+    "section": "Managing Living Resources",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Which area is most likely the natural forest, and why?",
+    "choices": [
+      "Area B, because natural areas have more variety",
+      "Area A, because natural areas have less variety",
+      "Area A, because a forest is only one kind of tree",
+      "Area A, because forests have fewer animals than fields"
+    ],
+    "answer": 0,
+    "explanation": "A natural forest has many kinds of trees, shrubs, smaller plants and animals, so it has a higher diversity than a wheat field. Area B has the most variety.",
+    "passage": "<p>Jordan counted the kinds of plants and animals in two areas. One area is a natural forest. The other is a field of wheat.</p><table><tr><th>Area</th><th>Kinds of plants</th><th>Kinds of animals</th></tr><tr><td>Area A</td><td>2</td><td>5</td></tr><tr><td>Area B</td><td>30</td><td>45</td></tr></table>"
+  },
+  {
+    "id": "ur-037",
+    "section": "Managing Living Resources",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "forest-replant",
+    "question": "A company has just finished logging an area of forest. Which set of steps matches what foresters do next?",
+    "choices": [
+      "Pile all the branches up, drop tree seeds from a helicopter, then let every tree grow",
+      "Chop and spread the leftover branches, replant by hand, then thin trees that compete",
+      "Burn the whole area, spray herbicide, then plant a wheat crop",
+      "Remove the topsoil, replant with machines, then stop caring for the area"
+    ],
+    "answer": 1,
+    "explanation": "Leftover branches are chopped and spread (some burned in small piles), replanting is always done by hand, and young trees are thinned if too many compete."
+  },
+  {
+    "id": "ur-038",
+    "section": "Managing Living Resources",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "forest-replant",
+    "question": "A forestry company wants to manage its forest well. Which plan best balances profit with sustainability?",
+    "choices": [
+      "Cut only mature trees, but never replant the area",
+      "Clear-cut large areas, then replant them",
+      "Cut trees of every size and age, then replant",
+      "Cut only mature trees of a set size, then replant"
+    ],
+    "answer": 3,
+    "explanation": "Good forest management balances profit with sustainability: cut only trees of a certain size and maturity (selective cutting), then replant. Each other plan leaves out one of these parts."
+  },
+  {
+    "id": "ur-039",
+    "section": "Uses of Plants",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "medicine-pairs",
+    "question": "Which plant-and-medicine pair is NOT correct?",
+    "choices": [
+      "Opium poppy: morphine for pain",
+      "Cinchona tree: quinine for malaria",
+      "Kinnikinick: kidney problems",
+      "Ginger root: prevents malaria"
+    ],
+    "answer": 3,
+    "explanation": "Ginger root tea soothes an upset stomach. It is quinine from the cinchona tree that prevents malaria."
+  },
+  {
+    "id": "ur-040",
+    "section": "Uses of Plants",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Maya's shirt label says \"100% polyester.\" Her friend's shirt label says \"100% cotton.\" Which statement is correct?",
+    "choices": [
+      "Both shirts are made of natural fibres from plant stems",
+      "Maya's shirt is synthetic; her friend's is natural",
+      "Maya's shirt is natural; her friend's is synthetic",
+      "Both shirts are made of synthetic fibres from factories"
+    ],
+    "answer": 1,
+    "explanation": "Polyester is a synthetic (manufactured) fibre. Cotton is a natural fibre that comes from the seeds of the cotton plant."
+  },
+  {
+    "id": "ur-041",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which statement about rubber is correct?",
+    "choices": [
+      "All rubber is now synthetic, so rubber trees are not needed",
+      "Synthetic rubber is made from coal and oil by-products",
+      "Natural rubber comes from the bark of the western red cedar",
+      "Synthetic rubber is made from the seeds of the cotton plant"
+    ],
+    "answer": 1,
+    "explanation": "Synthetic rubber is made from coal and oil by-products, but natural rubber from the Brazilian rubber tree is still an important ingredient."
+  },
+  {
+    "id": "ur-042",
+    "section": "Uses of Plants",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "When chocolate is made, which step comes right after the cocoa beans are crushed?",
+    "choices": [
+      "The beans are roasted",
+      "The beans are shelled",
+      "Cocoa butter and cocoa powder are separated",
+      "The cocoa powder is mixed with milk"
+    ],
+    "answer": 2,
+    "explanation": "Cocoa beans are roasted, shelled, then crushed. Next the cocoa butter and cocoa powder are separated, and the powder is mixed with milk to make chocolate."
+  },
+  {
+    "id": "ur-043",
+    "section": "Managing Living Resources",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Foresters sometimes cut trees carefully in a forest to increase the diversity of species. How does careful cutting help?",
+    "choices": [
+      "It lets more light and air into the forest",
+      "It adds more nutrients to the forest soil",
+      "It keeps the forest floor cool and shaded",
+      "It removes all the old trees from the forest"
+    ],
+    "answer": 0,
+    "explanation": "Careful cutting lets in more light and air, which helps more kinds of plants grow and increases diversity."
+  },
+  {
+    "id": "ur-044",
+    "section": "Uses of Plants",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "medicine-pairs",
+    "question": "Lee takes a cough medicine, and his grandmother takes a strong pain medicine after surgery. Both medicines can come from the same plant. Which plant is it?",
+    "choices": [
+      "Cinchona tree",
+      "White willow",
+      "Opium poppy",
+      "Ginger"
+    ],
+    "answer": 2,
+    "explanation": "The poppy gives codeine, used in cough medicines, and morphine, a powerful pain medicine."
+  },
+  {
+    "id": "ur-045",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "spruce-scurvy",
+    "question": "Tea made from white spruce and hemlock was used to prevent which illness?",
+    "choices": [
+      "Scurvy",
+      "Malaria",
+      "Kidney problems",
+      "An upset stomach"
+    ],
+    "answer": 0,
+    "explanation": "Tea made from white spruce and hemlock was used to prevent scurvy. Quinine prevents malaria, and ginger tea soothes an upset stomach."
+  },
+  {
+    "id": "ur-046",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "The bark of which tree has been used to ease pain?",
+    "choices": [
+      "White willow",
+      "Western red cedar",
+      "Lodgepole pine",
+      "Brazilian rubber tree"
+    ],
+    "answer": 0,
+    "explanation": "White willow bark is a plant medicine used to ease pain. Western red cedar bark was woven into cloth."
+  },
+  {
+    "id": "ur-047",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Linen, linseed oil for paints and varnish, and printing inks are all made from which plant?",
+    "choices": [
+      "Flax",
+      "Cotton",
+      "Hemp",
+      "Canola"
+    ],
+    "answer": 0,
+    "explanation": "Flax fibre is used to make linen and linseed oil. Linseed oil is a drying oil used in paints, varnish and printing inks."
+  },
+  {
+    "id": "ur-048",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Aboriginal people carved canoes from trees. This is an example of using plants for:",
+    "choices": [
+      "transportation",
+      "medicine",
+      "food",
+      "fuel"
+    ],
+    "answer": 0,
+    "explanation": "A canoe carries people across water, so carving one from a tree uses plants for transportation."
+  },
+  {
+    "id": "ur-049",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "True or false: Softwood lumber from British Columbia is used as a building material in North America.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "explanation": "True. The construction industry in North America uses softwood lumber from British Columbia to build things."
+  },
+  {
+    "id": "ur-050",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "plant-use-groups",
+    "question": "Plants are used for food, fibre, medicine and other products. Which item belongs in the \"other products\" group?",
+    "choices": [
+      "Perfume",
+      "Linen",
+      "Aloe",
+      "Peas"
+    ],
+    "answer": 0,
+    "explanation": "Perfume, rubber and glue are other products made from plants. Linen is a fibre, aloe is a medicine and peas are food."
+  },
+  {
+    "id": "ur-051",
+    "section": "Uses of Plants",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "plant-use-groups",
+    "passage": "<table><tr><th>Food</th><th>Fibre</th><th>Medicine</th><th>Other products</th></tr><tr><td>peas, canola oil</td><td>cotton, rope</td><td>aloe, glue</td><td>rubber, perfume</td></tr></table>",
+    "question": "Sam sorted some plant products into four groups. Which item is in the WRONG group?",
+    "choices": [
+      "Glue",
+      "Rope",
+      "Perfume",
+      "Canola oil"
+    ],
+    "answer": 0,
+    "explanation": "Glue is one of the other products made from plants, like rubber and perfume. It is not a medicine."
+  },
+  {
+    "id": "ur-052",
+    "section": "Managing Living Resources",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "What does managing living resources involve?",
+    "choices": [
+      "Maintaining healthy populations of the living things we use",
+      "Harvesting living things only when their prices are high",
+      "Replacing wild plants with crops that grow much faster",
+      "Moving living things to the places where people live"
+    ],
+    "answer": 0,
+    "explanation": "Managing living resources means keeping healthy populations of all the living things that make up those resources, so we have them in the future."
+  },
+  {
+    "id": "ur-053",
+    "section": "Managing Living Resources",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "True or false: Canada grows less food than it uses, so it cannot export any crops.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "explanation": "False. Canada grows more than it uses, so it exports the extra to other countries around the world."
+  },
+  {
+    "id": "ur-054",
+    "section": "Managing Living Resources",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which of these is an example of a living resource?",
+    "choices": [
+      "A herd of bison",
+      "A seam of coal",
+      "A pool of oil",
+      "A bed of gravel"
+    ],
+    "answer": 0,
+    "explanation": "Bison are living things that gave Plains First Nations their basic needs. Coal, oil and gravel are not alive."
+  },
+  {
+    "id": "ur-055",
+    "section": "Managing Living Resources",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "forest-replant",
+    "passage": "<p>Steps in harvesting a forest:<br>1. Agencies set the rules foresters must follow.<br>2. ________<br>3. Foresters decide to clear cut or selectively harvest.<br>4. The trees are cut.<br>5. The area is replanted by hand.</p>",
+    "question": "Which step belongs in the blank (step 2)?",
+    "choices": [
+      "Foresters explore and map the area",
+      "Fertilizer is dropped by helicopter",
+      "Young trees are thinned or pruned",
+      "Leftover branches are burned in piles"
+    ],
+    "answer": 0,
+    "explanation": "Before any work begins, foresters explore the area and map which trees will be cut. Fertilizer, thinning and burning branches happen after the cutting."
+  },
+  {
+    "id": "ur-056",
+    "section": "Managing Living Resources",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Forest fires are a natural part of forests. What do foresters try to do about them?",
+    "choices": [
+      "Make sure they burn in a controlled way",
+      "Let every fire burn without any control",
+      "Stop every fire from ever starting",
+      "Plant crops wherever a fire has burned"
+    ],
+    "answer": 0,
+    "explanation": "Fires are natural in forests, so foresters try to make sure they burn in a controlled way as much as possible."
+  },
+  {
+    "id": "ur-057",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Why are cotton fibres ideal for spinning into thread?",
+    "choices": [
+      "They have a gradual spiral, so they interlock when twisted",
+      "They are smooth and straight, like the fibres of flax",
+      "They come from the stem and are very thick and stiff",
+      "They are short and fuzzy, like cotton batting"
+    ],
+    "answer": 0,
+    "explanation": "Cotton's silky fibres have a gradual spiral that makes them lock together when twisted, which is perfect for making thread."
+  },
+  {
+    "id": "ur-058",
+    "section": "Managing Living Resources",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Canada is a world leader in which kind of research?",
+    "choices": [
+      "Forestry and agricultural research",
+      "Space and rocket research",
+      "Ocean and weather research",
+      "Oil and mining research"
+    ],
+    "answer": 0,
+    "explanation": "Canada is a leader in forestry and agricultural research. This research helps us find better ways to manage our living resources."
+  },
+  {
+    "id": "ur-059",
+    "section": "Uses of Plants",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Hemp fibre has been used to make many products. Which of these was NOT made from hemp?",
+    "choices": [
+      "Early jeans",
+      "Ship sails",
+      "Ropes",
+      "Linen cloth"
+    ],
+    "answer": 3,
+    "explanation": "Early jeans, sails and ropes were made from hemp. Linen is made from flax fibres, which come from the flax stem."
+  },
+  {
+    "id": "ur-060",
+    "section": "Managing Living Resources",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "forest-replant",
+    "passage": "<p>A few years after replanting, a forester checks a forest. Too many young trees of one kind are crowded together, and the soil is low in nutrients.</p>",
+    "question": "What should the forester do?",
+    "choices": [
+      "Thin out some trees and drop fertilizer by helicopter",
+      "Leave the trees alone so they compete for nutrients",
+      "Spray herbicide and cut down the tallest young trees",
+      "Plant even more young trees and water them by hand"
+    ],
+    "answer": 0,
+    "explanation": "Crowded young trees are thinned or pruned so they do not compete, and fertilizer is dropped from a helicopter to give the young trees more nutrients."
+  },
+  {
+    "id": "ur-061",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which two materials are burned to heat homes?",
+    "choices": [
+      "Wood and coal",
+      "Cotton and flax",
+      "Cocoa and sugar",
+      "Seaweed and aloe"
+    ],
+    "answer": 0,
+    "explanation": "Wood and coal are used to heat homes. Wood comes from trees, and coal is a fossil fuel."
+  },
+  {
+    "id": "ur-062",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "medicine-pairs",
+    "question": "Kinnikinick (buffalo berry) was used to treat which health problem?",
+    "choices": [
+      "Kidney problems",
+      "Malaria",
+      "Scurvy",
+      "A bad cough"
+    ],
+    "answer": 0,
+    "explanation": "Kinnikinick, also called buffalo berry, was used to treat kidney problems. Quinine prevents malaria and spruce tea prevents scurvy."
+  }
+]

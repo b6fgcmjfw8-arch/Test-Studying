@@ -1,0 +1,727 @@
+[
+  {
+    "id": "ae-001",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Up to how much of a plant can be found beneath the soil?",
+    "choices": [
+      "One third",
+      "One half",
+      "Three quarters",
+      "One tenth"
+    ],
+    "answer": 0,
+    "explanation": "There is more to a plant than what you see. Up to one third of a plant can be underground as roots."
+  },
+  {
+    "id": "ae-002",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which of these is a job of a plant's roots?",
+    "choices": [
+      "Absorb water and minerals from the soil",
+      "Make food using energy from sunlight",
+      "Attract insects to carry pollen to other flowers",
+      "Produce seeds for new plants"
+    ],
+    "answer": 0,
+    "explanation": "Roots absorb water and minerals, anchor the plant and store food. Making food is the job of the leaves."
+  },
+  {
+    "id": "ae-003",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "A carrot has one large main root with smaller roots branching off it. What type of root is this?",
+    "choices": [
+      "Taproot",
+      "Fibrous root",
+      "Root hair",
+      "Tuber"
+    ],
+    "answer": 0,
+    "explanation": "A taproot is one main root with smaller roots coming out of it, like branches on a tree. A carrot is a taproot."
+  },
+  {
+    "id": "ae-004",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What covers the smaller roots of a taproot and helps them absorb water and nutrients?",
+    "choices": [
+      "Root hairs",
+      "Stomata",
+      "Tubers",
+      "Guard cells"
+    ],
+    "answer": 0,
+    "explanation": "Smaller roots are covered in root hairs. Together they absorb water and nutrients from the soil."
+  },
+  {
+    "id": "ae-005",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Potatoes store food in swollen underground stems. What are these stems called?",
+    "choices": [
+      "Tubers",
+      "Taproots",
+      "Runners",
+      "Root hairs"
+    ],
+    "answer": 0,
+    "explanation": "A potato is a tuber, a swollen underground stem. The starch it stores is used by the plant to grow."
+  },
+  {
+    "id": "ae-006",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which plant has tiny roots on the underside of its leaf that are surrounded entirely by water?",
+    "choices": [
+      "Duckweed",
+      "Moss campion",
+      "Cactus",
+      "Sugar cane"
+    ],
+    "answer": 0,
+    "explanation": "Duckweed floats on water. Its tiny roots hang under the leaf and are completely surrounded by water."
+  },
+  {
+    "id": "ae-007",
+    "section": "Plants in the Environment",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Vegetation in Canada is classified into four main categories. Which list is correct?",
+    "choices": [
+      "Forest, tundra, barren and agriculture",
+      "Forest, desert, jungle and agriculture",
+      "Tundra, prairie, lake and mountain",
+      "Forest, grassland, wetland and barren"
+    ],
+    "answer": 0,
+    "explanation": "The notes say Canada's vegetation is grouped into four main categories: forest, tundra, barren and agriculture."
+  },
+  {
+    "id": "ae-008",
+    "section": "Plants in the Environment",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which gas do plants give off that other organisms need to survive?",
+    "choices": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Hydrogen"
+    ],
+    "answer": 0,
+    "explanation": "Plants provide oxygen for organisms to survive. Animals use the oxygen that plants give off."
+  },
+  {
+    "id": "ae-009",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Every habitat has its own environmental characteristics. Which list names them?",
+    "choices": [
+      "Light, temperature, water and soil",
+      "Pollen, seeds, cones and fruit",
+      "Roots, stems, leaves and flowers",
+      "Herbicides, pesticides and fertilizers"
+    ],
+    "answer": 0,
+    "explanation": "Habitats differ in light, temperature, water and soil conditions. A plant's structures help it adapt to these."
+  },
+  {
+    "id": "ae-010",
+    "section": "Plants in the Environment",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "How do plants help prevent soil erosion?",
+    "choices": [
+      "Their roots hold the soil in place",
+      "Their leaves give off oxygen into the air",
+      "Their flowers attract pollinators",
+      "Their seeds store a food supply"
+    ],
+    "answer": 0,
+    "explanation": "Plant roots grip the soil and hold it in place, so wind and water cannot carry it away as easily."
+  },
+  {
+    "id": "ae-011",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "True or False: Buttercups and redwoods need the same amount of space to grow.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "explanation": "False. Plants need different amounts of space. A tiny buttercup needs much less room than a giant redwood tree."
+  },
+  {
+    "id": "ae-012",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Which crops are examples of warm-season crops often grown in greenhouses?",
+    "choices": [
+      "Tomatoes, peppers and lettuce",
+      "Wheat, barley, oats and canola",
+      "Potatoes, carrots and onions",
+      "Oats, flax and rye"
+    ],
+    "answer": 0,
+    "explanation": "Seedless cucumbers, tomatoes, lettuce, peppers, house plants and cut flowers are warm-season crops grown in greenhouses."
+  },
+  {
+    "id": "ae-013",
+    "section": "Plants in the Environment",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "True or False: Plants growing along a river can help clean and filter the water.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "explanation": "True. One role of plants in the environment is to clean and filter water."
+  },
+  {
+    "id": "ae-014",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which term describes a shallow system of similar-sized roots that can quickly soak up moisture?",
+    "choices": [
+      "Fibrous roots",
+      "A taproot",
+      "Tubers",
+      "Runners"
+    ],
+    "answer": 0,
+    "explanation": "Fibrous roots are a shallow system of roots that are all about the same size. They soak up moisture quickly."
+  },
+  {
+    "id": "ae-015",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "On an open, flat prairie, rain often only wets the top of the soil. Which root type helps a prairie grass take in that water quickly?",
+    "choices": [
+      "Shallow fibrous roots",
+      "One deep taproot",
+      "Tiny roots floating in water",
+      "Swollen underground tubers"
+    ],
+    "answer": 0,
+    "explanation": "Fibrous roots spread out near the surface and can quickly soak up moisture before it dries up."
+  },
+  {
+    "id": "ae-016",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Moss campion grows in harsh mountain areas. What does it spend its early years doing?",
+    "choices": [
+      "Growing a well-established taproot",
+      "Making many flowers every year",
+      "Growing tiny roots under its leaves",
+      "Storing sugar in a tall stem"
+    ],
+    "answer": 0,
+    "explanation": "Moss campion builds a strong taproot system first, before the top of the plant matures. It can take up to 25 years to bloom."
+  },
+  {
+    "id": "ae-017",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "The notes use pairs of plants to show that plants need different amounts of things. Which pair is matched to the correct need?",
+    "choices": [
+      "Fern and marigold – light",
+      "Cactus and rice – space",
+      "Beans and wheat – water",
+      "Buttercups and redwoods – nutrients"
+    ],
+    "answer": 0,
+    "explanation": "The notes use fern and marigold for light, cactus and rice for water, beans and wheat for nutrients, and buttercups and redwoods for space."
+  },
+  {
+    "id": "ae-018",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Sam planted a cactus and a rice plant and gave them both the same large amount of water every day. The cactus did poorly. What is the best explanation?",
+    "choices": [
+      "Plants need different amounts of water",
+      "All plants need the same amount of water",
+      "A cactus does not need any light",
+      "The rice took all of the cactus's space"
+    ],
+    "answer": 0,
+    "explanation": "All plants need water, but in different amounts. Rice needs a lot of water, while a cactus needs very little.",
+    "group": "plant-needs-scenario"
+  },
+  {
+    "id": "ae-019",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which statement about root crops is correct?",
+    "choices": [
+      "They can be stored for long periods of time",
+      "They need a lot of moisture to survive",
+      "They take many years before they can be harvested",
+      "They can only be grown in greenhouses"
+    ],
+    "answer": 0,
+    "explanation": "Root crops generally grow in a short time, usually survive with little moisture, and can be stored for a long time."
+  },
+  {
+    "id": "ae-020",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "The yield of crops grown outdoors depends mostly on what?",
+    "choices": [
+      "The weather, climate and soil type",
+      "The amount of fertilizer sold in stores",
+      "How long the crop can be stored",
+      "The number of seeds in each fruit"
+    ],
+    "answer": 0,
+    "explanation": "Outdoor crops are at the mercy of the weather. The notes say their yield depends on the environmental conditions, climate and soil type.",
+    "group": "outdoor-yield"
+  },
+  {
+    "id": "ae-021",
+    "section": "Plants in the Environment",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A bird builds its nest high in a tree to stay safe from predators and bad weather. Which role of plants does this show?",
+    "choices": [
+      "Providing shelter",
+      "Building soil",
+      "Filtering water",
+      "Reducing pollution"
+    ],
+    "answer": 0,
+    "explanation": "Plants provide shelter. They protect animals from the weather and from predators."
+  },
+  {
+    "id": "ae-022",
+    "section": "Plants in the Environment",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Leaves fall to the forest floor each autumn and slowly break down. Which role of plants does this show?",
+    "choices": [
+      "Building soil",
+      "Providing oxygen",
+      "Providing shelter",
+      "Filtering water"
+    ],
+    "answer": 0,
+    "explanation": "Dead plants break down and enrich the soil. This is how plants build soil."
+  },
+  {
+    "id": "ae-023",
+    "section": "Plants in the Environment",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A deer eats grass, and then a wolf eats the deer. Why are plants at the start of this food chain?",
+    "choices": [
+      "Plants are producers that make food",
+      "Plants need deer to spread their seeds",
+      "Plants give the wolf shelter from the weather",
+      "Plants clean the water that the wolf drinks"
+    ],
+    "answer": 0,
+    "explanation": "Plants are producers. They make their own food, herbivores eat them, and carnivores eat the herbivores."
+  },
+  {
+    "id": "ae-024",
+    "section": "Plants in the Environment",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "How do plants help reduce the problem of air pollution?",
+    "choices": [
+      "They use carbon dioxide from the air",
+      "They give off nitrogen into the air",
+      "They trap pollen in their flowers",
+      "They release minerals from their roots"
+    ],
+    "answer": 0,
+    "explanation": "Plants take in carbon dioxide and use it to make food. This helps reduce the problem of pollution."
+  },
+  {
+    "id": "ae-025",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Lena's fern grows well in a shady corner, but her marigold in the same corner is weak. This shows that plants need different amounts of what?",
+    "choices": [
+      "Light",
+      "Water",
+      "Nutrients",
+      "Space"
+    ],
+    "answer": 0,
+    "explanation": "All plants need light, but not the same amount. A fern does well in shade, while a marigold needs more light.",
+    "group": "plant-needs-scenario"
+  },
+  {
+    "id": "ae-026",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A cactus lives in a hot desert where it rarely rains. How does its thick stem help it survive?",
+    "choices": [
+      "It stores water for dry times",
+      "It holds the leaves up to the light",
+      "It stores starch in underground tubers",
+      "It soaks up rain quickly at the surface"
+    ],
+    "answer": 0,
+    "explanation": "A cactus needs very little water, and its thick, fleshy stem stores water so it can survive long dry periods."
+  },
+  {
+    "id": "ae-027",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A gardener moves her seedlings to bigger pots as they grow and changes how much she waters them. What does she need to know to grow healthy plants?",
+    "choices": [
+      "The best conditions at each life-cycle stage",
+      "The best soil for the plant once it is fully grown",
+      "The weather where the plant first grew",
+      "Which plants grow best in a greenhouse"
+    ],
+    "answer": 0,
+    "explanation": "Growing healthy plants means knowing the best conditions for the plant at each stage in its life cycle."
+  },
+  {
+    "id": "ae-028",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which of these is an example of a plant adaptation?",
+    "choices": [
+      "Moss campion growing a strong taproot",
+      "A farmer watering a dry wheat field",
+      "A gardener moving a fern into the shade",
+      "A grower heating a tomato greenhouse"
+    ],
+    "answer": 0,
+    "explanation": "An adaptation is a structure of the plant itself that helps it survive in its habitat. Moss campion's strong taproot is part of the plant; the other choices are things people do."
+  },
+  {
+    "id": "ae-029",
+    "section": "Plants in the Environment",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "A forest fire burns all the trees and plants on a hillside. What will most likely happen to the soil during the next heavy rain?",
+    "choices": [
+      "It will wash away because no roots hold it",
+      "It will get richer from new fallen leaves",
+      "It will hold more water than it did before",
+      "It will stay the same because soil cannot move"
+    ],
+    "answer": 0,
+    "explanation": "Plant roots hold soil in place. With the plants gone, rain can easily wash the soil away, which is erosion."
+  },
+  {
+    "id": "ae-030",
+    "section": "Plants in the Environment",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "A large forest is cleared to build a new town. Which consequence for wildlife is most likely?",
+    "choices": [
+      "Animals lose their food and shelter",
+      "Animals get more oxygen to breathe",
+      "Predators have a harder time catching prey",
+      "Plant-eaters find more food in the open"
+    ],
+    "answer": 0,
+    "explanation": "Plants provide food and shelter for animals. When the forest is removed, animals lose both, and prey are easier for predators to catch in the open."
+  },
+  {
+    "id": "ae-031",
+    "section": "Plants in the Environment",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "If most of the plants in a large area were destroyed, how would the air in that area most likely change?",
+    "choices": [
+      "Less oxygen made and less carbon dioxide used",
+      "More oxygen made and more carbon dioxide used",
+      "Less nitrogen and more oxygen in the air",
+      "No change, because plants do not affect the air"
+    ],
+    "answer": 0,
+    "explanation": "Plants give off oxygen and use carbon dioxide. Without them, less oxygen is made and more carbon dioxide stays in the air."
+  },
+  {
+    "id": "ae-032",
+    "section": "Plants in the Environment",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "passage": "A town removes all the plants growing along a river bank to build a parking lot.",
+    "question": "Which TWO consequences are most likely?",
+    "choices": [
+      "More erosion of the bank and dirtier water",
+      "Less erosion of the bank and cleaner water",
+      "More shelter for animals and more oxygen",
+      "Richer soil and more food for animals"
+    ],
+    "answer": 0,
+    "explanation": "Plant roots hold the river bank together and plants filter water. Removing them means more erosion and less clean water."
+  },
+  {
+    "id": "ae-033",
+    "section": "Plants in the Environment",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "passage": "A long drought kills almost all of the grass in a meadow.",
+    "question": "Which animal would lose its main food source FIRST?",
+    "choices": [
+      "A rabbit that eats the grass",
+      "A hawk that eats rabbits",
+      "A fox that hunts mice in the meadow",
+      "An owl that eats voles"
+    ],
+    "answer": 0,
+    "explanation": "Plants are producers at the base of the food web. Herbivores like rabbits lose food first, and carnivores are affected later."
+  },
+  {
+    "id": "ae-034",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Two farmers grow lettuce. One grows it outdoors and one grows it in a greenhouse. A cold, dry summer hits. Whose yield is most likely to drop, and why?",
+    "choices": [
+      "The outdoor farmer's, because outdoor yield depends on the climate",
+      "The greenhouse farmer's, because greenhouse plants need more light",
+      "Neither, because lettuce does not need water or warmth",
+      "Both equally, because greenhouses use the same conditions as outdoors"
+    ],
+    "answer": 0,
+    "explanation": "Outdoor yield depends on the weather, climate and soil. In a greenhouse the growing conditions are controlled, so a bad summer matters less.",
+    "group": "outdoor-yield"
+  },
+  {
+    "id": "ae-035",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "A plant's leaves die during a very dry summer. The next spring, with no leaves to make food, it still grows new leaves. Which job of its roots made this possible?",
+    "choices": [
+      "Storing food to use later",
+      "Anchoring the plant in the soil",
+      "Absorbing minerals from the soil",
+      "Making food from sunlight"
+    ],
+    "answer": 0,
+    "explanation": "Roots store food to help the plant survive hard times. The plant used this stored food to grow new leaves, since roots cannot make food from sunlight."
+  },
+  {
+    "id": "ae-036",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Potatoes and sugar cane both store food that was made in their leaves. Which statement is correct?",
+    "choices": [
+      "Potatoes store starch in tubers; sugar cane stores sugar in its stem",
+      "Potatoes store starch in taproots; sugar cane stores sugar in its stem",
+      "Potatoes store sugar in tubers; sugar cane stores starch in its stem",
+      "Potatoes store starch in tubers; sugar cane stores sugar in its roots"
+    ],
+    "answer": 0,
+    "explanation": "Both store food in their stems. A potato is a tuber (a swollen underground stem) that stores starch, and sugar cane stores sugar in its stem."
+  },
+  {
+    "id": "ae-037",
+    "section": "Plants in the Environment",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "Which of the following is NOT a role that plants play in the environment?",
+    "choices": [
+      "Causing soil erosion",
+      "Using carbon dioxide from the air",
+      "Cleaning and filtering water",
+      "Being food for herbivores"
+    ],
+    "answer": 0,
+    "explanation": "Plants prevent erosion because their roots hold soil in place; they do not cause it. Plants do use carbon dioxide, filter water and feed herbivores."
+  },
+  {
+    "id": "ae-038",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "question": "A farmer lives where summers are short and often dry. She wants a crop she can harvest before fall and eat all winter. Which type of crop is the best choice?",
+    "choices": [
+      "Root crops",
+      "Rice",
+      "Seedless cucumbers",
+      "Lettuce"
+    ],
+    "answer": 0,
+    "explanation": "Root crops grow in a short time, usually survive with little moisture, and can be stored for long periods."
+  },
+  {
+    "id": "ae-039",
+    "section": "Plants in the Environment",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "passage": "A huge wildfire burns the forests and farm fields around a town.",
+    "question": "Which consequence for the PEOPLE of the town is most likely?",
+    "choices": [
+      "Less food and fibre, and dirtier water",
+      "More food and fibre, and cleaner water",
+      "Less food and fibre, but cleaner water",
+      "More oxygen to breathe and cleaner air"
+    ],
+    "answer": 0,
+    "explanation": "People get food and fibre from plants, and plants clean and filter water. With the plants gone, people have less food and fibre and dirtier water."
+  },
+  {
+    "id": "ae-040",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A farmer grows beans in one field and wheat in another. She adds a different fertilizer to each field. This shows that plants need different what?",
+    "choices": [
+      "Nutrients",
+      "Light",
+      "Space",
+      "Water"
+    ],
+    "answer": 0,
+    "explanation": "Fertilizer adds nutrients to the soil. The notes use beans and wheat as an example of plants that need different nutrients.",
+    "group": "plant-needs-scenario"
+  },
+  {
+    "id": "ae-041",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "Moss campion grows very slowly in harsh places. Up to how long can it take to bloom?",
+    "choices": [
+      "Up to 25 years",
+      "Up to 2 years",
+      "Up to 6 months",
+      "Up to 100 years"
+    ],
+    "answer": 0,
+    "explanation": "Moss campion spends its early years growing a strong taproot. It can take up to 25 years before it blooms."
+  },
+  {
+    "id": "ae-042",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "A strong wind blows across Omar's garden all night. In the morning his bean plants are still standing in the soil. Which job of their roots kept them in place?",
+    "choices": [
+      "Anchoring the plant in the soil",
+      "Absorbing water and minerals from soil",
+      "Storing food for hard times",
+      "Soaking up moisture quickly"
+    ],
+    "answer": 0,
+    "explanation": "Roots support and anchor the plant so it cannot be moved easily, even by a strong wind."
+  },
+  {
+    "id": "ae-043",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "question": "What is true about growing plants in a greenhouse?",
+    "choices": [
+      "The growing conditions can be controlled",
+      "The plants there need no light at all",
+      "The plants there never need water",
+      "Only root crops can be grown in greenhouses"
+    ],
+    "answer": 0,
+    "explanation": "In a greenhouse, all of the growing conditions can be controlled. Outdoor crops depend on the weather instead."
+  },
+  {
+    "id": "ae-044",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "easy",
+    "type": "tf",
+    "source": "new",
+    "question": "True or False: Growing crops in a greenhouse has advantages, but it also has some disadvantages.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "explanation": "True. The notes say greenhouses have obvious advantages, like controlling growing conditions, but there are also disadvantages."
+  },
+  {
+    "id": "ae-045",
+    "section": "Adaptations & Growing Conditions",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which plant structure is best suited to a lake habitat?",
+    "choices": [
+      "Tiny roots that hang in the water",
+      "A thick stem that stores water",
+      "A well-established taproot",
+      "Shallow roots that soak up rain quickly"
+    ],
+    "answer": 0,
+    "explanation": "Duckweed lives on lakes. Its tiny roots on the underside of the leaf are surrounded entirely by water, which suits life on a lake."
+  }
+]
