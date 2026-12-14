@@ -22,7 +22,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
-    "group": "yield-methods",
+    "group": "hydroponics",
     "question": "What is the name for growing plants without soil, in a water solution?",
     "choices": [
       "Irrigation",
@@ -39,7 +39,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
-    "group": "greenhouse",
+    "group": "greenhouse-vs-outdoor",
     "question": "A greenhouse is an example of",
     "choices": [
       "an artificial environment",
@@ -54,16 +54,18 @@
     "id": "su-004",
     "section": "Yield & Technology",
     "difficulty": "easy",
-    "type": "tf",
+    "type": "mc",
     "source": "new",
-    "question": "Adding fertilizer to a crop can increase its yield because it gives the plants more nutrients.",
+    "group": "fertilizer",
+    "question": "How does adding fertilizer to a field increase the yield of a crop?",
     "choices": [
-      "True",
-      "False"
+      "It gives the plants more nutrients",
+      "It removes weeds that compete with the crop",
+      "It gets rid of insects that eat the crop",
+      "It lets the crop grow without any soil"
     ],
     "answer": 0,
-    "shuffle": false,
-    "explanation": "Fertilizing adds nutrients to the soil, which helps plants grow and produce more."
+    "explanation": "Fertilizer adds nutrients to the soil, which helps the plants grow and produce more."
   },
   {
     "id": "su-005",
@@ -71,7 +73,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "yield-methods",
+    "group": "herbicide-pesticide",
     "question": "How does spraying a herbicide on a wheat field help increase the yield of the wheat?",
     "choices": [
       "It kills insects that eat the wheat",
@@ -88,7 +90,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "chemical-controls",
+    "group": "herbicide-pesticide",
     "question": "Pesticides that kill selected insects are also called",
     "choices": [
       "insecticides",
@@ -105,7 +107,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "greenhouse",
+    "group": "greenhouse-vs-outdoor",
     "question": "A grower in Alberta wants to grow tomatoes in January. Which technology would help the most?",
     "choices": [
       "Summer fallow",
@@ -122,7 +124,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "yield-methods",
+    "group": "herbicide-pesticide",
     "passage": "<p>Four students each describe a way to increase yield:</p><ul><li><b>Ana:</b> Get rid of the weeds growing in the crop.</li><li><b>Ben:</b> Grow lettuce with its roots in a water solution instead of soil.</li><li><b>Cara:</b> Get rid of the insects eating the leaves.</li><li><b>Dev:</b> Add nutrients to the soil before planting.</li></ul>",
     "question": "Which student is describing a herbicide, and which is describing a pesticide?",
     "choices": [
@@ -132,7 +134,7 @@
       "Herbicide: Ana; Pesticide: Ben"
     ],
     "answer": 0,
-    "explanation": "Herbicides get rid of unwanted plants (Ana's weeds) and pesticides get rid of insects that feed on crops (Cara). Ben describes hydroponics and Dev describes fertilizing."
+    "explanation": "Herbicides get rid of unwanted plants, like Ana's weeds. Pesticides get rid of insects that feed on crops, like the ones Cara describes."
   },
   {
     "id": "su-009",
@@ -187,28 +189,12 @@
     "explanation": "A variety is a subset of a species. It has special traits that make it different from other varieties."
   },
   {
-    "id": "su-012",
-    "section": "Selective Breeding",
-    "difficulty": "easy",
-    "type": "mc",
-    "source": "new",
-    "question": "How many varieties of apples are grown in the world?",
-    "choices": [
-      "Over 75",
-      "Over 750",
-      "Over 7500",
-      "Over 75 000"
-    ],
-    "answer": 2,
-    "explanation": "There are over 7500 varieties of apples in the world, and about 2500 of them are grown in North America."
-  },
-  {
     "id": "su-013",
     "section": "Selective Breeding",
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
-    "group": "breeding-vs-ge",
+    "group": "breeding",
     "question": "What is selective breeding?",
     "choices": [
       "Having plants with wanted traits reproduce",
@@ -241,6 +227,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "canola-superweed",
     "question": "Canola was developed by selective breeding from which plant?",
     "choices": [
       "Rapeseed",
@@ -257,6 +244,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "breeding-goals",
     "question": "A plant breeder develops a new variety of wheat that can survive cold Alberta winters. This wheat was bred for its",
     "choices": [
       "appearance",
@@ -273,7 +261,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "breeding-vs-ge",
+    "group": "breeding",
     "question": "How is genetic engineering different from selective breeding?",
     "choices": [
       "Genetic engineering chooses which plants reproduce; selective breeding changes genes inside a cell",
@@ -290,16 +278,16 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "breeding-vs-ge",
-    "question": "Which word is another name for genetic modification?",
+    "group": "breeding",
+    "question": "Changing a plant by going inside its cells and combining genetic material is called genetic modification. What is another name for it?",
     "choices": [
-      "Bioaccumulation",
+      "Genetic engineering",
+      "Selective breeding",
       "Biological control",
-      "Biodiversity",
-      "Biotechnology"
+      "Bioaccumulation"
     ],
-    "answer": 3,
-    "explanation": "Changing a plant's genes inside its cells is called genetic modification, genetic engineering or biotechnology."
+    "answer": 0,
+    "explanation": "Genetic modification and genetic engineering mean the same thing: scientists change or combine a plant's genes inside its cells."
   },
   {
     "id": "su-019",
@@ -337,9 +325,10 @@
   {
     "id": "su-021",
     "section": "Selective Breeding",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "breeding-goals",
     "question": "Which of these is NOT a trait that plant breeders usually try to develop?",
     "choices": [
       "Resisting diseases and insects",
@@ -442,7 +431,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "dandelion-features",
+    "group": "dandelion",
     "question": "Which dandelion feature helps it escape being cut by a lawn mower?",
     "choices": [
       "Its long taproot",
@@ -475,7 +464,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "chemical-controls",
+    "group": "herbicide-pesticide",
     "question": "A farmer sees a disease spreading on the leaves of his wheat. Which chemical should he use?",
     "choices": [
       "A herbicide",
@@ -543,6 +532,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "herbicide-pesticide",
     "question": "What is one disadvantage of using herbicides?",
     "choices": [
       "They can kill plants that animals eat",
@@ -862,7 +852,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "dandelion-features",
+    "group": "dandelion",
     "question": "How do a dandelion's broad leaves help it succeed as a weed?",
     "choices": [
       "They shade other plants close by",
@@ -929,6 +919,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "soil-saving-practices",
     "question": "Regular summer fallow was once used to control pests. What was its main drawback?",
     "choices": [
       "It led to damage of the soil",
@@ -962,6 +953,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "herbicide-pesticide",
     "question": "Pesticides get rid of insects that feed on crops. What is one disadvantage of using them?",
     "choices": [
       "They can also kill pollinators like bees",
@@ -1058,17 +1050,18 @@
     "id": "su-064",
     "section": "Sustainability",
     "difficulty": "easy",
-    "type": "tf",
+    "type": "mc",
     "source": "new",
     "group": "fewer-chemicals",
-    "question": "Cleaning farm equipment can help reduce the need for chemicals.",
+    "question": "How does cleaning farm equipment help reduce the need for chemicals?",
     "choices": [
-      "True",
-      "False"
+      "It stops weeds and pests from being carried to other fields",
+      "It adds nutrients back into the soil of each field it is used on",
+      "It kills the insects that are living on the crop",
+      "It makes the machines use less fuel each year"
     ],
     "answer": 0,
-    "shuffle": false,
-    "explanation": "Clean equipment is less likely to carry weeds and pests from one field to another, so fewer chemicals are needed."
+    "explanation": "Clean equipment does not carry weed seeds and pests from one field to the next, so fewer chemicals are needed."
   },
   {
     "id": "su-065",
@@ -1127,6 +1120,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "breeding-goals",
     "question": "Sweetheart cherries were developed at a research station in Summerland, B.C. They are an example of plants bred for their",
     "choices": [
       "appearance",
@@ -1160,7 +1154,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "breeding-vs-ge",
+    "group": "breeding",
     "question": "In genetic modification, genes from one plant are combined with genes from another plant. What is the result?",
     "choices": [
       "A new plant with characteristics from both plants",
@@ -1209,7 +1203,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "dandelion-features",
+    "group": "dandelion",
     "question": "Which list describes features that help dandelions succeed as weeds?",
     "choices": [
       "Long taproot, broad leaves, seeds carried by wind",
@@ -1229,8 +1223,8 @@
     "group": "rotation-monoculture",
     "question": "Crop rotation helps the environment. How can it also help the farmer's business?",
     "choices": [
-      "It can raise yield by as much as 15%",
-      "It lets the farmer grow only one crop",
+      "It can raise the yield of the farmer's crops",
+      "It lets the farmer grow only one crop every year",
       "It removes the need to buy new seeds",
       "It means the farmer never has to plough"
     ],
@@ -1264,9 +1258,9 @@
     "question": "Thanks to selective breeding, canola crops are now more resistant to",
     "choices": [
       "diseases, drought and certain chemicals",
-      "frost, flooding and strong winds",
-      "salty soil, shade and hail",
-      "flooding, frost and soil erosion"
+      "frost, flooding and very strong winds",
+      "salty soil, deep shade and heavy hail",
+      "flooding, early frost and soil erosion"
     ],
     "answer": 0,
     "explanation": "Canola was bred from rapeseed. Canola crops are now more resistant to diseases, drought and even certain chemicals."
@@ -1287,23 +1281,6 @@
     ],
     "answer": 0,
     "explanation": "Jobs lost or created are both an economic consequence (money) and a social consequence (people). Environmental consequences are about pollution."
-  },
-  {
-    "id": "su-078",
-    "section": "Sustainability",
-    "difficulty": "easy",
-    "type": "mc",
-    "source": "new",
-    "group": "rotation-monoculture",
-    "question": "Crop rotation helps people as well as the soil. Which is one way it helps people?",
-    "choices": [
-      "It keeps the farm a safe place to work",
-      "It lets workers harvest one crop everywhere",
-      "It lets workers spray more pesticide",
-      "It means the farm never needs new seeds"
-    ],
-    "answer": 0,
-    "explanation": "The notes say crop rotation maintains a secure (safe) work environment for the grower and the workers."
   },
   {
     "id": "su-079",
@@ -1338,5 +1315,280 @@
     ],
     "answer": 0,
     "explanation": "Long-term use of these chemicals can make pests resistant, kill off helpful species and pollute the soil and water."
+  },
+  {
+    "id": "su-081",
+    "section": "Selective Breeding",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "breeding",
+    "question": "Every fall, Mai saves seeds only from her biggest, healthiest bean plants and plants them the next spring. What is she doing?",
+    "choices": [
+      "Selective breeding",
+      "Genetic engineering",
+      "Crop rotation",
+      "Vegetative reproduction"
+    ],
+    "answer": 0,
+    "explanation": "Mai chooses the plants with the traits she wants and lets only those plants reproduce. That is selective breeding."
+  },
+  {
+    "id": "su-082",
+    "section": "Selective Breeding",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "breeding-goals",
+    "question": "Plant breeders often want \"hardiness\" in a new variety. What does hardiness mean?",
+    "choices": [
+      "Being able to withstand tough conditions, like cold winters",
+      "Producing much more food on each plant every year",
+      "Fighting off a disease, such as a fungus on the leaves",
+      "Having fruit that looks bright, shiny and colourful"
+    ],
+    "answer": 0,
+    "explanation": "Hardiness is a plant's ability to withstand certain environmental conditions, such as cold. More food per plant is yield, and fighting disease is disease resistance."
+  },
+  {
+    "id": "su-083",
+    "section": "Selective Breeding",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "species-variety-trait",
+    "question": "Cherry tomatoes and beefsteak tomatoes are both tomatoes. Cherry tomatoes are small and sweet. In this example, what is a cherry tomato?",
+    "choices": [
+      "A variety",
+      "A species",
+      "A trait",
+      "A gene"
+    ],
+    "answer": 0,
+    "explanation": "All tomatoes belong to one species. A cherry tomato is a variety (a subset of that species), and being small and sweet are its traits."
+  },
+  {
+    "id": "su-084",
+    "section": "Selective Breeding",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "breeding",
+    "question": "Which of these is an example of genetic engineering, not selective breeding?",
+    "choices": [
+      "Scientists combine genes from two different plants inside a cell",
+      "A farmer lets only her sweetest strawberry plants reproduce",
+      "A grower saves seeds from the wheat plants that survived winter",
+      "A gardener plants seeds from his largest pumpkins each spring"
+    ],
+    "answer": 0,
+    "explanation": "In genetic engineering, scientists go inside a plant's cells and combine genetic material. The other choices are selective breeding: people choose which plants reproduce."
+  },
+  {
+    "id": "su-085",
+    "section": "Selective Breeding",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "breeding-goals",
+    "passage": "<p>Four new plant varieties were bred for different reasons.</p><table><tr><th>Variety</th><th>What makes it special</th></tr><tr><td>W</td><td>Survives very cold winters</td></tr><tr><td>X</td><td>Makes much more grain on each plant</td></tr><tr><td>Y</td><td>Is not harmed by a common fungus</td></tr><tr><td>Z</td><td>Has bright, shiny red fruit</td></tr></table>",
+    "question": "Which answer matches each variety with the reason it was bred?",
+    "choices": [
+      "W: hardiness; X: yield; Y: disease resistance; Z: appearance",
+      "W: yield; X: hardiness; Y: disease resistance; Z: appearance",
+      "W: hardiness; X: yield; Y: appearance; Z: disease resistance",
+      "W: disease resistance; X: yield; Y: hardiness; Z: appearance"
+    ],
+    "answer": 0,
+    "explanation": "Surviving cold is hardiness, more grain is yield, not being harmed by a fungus is disease resistance, and how the fruit looks is appearance."
+  },
+  {
+    "id": "su-086",
+    "section": "Selective Breeding",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "breeding",
+    "passage": "<p><b>X:</b> Scientists move genes from one plant's cells into another plant's cells.<br><b>Y:</b> A grower lets only the sweetest strawberry plants reproduce.<br><b>Z:</b> A gardener grows an exact copy of a plant from a piece of its stem.</p>",
+    "question": "Which answer names the method used in X, Y and Z?",
+    "choices": [
+      "X: genetic engineering; Y: selective breeding; Z: vegetative reproduction",
+      "X: selective breeding; Y: genetic engineering; Z: vegetative reproduction",
+      "X: genetic engineering; Y: vegetative reproduction; Z: selective breeding",
+      "X: vegetative reproduction; Y: selective breeding; Z: genetic engineering"
+    ],
+    "answer": 0,
+    "explanation": "Changing genes inside cells is genetic engineering. Choosing which plants reproduce is selective breeding. Growing an exact copy from a piece of stem, with no seeds, is vegetative (asexual) reproduction."
+  },
+  {
+    "id": "su-087",
+    "section": "Selective Breeding",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "breed-cross",
+    "question": "A farmer has one wheat plant that never gets a certain disease and another that gives lots of grain. She wants a new variety with BOTH traits. What should she do?",
+    "choices": [
+      "Move pollen between the two plants, then keep seeds from offspring that have both traits",
+      "Take a cutting from each plant and plant the two cuttings side by side in the field",
+      "Plant only the seeds from the high-yield plant and spray the field with fungicide",
+      "Graft a stem from one plant onto the other so the two plants grow together"
+    ],
+    "answer": 0,
+    "explanation": "Moving pollen by hand (artificial pollination) lets the two plants reproduce together. Choosing the offspring with both traits and letting them reproduce is selective breeding. Cuttings and grafts only copy one parent."
+  },
+  {
+    "id": "su-088",
+    "section": "Yield & Technology",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "herbicide-pesticide",
+    "question": "How does spraying a pesticide on a crop help increase its yield?",
+    "choices": [
+      "It gets rid of insects that feed on the crop",
+      "It removes weeds that compete with the crop",
+      "It adds nutrients that the crop needs to grow",
+      "It lets the crop grow without any soil"
+    ],
+    "answer": 0,
+    "explanation": "Pesticides get rid of insects that feed on plants, so less of the crop is eaten and more is left to harvest."
+  },
+  {
+    "id": "su-089",
+    "section": "Yield & Technology",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "greenhouse-vs-outdoor",
+    "question": "A greenhouse is an artificial environment. Which growing conditions can a grower control inside it?",
+    "choices": [
+      "Temperature, light and nutrients",
+      "Only the amount of rain that falls",
+      "Only the number of hours of daylight",
+      "None, because it uses outdoor weather"
+    ],
+    "answer": 0,
+    "explanation": "In a greenhouse, people control the temperature, light and nutrients, so the plants do not depend on the weather outside."
+  },
+  {
+    "id": "su-090",
+    "section": "Yield & Technology",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "salinization-irrigation",
+    "question": "A farmer wants to grow crops in a very dry area. Which technology changes the environment to give the crops enough water?",
+    "choices": [
+      "Irrigation",
+      "Summer fallow",
+      "Monoculture",
+      "Selective breeding"
+    ],
+    "answer": 0,
+    "explanation": "Irrigation uses streams, canals, pipes and sprinklers to bring water to crops, so they can grow in dry areas."
+  },
+  {
+    "id": "su-091",
+    "section": "Yield & Technology",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "question": "Which list names ONLY ways that farmers increase the yield of their crops?",
+    "choices": [
+      "Fertilizing, spraying herbicides and using greenhouses",
+      "Fertilizing, letting weeds grow and using greenhouses",
+      "Using hydroponics, letting insects feed and fertilizing",
+      "Using greenhouses, over-ploughing and spraying pesticides"
+    ],
+    "answer": 0,
+    "explanation": "Fertilizing, spraying herbicides and pesticides, greenhouses and hydroponics all increase yield. Letting weeds or insects take over lowers yield, and over-ploughing damages the soil."
+  },
+  {
+    "id": "su-092",
+    "section": "Yield & Technology",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "hydroponics",
+    "question": "A hydroponic lettuce farm has no soil at all. How do the lettuce plants get the nutrients they need?",
+    "choices": [
+      "Nutrients are mixed into the water around their roots",
+      "Their leaves take in nutrients from the air",
+      "They make all of their nutrients by photosynthesis",
+      "Their roots reach down into soil under the tanks"
+    ],
+    "answer": 0,
+    "explanation": "Hydroponics grows plants without soil, in a water solution. The nutrients the plants need are mixed into that water."
+  },
+  {
+    "id": "su-093",
+    "section": "Yield & Technology",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "yield-useful-part",
+    "question": "A farmer grows canola for the oil that is pressed from its seeds. Which measurement best shows the yield of her crop?",
+    "choices": [
+      "The mass of seeds from each plant",
+      "The height of each canola plant",
+      "The number of flowers on each plant",
+      "The number of leaves on each plant"
+    ],
+    "answer": 0,
+    "explanation": "Yield is the amount of useful plant part per plant. Canola oil comes from the seeds, so the seeds are the useful part."
+  },
+  {
+    "id": "su-094",
+    "section": "Yield & Technology",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "herbicide-pesticide",
+    "passage": "<p>A farmer has four problems:</p><p><b>1.</b> Weeds are crowding the crop.<br><b>2.</b> Insects are eating the leaves.<br><b>3.</b> The soil is low in nutrients.<br><b>4.</b> The growing season is too cold.</p>",
+    "question": "Which answer matches each problem with a technology that would help?",
+    "choices": [
+      "1: herbicide; 2: pesticide; 3: fertilizer; 4: greenhouse",
+      "1: pesticide; 2: herbicide; 3: fertilizer; 4: greenhouse",
+      "1: herbicide; 2: pesticide; 3: greenhouse; 4: fertilizer",
+      "1: fertilizer; 2: pesticide; 3: herbicide; 4: greenhouse"
+    ],
+    "answer": 0,
+    "explanation": "Herbicides get rid of weeds, pesticides get rid of insects, fertilizer adds nutrients, and a greenhouse lets the grower control the temperature."
+  },
+  {
+    "id": "su-095",
+    "section": "Yield & Technology",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "yield-useful-part",
+    "passage": "<p>A farmer tested a new fertilizer on two plots of wheat.</p><table><tr><th></th><th>Plot A (no fertilizer)</th><th>Plot B (fertilizer)</th></tr><tr><td>Average plant height</td><td>80 cm</td><td>82 cm</td></tr><tr><td>Average grain per plant</td><td>2 g</td><td>3 g</td></tr></table>",
+    "question": "From the table you can conclude that",
+    "choices": [
+      "the fertilizer increased the yield of the wheat.",
+      "the fertilizer made the wheat plants much taller.",
+      "the fertilizer polluted the soil in Plot B.",
+      "wheat cannot grow at all without fertilizer."
+    ],
+    "answer": 0,
+    "explanation": "Yield is the amount of useful plant part per plant. Plot B made 3 g of grain per plant instead of 2 g, so the fertilizer raised the yield. The plants were only 2 cm taller, and the table says nothing about pollution."
+  },
+  {
+    "id": "su-096",
+    "section": "Yield & Technology",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "hydroponics",
+    "question": "A grower in northern Alberta wants to grow lettuce all winter, with no soil. Which TWO technologies should she use together?",
+    "choices": [
+      "A greenhouse and hydroponics",
+      "Irrigation and summer fallow",
+      "Herbicides and crop rotation",
+      "A greenhouse and zero tillage"
+    ],
+    "answer": 0,
+    "explanation": "A greenhouse lets her control the temperature and light in winter, and hydroponics grows plants in a water solution without soil. In Canada, hydroponics is often done inside greenhouses."
   }
 ]

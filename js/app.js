@@ -150,6 +150,11 @@ function wrapTables(root) {
     w.setAttribute('aria-label', 'Table (scroll sideways if needed)');
     t.replaceWith(w);
     w.appendChild(t);
+    // Number-only cells get a narrow, centred column so the text column can use the spare width.
+    t.querySelectorAll('td').forEach((td) => {
+      const txt = td.textContent.trim();
+      if (/\d/.test(txt) && /^[\d.,%\s–-]+$/.test(txt)) td.classList.add('num');
+    });
   });
   requestAnimationFrame(markScrollableTables);
   // Layout can still change once pictures arrive and fonts settle; re-check then.
@@ -328,6 +333,7 @@ async function homeView(stale) {
         <p class="hero__lead">Short tests, one question at a time. Check each answer, read why it's right, and watch your scores grow.</p>
       </header>
       ${tests.length ? `<section class="test-list" aria-label="Tests">${cards.join('')}</section>` : `<section class="card"><p>No tests have been added yet.</p></section>`}
+      ${store.canSave() ? '' : `<p class="notice notice--save" role="note"><span aria-hidden="true">💾</span> This browser isn't letting the site save anything, so scores will be lost when the page closes. (Private Browsing or a Safari setting can cause this.)</p>`}
       <footer class="page-foot"><a href="#/history">See your history and weak topics →</a></footer>
     </main>`);
 }
@@ -403,8 +409,42 @@ async function quizView(testId, stale) {
 
   const setBarHeight = () => {
     const bar = app.querySelector('.quiz-bar');
+    const act = app.querySelector('.action-bar');
     const quiz = app.querySelector('.quiz');
     if (bar && quiz) quiz.style.setProperty('--quizbar-h', `${bar.offsetHeight}px`);
+    if (act && quiz) quiz.style.setProperty('--actionbar-h', `${act.offsetHeight}px`);
+  };
+
+  // Landscape two-pane view: the passage/diagram pane scrolls inside itself. iPad hides scrollbars,
+  // so fade the bottom edge and show a "Scroll for more" pill until she reaches the end.
+  const updateStimulus = () => {
+    const box = app.querySelector('.q-stimulus');
+    const pill = app.querySelector('.more-hint');
+    if (!box || !pill) return;
+    const overflow = box.scrollHeight - box.clientHeight > 4;
+    const more = overflow && box.scrollTop + box.clientHeight < box.scrollHeight - 4;
+    box.classList.toggle('is-scrollable', more);
+    box.tabIndex = overflow ? 0 : -1; // let a keyboard scroll it too
+    pill.hidden = !more;
+  };
+
+  // Portrait: when the last answer is hidden under the action bar, the empty "Pick an answer" button
+  // gets a ↓ so she knows to scroll and read every option first.
+  let lastChoiceObserver = null;
+  const watchLastChoice = () => {
+    if (lastChoiceObserver) lastChoiceObserver.disconnect();
+    lastChoiceObserver = null;
+    const last = app.querySelector('.choice:last-child');
+    const act = app.querySelector('.action-bar');
+    if (!last || !act || !('IntersectionObserver' in window)) return;
+    lastChoiceObserver = new IntersectionObserver(
+      ([e]) => {
+        const btn = app.querySelector('[data-action="check"][disabled]');
+        if (btn) btn.classList.toggle('has-more', e.intersectionRatio < 0.98);
+      },
+      { rootMargin: `0px 0px -${act.offsetHeight}px 0px`, threshold: [0, 0.5, 0.98, 1] },
+    );
+    lastChoiceObserver.observe(last);
   };
 
   const render = () => {
@@ -444,7 +484,14 @@ async function quizView(testId, stale) {
             <h1 class="q-num" tabindex="-1" data-autofocus>Question ${cur.idx + 1} <span>of ${n}</span></h1>
             ${diff ? `<span class="badge badge--${diff}">${diff[0].toUpperCase() + diff.slice(1)}</span>` : ''}
           </div>
-          ${stimulus ? `<div class="q-stimulus">${stimulus}</div>` : ''}
+          ${
+            stimulus
+              ? `<div class="q-stimulus-wrap">
+                   <div class="q-stimulus${q.passage ? ' q-stimulus--passage' : ''}">${stimulus}</div>
+                   <button class="more-hint" type="button" data-action="more" hidden><span aria-hidden="true">↓</span> Scroll for more</button>
+                 </div>`
+              : ''
+          }
           <div class="q-work">
             <div class="q-text rich" id="q-text">${trusted(q.question)}</div>
             <div class="choices choices--${kind}" role="group" aria-labelledby="q-text">${choicesHtml(it)}</div>
@@ -456,11 +503,19 @@ async function quizView(testId, stale) {
       { title: `Question ${cur.idx + 1} · ${test.title || 'Practice test'}`, style: themeStyle(test) },
     );
     setBarHeight();
-    app.querySelectorAll('.q-figure img').forEach((img) =>
+    app.querySelectorAll('.q-figure img').forEach((img) => {
       img.addEventListener('error', () => {
         img.closest('.q-figure').innerHTML = `<p class="notice notice--error">The picture for this question couldn't be loaded.</p>`;
-      }),
-    );
+        updateStimulus();
+      });
+      if (!img.complete) img.addEventListener('load', () => updateStimulus(), { once: true });
+    });
+    const box = app.querySelector('.q-stimulus');
+    if (box) box.addEventListener('scroll', updateStimulus, { passive: true });
+    requestAnimationFrame(updateStimulus);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => requestAnimationFrame(updateStimulus));
+    if (!it.checked && it.picked == null) requestAnimationFrame(watchLastChoice);
+    else if (lastChoiceObserver) lastChoiceObserver.disconnect();
   };
 
   const refresh = () => {
@@ -488,9 +543,16 @@ async function quizView(testId, stale) {
     if (btn) btn.focus({ preventScroll: true });
   };
 
+  // A quick double tap on "Check answer" must not also press the "Next question" button that
+  // replaces it, or she'd skip the feedback. Next is ignored for a moment after checking.
+  const NEXT_GUARD_MS = 700;
+  let checkedAt = -Infinity;
+
   const check = () => {
     const it = cur.items[cur.idx];
     if (cur.finished || it.checked || it.picked == null) return;
+    checkedAt = performance.now();
+    if (lastChoiceObserver) lastChoiceObserver.disconnect();
     it.checked = true;
     store.markSeen(test.id, it.id);
     save();
@@ -502,7 +564,7 @@ async function quizView(testId, stale) {
         const bar = app.querySelector('.action-bar');
         const top = app.querySelector('.quiz-bar');
         const r = fb.getBoundingClientRect();
-        const bottomLimit = window.innerHeight - (bar ? bar.offsetHeight : 0) - 16;
+        const bottomLimit = window.innerHeight - (bar ? bar.offsetHeight : 0) - 28; // clear of the bar's fade
         const topLimit = (top ? top.offsetHeight : 72) + 12;
         let dy = r.bottom - bottomLimit;
         if (r.top - dy < topLimit) dy = r.top - topLimit; // never push the top out of view
@@ -516,6 +578,7 @@ async function quizView(testId, stale) {
   const next = () => {
     const it = cur.items[cur.idx];
     if (cur.finished || !it.checked) return;
+    if (performance.now() - checkedAt < NEXT_GUARD_MS) return;
     if (cur.idx < cur.items.length - 1) {
       cur.idx++;
       save();
@@ -533,6 +596,10 @@ async function quizView(testId, stale) {
     else if (a === 'check') check();
     else if (a === 'next') next();
     else if (a === 'zoom') openZoom(el.querySelector('img'));
+    else if (a === 'more') {
+      const box = app.querySelector('.q-stimulus');
+      if (box) box.scrollBy({ top: Math.round(box.clientHeight * 0.7), behavior: reducedMotion() ? 'auto' : 'smooth' });
+    }
     else if (a === 'quit') {
       const done = cur.items.filter((x) => x.checked).length;
       const ok = await confirmDialog({
@@ -568,7 +635,10 @@ async function quizView(testId, stale) {
       else check();
     }
   };
-  const onResize = () => setBarHeight();
+  const onResize = () => {
+    setBarHeight();
+    updateStimulus();
+  };
   app.addEventListener('click', onClick);
   document.addEventListener('keydown', onKey);
   window.addEventListener('resize', onResize);
@@ -576,6 +646,7 @@ async function quizView(testId, stale) {
     app.removeEventListener('click', onClick);
     document.removeEventListener('keydown', onKey);
     window.removeEventListener('resize', onResize);
+    if (lastChoiceObserver) lastChoiceObserver.disconnect();
   };
   render();
 }
@@ -648,7 +719,7 @@ function feedbackHtml(it, streak = 0) {
 function actionHtml(it, last) {
   if (!it.checked) {
     return `<button class="btn btn-primary btn-big btn-block" type="button" data-action="check"${it.picked == null ? ' disabled' : ''}>
-      ${it.picked == null ? 'Pick an answer' : 'Check answer'}</button>`;
+      ${it.picked == null ? 'Pick an answer<span class="more-arrow" aria-hidden="true"> ↓</span>' : 'Check answer'}</button>`;
   }
   return `<button class="btn btn-primary btn-big btn-block" type="button" data-action="next">
     ${last ? 'See results <span aria-hidden="true">🏁</span>' : 'Next question <span aria-hidden="true">→</span>'}</button>`;
@@ -720,10 +791,16 @@ function progressChips(testId, r) {
 
 async function resultsView(stale) {
   const r = store.getLastResult();
-  if (!r || !Array.isArray(r.items) || !r.items.length) {
+  // Anything unexpected in the stored result (older format, partial write) just goes Home quietly.
+  if (r && Array.isArray(r.items)) {
+    r.items = r.items.filter((x) => x && x.q && Array.isArray(x.q.choices) && Array.isArray(x.order));
+  }
+  if (!r || typeof r !== 'object' || !Array.isArray(r.items) || !r.items.length || typeof r.testId !== 'string') {
     location.replace('#/');
     return;
   }
+  if (!Number.isFinite(r.total) || r.total <= 0) r.total = r.items.length;
+  if (!Number.isFinite(r.score)) r.score = r.items.filter((x) => x.correct).length;
   const tests = await loadTests().catch(() => []);
   if (stale()) return;
   const test = tests.find((t) => t.id === r.testId) || { id: r.testId, title: 'Practice test', path: `tests/${r.testId}/questions.json` };
@@ -752,6 +829,7 @@ async function resultsView(stale) {
           <span class="review-item__text">
             ${ctx ? `<span class="review-item__ctx"><span aria-hidden="true">📖</span> ${esc(ctx.length > 90 ? ctx.slice(0, 90) + '…' : ctx)}</span>` : ''}
             <span class="review-item__q">${esc(plain(q.question))}</span>
+            <span class="review-item__open-label" aria-hidden="true">${x.correct ? 'Correct' : 'Missed'} · ${esc(q.section || 'Other')}</span>
           </span>
           <span class="sr-only">${x.correct ? 'correct' : 'incorrect'}</span>
           <span class="review-item__chev" aria-hidden="true"></span>
@@ -765,7 +843,6 @@ async function resultsView(stale) {
             ${x.correct ? '' : `<div class="is-ok"><dt>Correct answer</dt><dd>${answerLabel(q, x.order, q.answer)}</dd></div>`}
           </dl>
           ${q.explanation ? `<div class="explain rich"><b>Why:</b> ${trusted(q.explanation)}</div>` : ''}
-          <p class="review-item__section">Topic: ${esc(q.section || 'Other')}</p>
         </div>
       </details>`;
     })
@@ -939,7 +1016,8 @@ async function historyView(testId, stale) {
           </li>`;
       })
       .join('');
-    const empty = Array.from({ length: CHART_SLOTS - recent.length }, () => '<li class="chart__col chart__col--empty" aria-hidden="true"></li>').join('');
+    const free = CHART_SLOTS - recent.length;
+    const empty = Array.from({ length: free }, () => '<li class="chart__col chart__col--empty" aria-hidden="true"><div class="chart__plot"></div><span class="chart__label"></span></li>').join('');
 
     // Per-section accuracy across all attempts. Topics with only 1–2 answers are "not enough yet".
     const secRows = sectionStats(h)
@@ -987,6 +1065,7 @@ async function historyView(testId, stale) {
           </div>
           <ol class="chart__bars">${bars}${empty}</ol>
         </div>
+        ${free > 0 ? `<p class="chart__caption muted small">Room for your next ${free} ${free === 1 ? 'test' : 'tests'} <span aria-hidden="true">🌱</span></p>` : ''}
       </section>
       <section class="card">
         <h2>Accuracy by topic</h2>
@@ -1143,7 +1222,7 @@ function openZoom(img) {
   const { o, close } = openOverlay(
     'overlay--zoom',
     `<div class="zoom__bar">
-       <span class="zoom__hint">Pinch to zoom · tap to enlarge</span>
+       <span class="zoom__hint">Tap the picture to zoom in · pinch for more</span>
        <button class="btn btn-small zoom__close" type="button" data-close>✕ Close</button>
      </div>
      <div class="zoom__stage" tabindex="-1"><img src="${esc(img.getAttribute('src'))}" alt="${esc(img.alt)}"></div>`,
@@ -1178,7 +1257,8 @@ function openZoom(img) {
   o.addEventListener('click', (e) => {
     if (e.target.closest('[data-close]')) closeFromUi();
     else if (e.target.tagName === 'IMG') {
-      o.classList.toggle('is-zoomed');
+      const zoomed = o.classList.toggle('is-zoomed');
+      o.querySelector('.zoom__hint').textContent = zoomed ? 'Tap the picture to zoom out · drag to look around' : 'Tap the picture to zoom in · pinch for more';
       o.querySelector('.zoom__stage').focus({ preventScroll: true });
     } else if (e.target.classList.contains('zoom__stage') && !o.classList.contains('is-zoomed')) closeFromUi();
   });

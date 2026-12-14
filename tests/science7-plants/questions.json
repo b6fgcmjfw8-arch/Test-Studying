@@ -21,6 +21,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "root-jobs",
   "question": "Which of these is a job of a plant's roots?",
   "choices": [
    "Absorb water and minerals from the soil",
@@ -37,6 +38,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "root-types",
   "question": "A carrot has one large main root with smaller roots branching off it. What type of root is this?",
   "choices": [
    "Taproot",
@@ -53,6 +55,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "root-types",
   "question": "What covers the smaller roots of a taproot and helps them absorb water and nutrients?",
   "choices": [
    "Root hairs",
@@ -69,6 +72,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "food-storage",
   "question": "Potatoes store food in swollen underground stems. What are these stems called?",
   "choices": [
    "Tubers",
@@ -85,6 +89,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "duckweed-lake",
   "question": "Which plant has tiny roots on the underside of its leaf that are surrounded entirely by water?",
   "choices": [
    "Duckweed",
@@ -93,24 +98,7 @@
    "Sugar cane"
   ],
   "answer": 0,
-  "explanation": "Duckweed floats on water. Its tiny roots hang under the leaf and are completely surrounded by water.",
-  "group": "duckweed-lake"
- },
- {
-  "id": "ae-007",
-  "section": "Plants in the Environment",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "question": "Vegetation in Canada is classified into four main categories. Which list is correct?",
-  "choices": [
-   "Forest, tundra, barren and agriculture",
-   "Forest, desert, jungle and agriculture",
-   "Tundra, prairie, lake and mountain",
-   "Forest, grassland, wetland and barren"
-  ],
-  "answer": 0,
-  "explanation": "The notes say Canada's vegetation is grouped into four main categories: forest, tundra, barren and agriculture."
+  "explanation": "Duckweed floats on water. Its tiny roots hang under the leaf and are completely surrounded by water."
  },
  {
   "id": "ae-008",
@@ -118,6 +106,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "photo-resp",
   "question": "Which gas do plants give off that other organisms need to survive?",
   "choices": [
    "Oxygen",
@@ -150,6 +139,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "erosion-roots",
   "question": "How do plants help prevent soil erosion?",
   "choices": [
    "Their roots hold the soil in place",
@@ -166,15 +156,15 @@
   "difficulty": "easy",
   "type": "tf",
   "source": "new",
-  "question": "True or False: Buttercups and redwoods need the same amount of space to grow.",
+  "group": "plant-needs-scenario",
+  "question": "Buttercups and redwoods need the same amount of space to grow.",
   "choices": [
    "True",
    "False"
   ],
   "answer": 1,
   "shuffle": false,
-  "explanation": "False. Plants need different amounts of space. A tiny buttercup needs much less room than a giant redwood tree.",
-  "group": "plant-needs-scenario"
+  "explanation": "False. Plants need different amounts of space. A tiny buttercup needs much less room than a giant redwood tree."
  },
  {
   "id": "ae-012",
@@ -196,23 +186,26 @@
   "id": "ae-013",
   "section": "Plants in the Environment",
   "difficulty": "easy",
-  "type": "tf",
+  "type": "mc",
   "source": "new",
-  "question": "True or False: Plants growing along a river can help clean and filter the water.",
+  "group": "erosion-roots",
+  "question": "How do plants growing along a river help the river water?",
   "choices": [
-   "True",
-   "False"
+   "They clean and filter the water",
+   "They add salt to the water",
+   "They make the water warmer",
+   "They make the water flow faster"
   ],
   "answer": 0,
-  "shuffle": false,
-  "explanation": "True. One role of plants in the environment is to clean and filter water."
+  "explanation": "One role of plants in the environment is to clean and filter water. Their roots also help hold the riverbank in place."
  },
  {
   "id": "ae-014",
   "section": "Adaptations & Growing Conditions",
-  "difficulty": "medium",
+  "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "root-types",
   "question": "Which term describes a shallow system of similar-sized roots that can quickly soak up moisture?",
   "choices": [
    "Fibrous roots",
@@ -221,8 +214,7 @@
    "Runners"
   ],
   "answer": 0,
-  "explanation": "Fibrous roots are a shallow system of roots that are all about the same size. They soak up moisture quickly.",
-  "group": "fibrous-roots"
+  "explanation": "Fibrous roots are a shallow system of roots that are all about the same size. They soak up moisture quickly."
  },
  {
   "id": "ae-015",
@@ -230,6 +222,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "root-types",
   "question": "On an open, flat prairie, rain often only wets the top of the soil. Which root type helps a prairie grass take in that water quickly?",
   "choices": [
    "Shallow fibrous roots",
@@ -238,8 +231,7 @@
    "Swollen underground tubers"
   ],
   "answer": 0,
-  "explanation": "Fibrous roots spread out near the surface and can quickly soak up moisture before it dries up.",
-  "group": "fibrous-roots"
+  "explanation": "Fibrous roots spread out near the surface and can quickly soak up moisture before it dries up."
  },
  {
   "id": "ae-016",
@@ -247,6 +239,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "adaptation-def",
   "question": "Moss campion grows in harsh mountain areas. What does it spend its early years doing?",
   "choices": [
    "Growing a well-established taproot",
@@ -263,16 +256,16 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "question": "The notes use pairs of plants to show that plants need different amounts of things. Which pair is matched to the correct need?",
+  "group": "plant-needs-scenario",
+  "question": "Which pair of plants best shows that plants need different amounts of LIGHT?",
   "choices": [
-   "Fern and marigold – light",
-   "Cactus and rice – space",
-   "Beans and wheat – water",
-   "Buttercups and redwoods – nutrients"
+   "A fern and a marigold",
+   "A cactus and a rice plant",
+   "A bean plant and a wheat plant",
+   "A buttercup and a redwood tree"
   ],
   "answer": 0,
-  "explanation": "The notes use fern and marigold for light, cactus and rice for water, beans and wheat for nutrients, and buttercups and redwoods for space.",
-  "group": "plant-needs-scenario"
+  "explanation": "A fern grows well in shade, while a marigold needs much more light. Cactus and rice need different amounts of water, beans and wheat need different nutrients, and buttercups and redwoods need different amounts of space."
  },
  {
   "id": "ae-018",
@@ -280,6 +273,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "plant-needs-scenario",
   "question": "Sam planted a cactus and a rice plant and gave them both the same large amount of water every day. The cactus did poorly. What is the best explanation?",
   "choices": [
    "Plants need different amounts of water",
@@ -288,8 +282,7 @@
    "The rice took all of the cactus's space"
   ],
   "answer": 0,
-  "explanation": "All plants need water, but in different amounts. Rice needs a lot of water, while a cactus needs very little.",
-  "group": "plant-needs-scenario"
+  "explanation": "All plants need water, but in different amounts. Rice needs a lot of water, while a cactus needs very little."
  },
  {
   "id": "ae-019",
@@ -297,6 +290,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "root-crops",
   "question": "Which statement about root crops is correct?",
   "choices": [
    "They can be stored for long periods of time",
@@ -305,8 +299,7 @@
    "They can only be grown in greenhouses"
   ],
   "answer": 0,
-  "explanation": "Root crops generally grow in a short time, usually survive with little moisture, and can be stored for a long time.",
-  "group": "root-crops"
+  "explanation": "Root crops generally grow in a short time, usually survive with little moisture, and can be stored for a long time."
  },
  {
   "id": "ae-020",
@@ -314,6 +307,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "greenhouse-vs-outdoor",
   "question": "The yield of crops grown outdoors depends mostly on what?",
   "choices": [
    "The weather, climate and soil type",
@@ -322,8 +316,7 @@
    "The number of seeds in each fruit"
   ],
   "answer": 0,
-  "explanation": "Outdoor crops are at the mercy of the weather. The notes say their yield depends on the environmental conditions, climate and soil type.",
-  "group": "outdoor-yield"
+  "explanation": "Outdoor crops are at the mercy of the weather. The notes say their yield depends on the environmental conditions, climate and soil type."
  },
  {
   "id": "ae-021",
@@ -331,6 +324,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "plant-roles",
   "question": "A bird builds its nest high in a tree to stay safe from predators and bad weather. Which role of plants does this show?",
   "choices": [
    "Providing shelter",
@@ -347,6 +341,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "plant-roles",
   "question": "Leaves fall to the forest floor each autumn and slowly break down. Which role of plants does this show?",
   "choices": [
    "Building soil",
@@ -363,6 +358,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "plant-roles",
   "question": "A deer eats grass, and then a wolf eats the deer. Why are plants at the start of this food chain?",
   "choices": [
    "Plants are producers that make food",
@@ -379,6 +375,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "plants-air",
   "question": "How do plants help reduce the problem of air pollution?",
   "choices": [
    "They use carbon dioxide from the air",
@@ -395,6 +392,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "plant-needs-scenario",
   "question": "Lena's fern grows well in a shady corner, but her marigold in the same corner is weak. This shows that plants need different amounts of what?",
   "choices": [
    "Light",
@@ -403,8 +401,7 @@
    "Space"
   ],
   "answer": 0,
-  "explanation": "All plants need light, but not the same amount. A fern does well in shade, while a marigold needs more light.",
-  "group": "plant-needs-scenario"
+  "explanation": "All plants need light, but not the same amount. A fern does well in shade, while a marigold needs more light."
  },
  {
   "id": "ae-026",
@@ -444,6 +441,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "adaptation-def",
   "question": "Which of these is an example of a plant adaptation?",
   "choices": [
    "Moss campion growing a strong taproot",
@@ -457,9 +455,10 @@
  {
   "id": "ae-029",
   "section": "Plants in the Environment",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "erosion-roots",
   "question": "A forest fire burns all the trees and plants on a hillside. What will most likely happen to the soil during the next heavy rain?",
   "choices": [
    "It will wash away because no roots hold it",
@@ -476,6 +475,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "plants-removed",
   "question": "A large forest is cleared to build a new town. Which consequence for wildlife is most likely?",
   "choices": [
    "Animals lose their food and shelter",
@@ -492,6 +492,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "plants-air",
   "question": "If most of the plants in a large area were destroyed, how would the air in that area most likely change?",
   "choices": [
    "Less oxygen made and less carbon dioxide used",
@@ -508,6 +509,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "erosion-roots",
   "passage": "A town removes all the plants growing along a river bank to build a parking lot.",
   "question": "Which pair of consequences is most likely?",
   "choices": [
@@ -522,9 +524,10 @@
  {
   "id": "ae-033",
   "section": "Plants in the Environment",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "plant-roles",
   "passage": "A long drought kills almost all of the grass in a meadow.",
   "question": "Which animal would lose its main food source FIRST?",
   "choices": [
@@ -538,10 +541,11 @@
  },
  {
   "id": "ae-034",
-  "section": "Adaptations & Growing Conditions",
+  "section": "Yield & Technology",
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "greenhouse-vs-outdoor",
   "question": "Two farmers grow lettuce. One grows it outdoors and one grows it in a greenhouse. A cold, dry summer hits. Whose yield is most likely to drop, and why?",
   "choices": [
    "The outdoor farmer's, because outdoor yield depends on the climate",
@@ -550,8 +554,7 @@
    "Both equally, because greenhouses use the same conditions as outdoors"
   ],
   "answer": 0,
-  "explanation": "Outdoor yield depends on the weather, climate and soil. In a greenhouse the growing conditions are controlled, so a bad summer matters less.",
-  "group": "outdoor-yield"
+  "explanation": "Outdoor yield depends on the weather, climate and soil. In a greenhouse the growing conditions are controlled, so a bad summer matters less."
  },
  {
   "id": "ae-035",
@@ -559,6 +562,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "root-jobs",
   "question": "A plant's leaves die during a very dry summer. The next spring, with no leaves to make food, it still grows new leaves. Which job of its roots made this possible?",
   "choices": [
    "Storing food to use later",
@@ -575,6 +579,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "food-storage",
   "question": "Potatoes and sugar cane both store food that was made in their leaves. Which statement is correct?",
   "choices": [
    "Potatoes store starch in tubers; sugar cane stores sugar in its stem",
@@ -588,9 +593,10 @@
  {
   "id": "ae-037",
   "section": "Plants in the Environment",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "plant-roles",
   "question": "Which of the following is NOT a role that plants play in the environment?",
   "choices": [
    "Causing soil erosion",
@@ -599,7 +605,7 @@
    "Being food for herbivores"
   ],
   "answer": 0,
-  "explanation": "Plants prevent erosion because their roots hold soil in place; they do not cause it. Plants do use carbon dioxide, filter water and feed herbivores."
+  "explanation": "Plants help PREVENT soil erosion; they do not cause it. The other three choices are real roles of plants in the environment."
  },
  {
   "id": "ae-038",
@@ -607,6 +613,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "root-crops",
   "question": "A farmer lives where summers are short and often dry. She wants a crop she can harvest before fall and eat all winter. Which type of crop is the best choice?",
   "choices": [
    "Root crops",
@@ -615,8 +622,7 @@
    "Lettuce"
   ],
   "answer": 0,
-  "explanation": "Root crops grow in a short time, usually survive with little moisture, and can be stored for long periods.",
-  "group": "root-crops"
+  "explanation": "Root crops grow in a short time, usually survive with little moisture, and can be stored for long periods."
  },
  {
   "id": "ae-039",
@@ -624,6 +630,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "plants-removed",
   "passage": "A huge wildfire burns the forests and farm fields around a town.",
   "question": "Which consequence for the PEOPLE of the town is most likely?",
   "choices": [
@@ -641,6 +648,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "plant-needs-scenario",
   "question": "A farmer grows beans in one field and wheat in another. She adds a different fertilizer to each field. This shows that different plants need different ______.",
   "choices": [
    "Nutrients",
@@ -649,24 +657,7 @@
    "Water"
   ],
   "answer": 0,
-  "explanation": "Fertilizer adds nutrients to the soil. The notes use beans and wheat as an example of plants that need different nutrients.",
-  "group": "plant-needs-scenario"
- },
- {
-  "id": "ae-041",
-  "section": "Adaptations & Growing Conditions",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "question": "Moss campion grows very slowly in harsh places. Up to how long can it take to bloom?",
-  "choices": [
-   "Up to 25 years",
-   "Up to 2 years",
-   "Up to 6 months",
-   "Up to 100 years"
-  ],
-  "answer": 0,
-  "explanation": "Moss campion spends its early years growing a strong taproot. It can take up to 25 years before it blooms."
+  "explanation": "Fertilizer adds nutrients to the soil. The notes use beans and wheat as an example of plants that need different nutrients."
  },
  {
   "id": "ae-042",
@@ -674,6 +665,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "root-jobs",
   "question": "A strong wind blows across Omar's garden all night. In the morning his bean plants are still standing in the soil. Which job of their roots kept them in place?",
   "choices": [
    "Anchoring the plant in the soil",
@@ -686,10 +678,11 @@
  },
  {
   "id": "ae-043",
-  "section": "Adaptations & Growing Conditions",
+  "section": "Yield & Technology",
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "greenhouse-vs-outdoor",
   "question": "What is true about growing plants in a greenhouse?",
   "choices": [
    "The growing conditions can be controlled",
@@ -698,8 +691,7 @@
    "Only root crops can be grown there"
   ],
   "answer": 0,
-  "explanation": "In a greenhouse, all of the growing conditions can be controlled. Crops grown outdoors depend on the weather, climate and soil instead.",
-  "group": "outdoor-yield"
+  "explanation": "In a greenhouse, all of the growing conditions can be controlled. Crops grown outdoors depend on the weather, climate and soil instead."
  },
  {
   "id": "ae-044",
@@ -707,15 +699,15 @@
   "difficulty": "easy",
   "type": "tf",
   "source": "new",
-  "question": "True or False: Root crops need a lot of moisture to survive.",
+  "group": "root-crops",
+  "question": "Root crops need a lot of moisture to survive.",
   "choices": [
    "True",
    "False"
   ],
   "answer": 1,
   "shuffle": false,
-  "explanation": "False. Root crops usually survive when there is little moisture. They also grow quickly and can be stored for a long time.",
-  "group": "root-crops"
+  "explanation": "False. Root crops usually survive when there is little moisture. They also grow quickly and can be stored for a long time."
  },
  {
   "id": "ae-045",
@@ -723,6 +715,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "duckweed-lake",
   "question": "Which plant structure is best suited to a lake habitat?",
   "choices": [
    "Tiny roots that hang in the water",
@@ -731,8 +724,24 @@
    "Shallow roots that soak up rain quickly"
   ],
   "answer": 0,
-  "explanation": "Duckweed lives on lakes. Its tiny roots on the underside of the leaf are surrounded entirely by water, which suits life on a lake.",
-  "group": "duckweed-lake"
+  "explanation": "Duckweed lives on lakes. Its tiny roots on the underside of the leaf are surrounded entirely by water, which suits life on a lake."
+ },
+ {
+  "id": "ae-046",
+  "section": "Plants in the Environment",
+  "difficulty": "medium",
+  "type": "mc",
+  "source": "new",
+  "group": "plant-roles",
+  "question": "Which example is matched with the correct role of plants?",
+  "choices": [
+   "A rabbit hides from a hawk under a thick bush – providing shelter",
+   "Tree roots hold the soil of a riverbank in place – providing oxygen",
+   "A moose eats the leaves of a willow tree – building up soil",
+   "Fallen logs slowly rot into the forest floor – cleaning water"
+  ],
+  "answer": 0,
+  "explanation": "Plants provide shelter that protects animals from weather and predators. Roots holding soil protect the soil, leaves that are eaten provide food, and rotting logs build soil."
  },
  {
   "id": "dg-001",
@@ -740,6 +749,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "root-jobs",
   "image": "images/seed-plant.png",
   "imageAlt": "Drawing titled Seed Plant Structures: a grass-like seed plant growing from the soil with a small flowering plant beside it. Five parts are marked with the circled letters A, B, C, D and E.",
   "question": "Which letter shows the roots?",
@@ -760,6 +770,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "seed-plant-stem",
   "image": "images/seed-plant.png",
   "imageAlt": "Drawing titled Seed Plant Structures: a grass-like seed plant growing from the soil with a small flowering plant beside it. Five parts are marked with the circled letters A, B, C, D and E.",
   "question": "What is the part labelled C?",
@@ -778,7 +789,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "seed-plant-seeds",
+  "group": "seed-contents",
   "image": "images/seed-plant.png",
   "imageAlt": "Drawing titled Seed Plant Structures: a grass-like seed plant growing from the soil with a small flowering plant beside it. Five parts are marked with the circled letters A, B, C, D and E.",
   "question": "Which letter shows the seeds?",
@@ -799,6 +810,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "root-jobs",
   "image": "images/seed-plant.png",
   "imageAlt": "Drawing titled Seed Plant Structures: a grass-like seed plant growing from the soil with a small flowering plant beside it. Five parts are marked with the circled letters A, B, C, D and E.",
   "question": "What is the job of the part labelled E?",
@@ -828,12 +840,12 @@
    "Hold male and female parts"
   ],
   "answer": 0,
-  "explanation": "Part B is the leaves. Leaves make food for the plant, take in and release oxygen and carbon dioxide, and let water exit."
+  "explanation": "Part B is the leaves. Leaves use the sun's energy to make food for the plant."
  },
  {
   "id": "dg-006",
   "section": "Plant Structures",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
   "group": "seed-plant-stem",
@@ -867,7 +879,7 @@
    "Part E lets water exit the plant"
   ],
   "answer": 0,
-  "explanation": "Part D is a flower, and each flower usually has both male and female parts for reproduction. The roots (E) absorb water, and the leaves make food and let water exit."
+  "explanation": "Part D is a flower, and each flower usually has both male and female parts for reproduction. The other statements give the parts the wrong jobs."
  },
  {
   "id": "dg-008",
@@ -875,7 +887,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "roots-pictures",
+  "group": "root-types",
   "image": "images/roots.png",
   "imageAlt": "Two pictures of plant root systems side by side, marked A (left) and B (right).",
   "question": "Which picture shows a fibrous root system?",
@@ -894,7 +906,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "roots-pictures",
+  "group": "root-types",
   "image": "images/roots.png",
   "imageAlt": "Two pictures of plant root systems side by side, marked A (left) and B (right).",
   "question": "A carrot is one big main root with tiny roots coming off it. Which picture shows this kind of root system, and what is it called?",
@@ -911,10 +923,10 @@
  {
   "id": "dg-010",
   "section": "Plant Structures",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "roots-pictures",
+  "group": "root-types",
   "image": "images/roots.png",
   "imageAlt": "Two pictures of plant root systems side by side, marked A (left) and B (right).",
   "question": "A farmer wants a crop whose roots can soak up moisture near the surface after a light rain. Which root system fits best, and why?",
@@ -933,6 +945,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "dandelion",
   "image": "images/dandelion.png",
   "imageAlt": "Picture of a whole dandelion plant, from its fluffy seed head and yellow flower down to its root. Three parts are marked with circled letters A, B and C.",
   "question": "Which letter shows the superseeds that are easily carried by the wind?",
@@ -951,6 +964,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "dandelion",
   "image": "images/dandelion.png",
   "imageAlt": "Picture of a whole dandelion plant, from its fluffy seed head and yellow flower down to its root. Three parts are marked with circled letters A, B and C.",
   "question": "Part B helps make the dandelion a successful weed. How?",
@@ -969,7 +983,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "dandelion-root",
+  "group": "dandelion",
   "image": "images/dandelion.png",
   "imageAlt": "Picture of a whole dandelion plant, from its fluffy seed head and yellow flower down to its root. Three parts are marked with circled letters A, B and C.",
   "question": "What kind of root does the dandelion have at part C?",
@@ -988,7 +1002,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
-  "group": "dandelion-root",
+  "group": "dandelion",
   "image": "images/dandelion.png",
   "imageAlt": "Picture of a whole dandelion plant, from its fluffy seed head and yellow flower down to its root. Three parts are marked with circled letters A, B and C.",
   "question": "Sam pulls the dandelions on his lawn, but the stems snap off at the soil line. A few weeks later the same dandelions grow back. Which labelled part best explains this?",
@@ -1007,6 +1021,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "image": "images/flower.png",
   "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
   "question": "What is the part labelled A?",
@@ -1025,7 +1040,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "flower-stigma",
+  "group": "flower-parts",
   "image": "images/flower.png",
   "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
   "question": "Which letter shows the stigma?",
@@ -1045,6 +1060,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "image": "images/flower.png",
   "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
   "question": "Which letter shows the anther, where pollen is produced and stored?",
@@ -1064,7 +1080,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "flower-filament",
+  "group": "flower-parts",
   "image": "images/flower.png",
   "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
   "question": "What is the part labelled F?",
@@ -1083,7 +1099,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "flower-ovary",
+  "group": "flower-parts",
   "image": "images/flower.png",
   "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
   "question": "What is the job of the part labelled D?",
@@ -1102,6 +1118,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "image": "images/flower.png",
   "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
   "question": "What is the job of the part labelled C?",
@@ -1115,46 +1132,12 @@
   "explanation": "Part C is the style, the long stalk in the middle of the pistil. It holds up the stigma. (The filament is the stalk that holds up the anther.)"
  },
  {
-  "id": "dg-021",
-  "section": "Reproduction & Life Cycle",
-  "difficulty": "easy",
-  "type": "tf",
-  "source": "new",
-  "image": "images/flower.png",
-  "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
-  "question": "Part A is brightly coloured to attract insects and birds.",
-  "choices": [
-   "True",
-   "False"
-  ],
-  "answer": 0,
-  "shuffle": false,
-  "explanation": "Part A is a petal. Petals are the brightly coloured parts of a flower that attract insects and birds."
- },
- {
-  "id": "dg-022",
-  "section": "Reproduction & Life Cycle",
-  "difficulty": "medium",
-  "type": "tf",
-  "source": "new",
-  "image": "images/flower.png",
-  "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
-  "question": "Part D is where pollen is produced and stored.",
-  "choices": [
-   "True",
-   "False"
-  ],
-  "answer": 1,
-  "shuffle": false,
-  "explanation": "Part D is the ovary, which holds the ovules. Pollen is produced and stored in the anther (G)."
- },
- {
   "id": "dg-023",
   "section": "Reproduction & Life Cycle",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "flower-ovary",
+  "group": "flower-parts",
   "image": "images/flower.png",
   "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
   "question": "A pollen grain lands on the stigma. A pollen tube then grows down to the ovules. Which letter shows the part that holds the ovules?",
@@ -1171,10 +1154,10 @@
  {
   "id": "dg-024",
   "section": "Reproduction & Life Cycle",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "flower-organs",
+  "group": "flower-parts",
   "image": "images/flower.png",
   "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
   "question": "Parts F and G together make up which organ of the flower?",
@@ -1190,10 +1173,10 @@
  {
   "id": "dg-025",
   "section": "Reproduction & Life Cycle",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "flower-organs",
+  "group": "flower-parts",
   "image": "images/flower.png",
   "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
   "question": "Which group of letters shows the three parts of the pistil, the female organ?",
@@ -1212,6 +1195,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "image": "images/flower.png",
   "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
   "question": "Which answer shows the part that makes pollen, and the part where pollen must land to start pollination?",
@@ -1230,7 +1214,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "flower-sepal",
+  "group": "flower-parts",
   "image": "images/flower.png",
   "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
   "question": "What is the part labelled E?",
@@ -1268,7 +1252,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
-  "group": "flower-ovary",
+  "group": "flower-parts",
   "image": "images/flower.png",
   "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
   "question": "Which statement about part D is correct?",
@@ -1287,7 +1271,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "seed-plant-seeds",
+  "group": "seed-contents",
   "image": "images/seed-plant.png",
   "imageAlt": "Drawing titled Seed Plant Structures: a grass-like seed plant growing from the soil with a small flowering plant beside it. Five parts are marked with the circled letters A, B, C, D and E.",
   "question": "What is the job of the part labelled A?",
@@ -1327,12 +1311,13 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "root-types",
   "question": "On a taproot, many smaller roots branch off the main root like branches on a tree. These smaller roots are covered in root hairs. What is their job?",
   "choices": [
    "Absorb water and nutrients from the soil",
-   "Make food for the plant",
-   "Let water exit the plant",
-   "Support the leaves and flowers"
+   "Make food for the plant using sunlight",
+   "Let water exit the plant as vapour",
+   "Support the leaves and flowers above ground"
   ],
   "answer": 0,
   "explanation": "The smaller roots and root hairs on a taproot absorb water and nutrients from the soil. That is how the plant gets water."
@@ -1380,69 +1365,12 @@
   "explanation": "Part B points to the long, flat green leaves. Leaves make food for the plant."
  },
  {
-  "id": "dg-035",
-  "section": "Reproduction & Life Cycle",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "group": "flower-sepal",
-  "image": "images/flower.png",
-  "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
-  "question": "What does the part labelled E do for the flower?",
-  "choices": [
-   "Protect the flower before it opens",
-   "Attract insects and birds",
-   "Capture pollen grains",
-   "Support the anther"
-  ],
-  "answer": 0,
-  "explanation": "Part E is the sepal. Sepals are green and protect the flower bud before it opens; after it opens they sit underneath."
- },
- {
-  "id": "dg-036",
-  "section": "Reproduction & Life Cycle",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "group": "flower-filament",
-  "image": "images/flower.png",
-  "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
-  "question": "What is the job of the part labelled F?",
-  "choices": [
-   "Support the anther",
-   "Support the stigma",
-   "Make and store pollen",
-   "Hold the ovules"
-  ],
-  "answer": 0,
-  "explanation": "Part F is the filament, the thin stalk that holds up the anther. (The style is the stalk that holds up the stigma.)"
- },
- {
-  "id": "dg-037",
-  "section": "Reproduction & Life Cycle",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "group": "flower-stigma",
-  "image": "images/flower.png",
-  "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
-  "question": "What does the part labelled B do for the flower?",
-  "choices": [
-   "Capture pollen grains",
-   "Make and store pollen",
-   "Support the anther",
-   "Hold the ovules"
-  ],
-  "answer": 0,
-  "explanation": "Part B is the stigma, the sticky 'lip' at the top of the pistil. Its stickiness captures pollen grains."
- },
- {
   "id": "dg-038",
   "section": "Reproduction & Life Cycle",
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "flower-ovary",
+  "group": "flower-parts",
   "image": "images/flower.png",
   "imageAlt": "Cut-open drawing of a flower showing the parts inside it. Seven parts are marked with circled letters A to G.",
   "question": "The yellow shape inside part D is an ovule. How are ovules different from pollen grains?",
@@ -1459,10 +1387,10 @@
  {
   "id": "pt-001",
   "section": "Reproduction & Life Cycle",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "practice-test",
-  "group": "seed-plants",
+  "group": "seed-contents",
   "question": "Which of the following is not true about seeds?",
   "choices": [
    "Cones are types of seed clusters.",
@@ -1479,7 +1407,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "practice-test",
-  "group": "seed-plants",
+  "group": "seed-contents",
   "passage": "<p>Flowers<br>Leaves<br>Roots<br>Stems<br>Seeds</p>",
   "question": "What is the best heading for the list in the box?",
   "choices": [
@@ -1497,6 +1425,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "practice-test",
+  "group": "water-movement",
   "passage": "<p>Water travels from the roots to the leaves through tiny tubes called vascular bundles. Water particles are attracted to one another. This attraction causes the water particles to “stick” to one another. The water particles are also attracted to the sides of the tiny tubes. This attraction, along with the attraction between the water particles themselves, helps to move the water up inside the plant.</p>",
   "question": "The process described is referred to as",
   "choices": [
@@ -1514,6 +1443,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "practice-test",
+  "group": "photo-resp",
   "question": "The main purpose of cellular respiration is",
   "choices": [
    "to produce food for the plant.",
@@ -1546,7 +1476,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "practice-test",
-  "group": "osmosis-diffusion",
+  "group": "water-movement",
   "question": "The movement of a substance from an area of higher concentration to an area of lower concentration is",
   "choices": [
    "diffusion.",
@@ -1563,6 +1493,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "practice-test",
+  "group": "water-movement",
   "question": "A plant absorbs water from the soil to its roots through the process of",
   "choices": [
    "transpiration.",
@@ -1611,6 +1542,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "practice-test",
+  "group": "bee-pollinator",
   "question": "Bees are important for fruit farmers because",
   "choices": [
    "they keep away many harmful insects.",
@@ -1627,6 +1559,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "practice-test",
+  "group": "germination-needs",
   "question": "Which of the following are necessary for seeds to germinate?",
   "choices": [
    "warmth and moisture.",
@@ -1643,6 +1576,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "practice-test",
+  "group": "vegetative",
   "question": "Runners, rhizomes, cuttings, and suckers are all",
   "choices": [
    "varieties of potatoes.",
@@ -1659,6 +1593,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "practice-test",
+  "group": "adaptation-def",
   "passage": "<p>Ben went to visit his cousin at Elmpoint Colony. At Elmpoint they grew sunflowers in their garden. He was surprised to see that the flower of the sunflower followed the sun as it made its way across the sky each day. It always faced the sun.</p>",
   "question": "The sunflower following the sun as it crossed the sky each day is an example of",
   "choices": [
@@ -1676,6 +1611,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "practice-test",
+  "group": "plant-needs-scenario",
   "question": "Which of the following tells about things that all plants need?",
   "choices": [
    "water, nutrients, space, soil",
@@ -1692,6 +1628,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "practice-test",
+  "group": "plant-roles",
   "passage": "<ul><li>Provide oxygen</li><li>Provide shelter</li><li>Build up soil</li><li>Prevent soil erosion</li><li>__________</li></ul>",
   "question": "Judy’s teacher asked her to make a list of the roles that plants play in the environment. When she showed the list to her teacher, Judy’s teacher said she was missing one thing. Which of the following was Judy missing?",
   "choices": [
@@ -1725,7 +1662,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "practice-test",
-  "group": "spruce-scurvy",
+  "group": "medicine-pairs",
   "passage": "<p>In 1535, Haudenosaunee people showed Jacques Cartier and his men how to cure scurvy with a tea made from white spruce and hemlock.</p>",
   "question": "From the information you can conclude that the Haudenosaunee knew",
   "choices": [
@@ -1759,6 +1696,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "practice-test",
+  "group": "humus",
   "question": "Humus is",
   "choices": [
    "loam soil.",
@@ -1767,7 +1705,7 @@
    "plant matter found along river banks."
   ],
   "answer": 2,
-  "explanation": "Humus is soil made of partly decayed organic matter: dead plants and animals that decomposers have started to break down."
+  "explanation": "Humus is partly decayed organic matter in the soil: dead plants and animals that decomposers have started to break down."
  },
  {
   "id": "pt-020",
@@ -1775,6 +1713,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "practice-test",
+  "group": "soil-types",
   "passage": "<p>The gardener asked Peter to make a list of the characteristics of clay soil. Here is Peter’s list.</p><p>i. Feels slippery when wet<br>ii. Sticks together if you squeeze it when it is wet<br>iii. Lots of mineral particles and little humus<br>iv. Particles have a coarse texture<br>v. Holds water very well</p>",
   "question": "The gardener told Peter that one thing on his list was incorrect. Which item was it?",
   "choices": [
@@ -1793,6 +1732,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "practice-test",
+  "group": "salinization-irrigation",
   "question": "Irrigation can degrade soil because",
   "choices": [
    "it can cause dissolved salts to make their way to the surface, leaving a white powdery coating on the soil’s surface.",
@@ -1809,6 +1749,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "practice-test",
+  "group": "rotation-monoculture",
   "question": "When crop rotation is being practiced, the best plants to use would be those that",
   "choices": [
    "use the same types of nutrients.",
@@ -1841,6 +1782,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "practice-test",
+  "group": "breeding",
   "question": "The goal of selective breeding is",
   "choices": [
    "to always get the largest plants possible.",
@@ -1992,6 +1934,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "seed-contents",
   "question": "Which part of a seed is the young living plant?",
   "choices": [
    "Embryo",
@@ -2024,6 +1967,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "question": "Which flower part is brightly coloured to attract insects and birds?",
   "choices": [
    "Sepal",
@@ -2040,6 +1984,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "question": "In a flower, where is pollen produced and stored?",
   "choices": [
    "In the stigma",
@@ -2048,8 +1993,7 @@
    "In the sepal"
   ],
   "answer": 2,
-  "explanation": "The anther sits on top of the filament and is where pollen is produced and stored.",
-  "group": "flower-functions"
+  "explanation": "The anther sits on top of the filament and is where pollen is produced and stored."
  },
  {
   "id": "rp-007",
@@ -2057,6 +2001,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "question": "What is the male reproductive organ of a flower called?",
   "choices": [
    "Stamen",
@@ -2065,8 +2010,7 @@
    "Ovule"
   ],
   "answer": 0,
-  "explanation": "The stamen is the male part of the flower. It is made of the anther and the filament.",
-  "group": "stamen-pistil"
+  "explanation": "The stamen is the male part of the flower. It is made of the anther and the filament."
  },
  {
   "id": "rp-008",
@@ -2074,6 +2018,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "bee-pollinator",
   "question": "Which insect spreads pollen over more crops than any other insect?",
   "choices": [
    "The butterfly",
@@ -2090,6 +2035,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "dispersal",
   "question": "What is seed dispersal?",
   "choices": [
    "Joining pollen and the ovary in a flower",
@@ -2106,6 +2052,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "cones",
   "question": "In cone-bearing trees, what carries pollen from the male cones to the female cones?",
   "choices": [
    "Bees",
@@ -2114,8 +2061,7 @@
    "Birds"
   ],
   "answer": 2,
-  "explanation": "Cone-bearing trees rely on the wind to carry their pollen grains to the female cones.",
-  "group": "wind-pollen"
+  "explanation": "Cone-bearing trees rely on the wind to carry their pollen grains to the female cones."
  },
  {
   "id": "rp-011",
@@ -2123,6 +2069,7 @@
   "difficulty": "easy",
   "type": "tf",
   "source": "new",
+  "group": "flower-parts",
   "question": "Pollination is the joining of pollen and ovary.",
   "choices": [
    "True",
@@ -2130,7 +2077,7 @@
   ],
   "answer": 0,
   "shuffle": false,
-  "explanation": "True. Pollination joins the pollen (male) with the ovary (female), where the ovules are found."
+  "explanation": "True. Pollen lands on the stigma, a pollen tube grows down to an ovule inside the ovary, and cells from the pollen grain move into the ovule."
  },
  {
   "id": "rp-012",
@@ -2138,6 +2085,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "vegetative",
   "question": "Strawberry plants grow long stems along the ground that take root and form new plants. What are these stems called?",
   "choices": [
    "Runners",
@@ -2154,6 +2102,7 @@
   "difficulty": "easy",
   "type": "tf",
   "source": "new",
+  "group": "vegetative",
   "question": "Plants made by vegetative reproduction are genetically different from their parent plant.",
   "choices": [
    "True",
@@ -2169,6 +2118,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "question": "Why do flowers have colour, scent and nectar?",
   "choices": [
    "To protect the flower before it opens",
@@ -2185,6 +2135,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "life-stages",
   "question": "Which statement best describes the seedling stage?",
   "choices": [
    "It produces cones or seeds",
@@ -2193,8 +2144,7 @@
    "It is covered by a hard seed coat"
   ],
   "answer": 1,
-  "explanation": "In the seedling stage the plant grows very fast and makes its own food by photosynthesis.",
-  "group": "life-stages"
+  "explanation": "In the seedling stage the plant grows very fast and makes its own food by photosynthesis."
  },
  {
   "id": "rp-016",
@@ -2202,6 +2152,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "life-stages",
   "question": "When is a seed plant considered to be an adult?",
   "choices": [
    "When its first leaves push above the soil",
@@ -2210,8 +2161,7 @@
    "When it produces cones or seeds"
   ],
   "answer": 3,
-  "explanation": "A plant is an adult when it produces reproductive structures, either cones or seeds.",
-  "group": "life-stages"
+  "explanation": "A plant is an adult when it produces reproductive structures, either cones or seeds."
  },
  {
   "id": "rp-017",
@@ -2219,6 +2169,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "seed-contents",
   "question": "What is the job of the cotyledon in a seed?",
   "choices": [
    "It is the food supply for the young plant",
@@ -2227,8 +2178,7 @@
    "It captures pollen grains"
   ],
   "answer": 0,
-  "explanation": "The cotyledon is the seed's food supply. It feeds the embryo until the seedling can make its own food.",
-  "group": "seed-parts"
+  "explanation": "The cotyledon is the seed's food supply. It feeds the embryo until the seedling can make its own food."
  },
  {
   "id": "rp-018",
@@ -2236,6 +2186,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "question": "Which flower part is the sticky 'lip' of the pistil that captures pollen grains?",
   "choices": [
    "Anther",
@@ -2252,6 +2203,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "question": "What are ovules?",
   "choices": [
    "Cases containing male reproductive cells",
@@ -2268,6 +2220,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "question": "What is the job of the sepals on a flower?",
   "choices": [
    "They protect the flower before it opens",
@@ -2276,8 +2229,7 @@
    "They produce and store the pollen grains"
   ],
   "answer": 0,
-  "explanation": "Sepals are green and protect the flower before it opens. Afterward they sit underneath the flower.",
-  "group": "flower-functions"
+  "explanation": "Sepals are green and protect the flower before it opens. Afterward they sit underneath the flower."
  },
  {
   "id": "rp-021",
@@ -2285,6 +2237,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "question": "Which group lists only parts of the pistil?",
   "choices": [
    "Anther, filament, pollen",
@@ -2301,6 +2254,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "question": "After a pollen grain lands on the stigma, what grows down to the ovule?",
   "choices": [
    "A filament",
@@ -2309,8 +2263,7 @@
    "A root hair"
   ],
   "answer": 1,
-  "explanation": "The pollen grain grows a pollen tube down from the stigma to the ovule. Cells travel through this tube to the ovule.",
-  "group": "pollen-tube"
+  "explanation": "The pollen grain grows a pollen tube down from the stigma to the ovule. Cells travel through this tube to the ovule."
  },
  {
   "id": "rp-023",
@@ -2318,6 +2271,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "question": "After pollination, what does the ovule grow into?",
   "choices": [
    "A pollen grain",
@@ -2326,8 +2280,7 @@
    "A seed"
   ],
   "answer": 3,
-  "explanation": "Once cells from the pollen reach the ovule, the ovule grows into a seed.",
-  "group": "pollen-tube"
+  "explanation": "Once cells from the pollen reach the ovule, the ovule grows into a seed."
  },
  {
   "id": "rp-024",
@@ -2335,6 +2288,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "self-cross",
   "question": "A bee carries pollen from a flower on one apple tree to a flower on a different apple tree. What is this called?",
   "choices": [
    "Self-pollination",
@@ -2343,24 +2297,7 @@
    "Vegetative reproduction"
   ],
   "answer": 1,
-  "explanation": "When pollen moves from one plant to a different plant, it is cross-pollination. Self-pollination uses pollen from the same plant.",
-  "group": "self-cross"
- },
- {
-  "id": "rp-025",
-  "section": "Reproduction & Life Cycle",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "question": "Gladioli can grow new plants from a swollen underground stem. What is this structure called?",
-  "choices": [
-   "A runner",
-   "A rhizome",
-   "A corm",
-   "A sucker"
-  ],
-  "answer": 2,
-  "explanation": "Gladioli reproduce from corms. A corm is a stem part that can grow buds and roots for new plants."
+  "explanation": "When pollen moves from one plant to a different plant, it is cross-pollination. Self-pollination uses pollen from the same plant."
  },
  {
   "id": "rp-026",
@@ -2368,6 +2305,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "vegetative",
   "question": "Cattails spread by growing horizontal stems that produce new plants. What are these stems called?",
   "choices": [
    "Rhizomes",
@@ -2384,6 +2322,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "vegetative",
   "question": "What are new plants that grow from the roots of a parent plant called?",
   "choices": [
    "Runners",
@@ -2392,8 +2331,7 @@
    "Suckers"
   ],
   "answer": 3,
-  "explanation": "Plants that reproduce from their roots make suckers. Runners, corms and rhizomes come from stems instead.",
-  "group": "suckers"
+  "explanation": "Plants that reproduce from their roots make suckers. Runners, corms and rhizomes come from stems instead."
  },
  {
   "id": "rp-028",
@@ -2401,6 +2339,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "vegetative",
   "question": "Which statement describes grafting?",
   "choices": [
    "Planting a small piece of stem with a few leaves so it grows roots",
@@ -2417,6 +2356,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "vegetative",
   "question": "Which type of reproduction produces seeds and fruits from specialized cells of two plants?",
   "choices": [
    "Vegetative reproduction",
@@ -2433,6 +2373,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "cones",
   "question": "On a pine tree, where do the pollen grains develop?",
   "choices": [
    "On the smaller male cones",
@@ -2446,9 +2387,10 @@
  {
   "id": "rp-031",
   "section": "Reproduction & Life Cycle",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "dispersal",
   "question": "Which of these is NOT a way that seeds are dispersed?",
   "choices": [
    "Fire",
@@ -2465,6 +2407,8 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
+  "passage": "<b>W:</b> The ovule grows into a seed.<br><b>X:</b> A pollen grain lands on the stigma.<br><b>Y:</b> Cells move from the pollen grain to the ovule.<br><b>Z:</b> A pollen tube grows down to the ovule.",
   "question": "The steps of pollination above are mixed up. Which order is correct?",
   "choices": [
    "X, Z, Y, W",
@@ -2473,17 +2417,16 @@
    "X, W, Z, Y"
   ],
   "answer": 0,
-  "explanation": "First pollen lands on the stigma (X), then a pollen tube grows to the ovule (Z). Cells travel through the tube to the ovule (Y), and then the ovule grows into a seed (W).",
-  "group": "pollen-tube",
-  "passage": "<b>W:</b> The ovule grows into a seed.<br><b>X:</b> A pollen grain lands on the stigma.<br><b>Y:</b> Cells move from the pollen grain to the ovule.<br><b>Z:</b> A pollen tube grows down to the ovule.",
-  "shuffle": true
+  "shuffle": true,
+  "explanation": "First pollen lands on the stigma (X), then a pollen tube grows to the ovule (Z). Cells travel through the tube to the ovule (Y), and then the ovule grows into a seed (W)."
  },
  {
   "id": "rp-033",
   "section": "Reproduction & Life Cycle",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "germination-needs",
   "passage": "Maria planted bean seeds in a pot of dry soil and kept it in a warm, sunny room. She forgot to water it. After two weeks, nothing had sprouted.",
   "question": "Why didn't Maria's seeds germinate?",
   "choices": [
@@ -2501,6 +2444,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "vegetative",
   "question": "A farmer has one apple tree that grows the best apples. She wants new trees that are exactly the same as this tree. What should she do?",
   "choices": [
    "Plant seeds from that tree's apples",
@@ -2517,6 +2461,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "cones",
   "question": "Which statement about reproduction in cone-bearing trees is correct?",
   "choices": [
    "Bees carry pollen from male cones to female cones",
@@ -2533,6 +2478,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "passage": "<p>Jacob made this table of flower parts and their jobs:</p><table><tr><th>Flower part</th><th>Function</th></tr><tr><td>Anther</td><td>Where pollen is produced and stored</td></tr><tr><td>Filament</td><td>Stalk that supports the stigma</td></tr><tr><td>Ovary</td><td>Swollen base of the pistil</td></tr><tr><td>Sepal</td><td>Protects the flower before it opens</td></tr></table>",
   "question": "Jacob's table has one mistake. Which flower part has the WRONG function beside it?",
   "choices": [
@@ -2542,8 +2488,7 @@
    "Sepal"
   ],
   "answer": 1,
-  "explanation": "The filament is the stalk that supports the anther, not the stigma. The style is the stalk that supports the stigma.",
-  "group": "flower-functions"
+  "explanation": "The filament is the stalk that supports the anther, not the stigma. The style is the stalk that supports the stigma."
  },
  {
   "id": "rp-037",
@@ -2551,6 +2496,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "vegetative",
   "question": "Which of these is NOT an example of vegetative (asexual) reproduction?",
   "choices": [
    "A strawberry plant growing runners",
@@ -2567,6 +2513,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "vegetative",
   "question": "Liam sees small new plants coming up from the roots of a shrub in his yard. What are they, and how do they compare to the shrub?",
   "choices": [
    "Suckers that are genetically identical to the shrub",
@@ -2575,8 +2522,7 @@
    "Seedlings that are genetically different from the shrub"
   ],
   "answer": 0,
-  "explanation": "New plants that grow from roots are suckers. Like all vegetative reproduction, they are genetically identical to the parent.",
-  "group": "suckers"
+  "explanation": "New plants that grow from roots are suckers. Like all vegetative reproduction, they are genetically identical to the parent."
  },
  {
   "id": "rp-039",
@@ -2601,6 +2547,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "seed-survival",
   "passage": "The longest-lasting seed on record was frozen for over 10,000 years. When it was finally given the right conditions, it sprouted and even flowered.",
   "question": "What does this record show about seeds?",
   "choices": [
@@ -2610,8 +2557,7 @@
    "Frozen seeds can sprout but never grow into adult plants"
   ],
   "answer": 1,
-  "explanation": "The notes say how long a seed stays alive depends on the conditions it experiences. This seed stayed inactive while frozen, then germinated and even flowered once conditions were right.",
-  "group": "seed-survival"
+  "explanation": "The notes say how long a seed stays alive depends on the conditions it experiences. This seed stayed inactive while frozen, then germinated and even flowered once conditions were right."
  },
  {
   "id": "rp-041",
@@ -2619,8 +2565,9 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "seed-survival",
   "passage": "In a field, seeds lying on the ground survived a cold night in early fall. Later, during a very long and very cold winter, many of the seeds died.",
-  "question": "Which idea from the notes best explains what happened?",
+  "question": "Which idea best explains what happened?",
   "choices": [
    "Any cold temperature kills seeds right away",
    "Seeds die once they become warm and moist",
@@ -2628,8 +2575,7 @@
    "Seeds can only stay alive for a few days"
   ],
   "answer": 2,
-  "explanation": "The notes say it is not just cold that kills seeds, but prolonged (long) exposure to cold. A short cold snap did little harm.",
-  "group": "seed-survival"
+  "explanation": "It is not just cold that kills seeds, but long (prolonged) exposure to cold. One cold night did little harm, but the long winter killed many seeds."
  },
  {
   "id": "rp-042",
@@ -2637,6 +2583,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "breed-cross",
   "question": "Scientists move pollen by hand from a wheat plant that survives cold winters to a wheat plant with a high yield. What are they doing, and why?",
   "choices": [
    "Artificial pollination, to breed a variety for a purpose",
@@ -2653,6 +2600,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "cones",
   "question": "What is a cone?",
   "choices": [
    "The part of a tree with a series of woody scales",
@@ -2664,27 +2612,12 @@
   "explanation": "A cone is the part of a cone-bearing tree that has a series of woody scales. The female cones hold the ovules on their scales."
  },
  {
-  "id": "rp-044",
-  "section": "Reproduction & Life Cycle",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "question": "When do the female cones of pine trees open and release their seeds?",
-  "choices": [
-   "In the fall or winter",
-   "In early spring",
-   "In the middle of summer",
-   "The same week pollen lands"
-  ],
-  "answer": 0,
-  "explanation": "Female pine cones mature, open and release their seeds in the fall or winter months. The whole process takes at least two years."
- },
- {
   "id": "rp-045",
   "section": "Reproduction & Life Cycle",
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "vegetative",
   "question": "A flattened stem breaks off a cactus, lands on the ground and grows into a new cactus. What kind of reproduction is this?",
   "choices": [
    "Sexual reproduction",
@@ -2701,6 +2634,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "vegetative",
   "question": "Which of these describes a cutting?",
   "choices": [
    "A stem that grows along the ground and takes root",
@@ -2717,6 +2651,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "dispersal",
   "question": "Burrs full of seeds stick to a dog's fur. Later they fall off in a yard far away. What is this an example of?",
   "choices": [
    "Pollination",
@@ -2733,6 +2668,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "self-cross",
   "question": "Pollen from a flower's anther lands on the stigma of that same flower. What is this called?",
   "choices": [
    "Cross-pollination",
@@ -2741,8 +2677,7 @@
    "Germination"
   ],
   "answer": 1,
-  "explanation": "When pollen reaches the stigma of the same flower or plant, it is self-pollination. Cross-pollination uses pollen from a different plant.",
-  "group": "self-cross"
+  "explanation": "When pollen reaches the stigma of the same flower or plant, it is self-pollination. Cross-pollination uses pollen from a different plant."
  },
  {
   "id": "rp-049",
@@ -2750,6 +2685,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "question": "A hummingbird drinks nectar from a flower. Pollen sticks to it and is carried to the next flower it visits. What is the hummingbird acting as?",
   "choices": [
    "A seed disperser",
@@ -2766,7 +2702,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "seed-parts",
+  "group": "seed-contents",
   "question": "Kai soaks a bean seed and peels off its thin outer skin, the seed coat. What is the job of the seed coat?",
   "choices": [
    "It feeds the young plant",
@@ -2778,26 +2714,12 @@
   "explanation": "A seed has three parts: the embryo (young plant), the cotyledon (food supply) and the seed coat. The seed coat is the outer covering that protects the parts inside."
  },
  {
-  "id": "rp-051",
-  "section": "Reproduction & Life Cycle",
-  "difficulty": "easy",
-  "type": "tf",
-  "source": "new",
-  "question": "In pine trees, the whole process of making and releasing seeds takes at least two years.",
-  "choices": [
-   "True",
-   "False"
-  ],
-  "answer": 0,
-  "shuffle": false,
-  "explanation": "True. The notes say the whole cone process takes at least two years, ending when the female cones open and release their seeds in fall or winter."
- },
- {
   "id": "rp-052",
   "section": "Reproduction & Life Cycle",
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "dispersal",
   "passage": "A robin eats berries from a bush in Ana's yard. The next spring, a small bush of the same kind sprouts in a field far away.",
   "question": "Which steps best explain how the new bush got there?",
   "choices": [
@@ -2815,6 +2737,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "question": "What is the name of the tiny case that holds the male reproductive cells of a flower?",
   "choices": [
    "Pollen grain",
@@ -2826,27 +2749,12 @@
   "explanation": "Pollen grains are cases that contain male reproductive cells. They are made in the anther and carried to the stigma."
  },
  {
-  "id": "rp-054",
-  "section": "Reproduction & Life Cycle",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "question": "A plant makes new plants using runners. What is this type of vegetative reproduction called?",
-  "choices": [
-   "Layering",
-   "Fragmentation",
-   "Grafting",
-   "Cuttings"
-  ],
-  "answer": 0,
-  "explanation": "Making new plants with runners, like strawberries do, is called layering. Fragmentation uses buds and root systems, and cuttings are small pieces of stem with a few leaves."
- },
- {
   "id": "rp-055",
   "section": "Reproduction & Life Cycle",
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "question": "What is the female reproductive organ of a flower called?",
   "choices": [
    "Pistil",
@@ -2855,25 +2763,7 @@
    "Sepal"
   ],
   "answer": 0,
-  "explanation": "The pistil is the female part of the flower. It is made of the stigma, the style and the ovary.",
-  "group": "stamen-pistil"
- },
- {
-  "id": "rp-056",
-  "section": "Reproduction & Life Cycle",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "group": "flower-functions",
-  "question": "What is the swollen base of the pistil called?",
-  "choices": [
-   "Ovary",
-   "Stigma",
-   "Style",
-   "Anther"
-  ],
-  "answer": 0,
-  "explanation": "The ovary is the swollen base of the pistil. It contains the ovules, which hold the female reproductive cells."
+  "explanation": "The pistil is the female part of the flower. It is made of the stigma, the style and the ovary."
  },
  {
   "id": "rp-057",
@@ -2881,15 +2771,15 @@
   "difficulty": "medium",
   "type": "tf",
   "source": "new",
-  "shuffle": false,
+  "group": "cones",
   "question": "Only animals, such as bees and birds, can carry pollen from one plant to another.",
   "choices": [
    "True",
    "False"
   ],
   "answer": 1,
-  "explanation": "False. Wind can carry pollen too. In cone-bearing trees, the wind carries pollen grains from the male cones to the female cones.",
-  "group": "wind-pollen"
+  "shuffle": false,
+  "explanation": "False. Wind can carry pollen too. In cone-bearing trees, the wind carries pollen grains from the male cones to the female cones."
  },
  {
   "id": "rp-058",
@@ -2897,6 +2787,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "dispersal",
   "question": "Fluffy dandelion seeds from Sam's yard end up sprouting in a neighbour's lawn. What most likely dispersed them?",
   "choices": [
    "Wind",
@@ -2913,6 +2804,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "flower-parts",
   "question": "Nora removes the pistil from a flower before it opens. What can that flower no longer do?",
   "choices": [
    "Make seeds",
@@ -2929,7 +2821,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "flower-functions",
+  "group": "flower-parts",
   "question": "Which flower part is the thin stalk that supports the anther?",
   "choices": [
    "Filament",
@@ -2941,28 +2833,12 @@
   "explanation": "The filament is the stalk that holds up the anther. Together, the filament and anther make the stamen, the male organ."
  },
  {
-  "id": "rp-061",
-  "section": "Reproduction & Life Cycle",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "group": "flower-functions",
-  "question": "The style and the filament are both thin stalks in a flower. Which statement is correct?",
-  "choices": [
-   "The style holds up the stigma; the filament holds up the anther",
-   "The style holds up the anther; the filament holds up the stigma",
-   "The style and the filament both hold up the anther",
-   "The style and the filament both hold up the stigma"
-  ],
-  "answer": 0,
-  "explanation": "The style is part of the female pistil and supports the stigma. The filament is part of the male stamen and supports the anther."
- },
- {
   "id": "rp-062",
   "section": "Reproduction & Life Cycle",
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "cones",
   "question": "Tom looks closely at a female pine cone. He finds small bumps at the end of each scale. What are these bumps?",
   "choices": [
    "Ovules",
@@ -2979,6 +2855,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "dispersal",
   "passage": "Near Mia's cabin, a kind of wildflower grows along the bank of a river. Each year, new patches of the same flower appear farther downstream on the riverbank. No new patches appear upstream or away from the water.",
   "question": "Which explanation fits these observations best?",
   "choices": [
@@ -2993,9 +2870,10 @@
  {
   "id": "rv-001",
   "section": "Soil Practices",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "review-mc",
+  "group": "six-nutrients",
   "question": "Which of the following nutrients is not an essential nutrient for plants?",
   "choices": [
    "Calcium",
@@ -3012,7 +2890,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "review-mc",
-  "group": "photosynthesis-oxygen",
+  "group": "photo-resp",
   "question": "Plants play a major role in the oxygen cycle because of the following process:",
   "choices": [
    "Osmosis",
@@ -3029,6 +2907,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "review-mc",
+  "group": "flower-parts",
   "question": "Pollen is to the Anther, as Ovules are to the ____",
   "choices": [
    "Anther",
@@ -3045,6 +2924,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "review-mc",
+  "group": "chlorophyll",
   "question": "The small green units floating around a plant cell are responsible for converting light energy into chemical energy through photosynthesis. What are they?",
   "choices": [
    "Stomata",
@@ -3061,6 +2941,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "review-mc",
+  "group": "vegetative",
   "question": "The process of snipping a branch from a plant and immersing it in a glass of water allowing it to grow roots, it is part of what vegetative reproduction technique?",
   "choices": [
    "Grafting",
@@ -3077,6 +2958,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "review-mc",
+  "group": "hydroponics",
   "question": "Growing plants inside a greenhouse using pipes and pumps that pump nutrient rich water is a form of:",
   "choices": [
    "Plowing",
@@ -3093,6 +2975,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "review-mc",
+  "group": "soil-types",
   "question": "A soil that is a good balance between mineral and organic particles is:",
   "choices": [
    "Clay soil",
@@ -3101,7 +2984,7 @@
    "Sandy soil"
   ],
   "answer": 2,
-  "explanation": "Loam soil has a balance of mineral particles and organic matter, so it has lots of nutrients for plants."
+  "explanation": "Loam soil has a balance of mineral particles and organic matter, so it has lots of nutrients for plants. Humus is the decayed matter inside soil, not a type of soil."
  },
  {
   "id": "rv-008",
@@ -3126,6 +3009,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "review-mc",
+  "group": "species-variety-trait",
   "question": "________ distinguishes plants from other variety of plants",
   "choices": [
    "Yield",
@@ -3142,6 +3026,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "review-mc",
+  "group": "soil-types",
   "question": "This type of soil is dark brown and absorbs water well",
   "choices": [
    "Clay Soil",
@@ -3150,7 +3035,7 @@
    "Humus Soil"
   ],
   "answer": 1,
-  "explanation": "In the notes' soil table, loam is the soil that is dark brown or black and absorbs water very well. Humus is the partly decayed organic matter found inside soil, not one of the three soil types (sandy, clay, loam)."
+  "explanation": "Loam is the soil that is dark brown or black and absorbs water very well. Humus is partly decayed organic matter in the soil, not one of the three soil types (sandy, clay, loam)."
  },
  {
   "id": "rv-011",
@@ -3174,6 +3059,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "review-mc",
+  "group": "breeding",
   "question": "The process which combines genetic material to create a desired characteristic in an organism is called:",
   "choices": [
    "Gene diversity",
@@ -3190,7 +3076,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "review-mc",
-  "group": "photosynthesis-oxygen",
+  "group": "photo-resp",
   "question": "Which process do plants undertake to create oxygen.",
   "choices": [
    "Osmosis",
@@ -3207,6 +3093,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "review-mc",
+  "group": "fertilizer",
   "question": "Too much ___________ ____________ can cause the plant to burn from high concentration of salts outside the plant cell",
   "choices": [
    "Abiotic fertilizer",
@@ -3257,7 +3144,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "review-mc",
-  "group": "selective-breeding-term",
+  "group": "breeding",
   "question": "Modern day strawberries are a lot larger than the strawberries found in the wild. Over time farmers have selected to breed strawberries that are large. This is called",
   "choices": [
    "Cross Breeding",
@@ -3274,6 +3161,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "review-mc",
+  "group": "rotation-monoculture",
   "question": "In order to make money farmers grow one particular crop in an area, this is called:",
   "choices": [
    "Unicrops",
@@ -3290,6 +3178,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "review-mc",
+  "group": "species-variety-trait",
   "question": "A group of organisms that all have similar appearance, anatomy, and physiology due to common ancestry are called?",
   "choices": [
    "subgroup",
@@ -3306,7 +3195,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "review-mc",
-  "group": "osmosis-diffusion",
+  "group": "water-movement",
   "question": "Osmosis is the movement of:",
   "choices": [
    "Particles - from a high concentration to low concentration",
@@ -3323,7 +3212,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "review-mc",
-  "group": "osmosis-diffusion",
+  "group": "water-movement",
   "question": "Diffusion is the movement of:",
   "choices": [
    "Particles - from a high concentration to low concentration",
@@ -3340,7 +3229,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "review-mc",
-  "group": "water-up-three",
+  "group": "water-movement",
   "question": "The three processes that allow water to be drawn up a plant stem are:",
   "choices": [
    "Stomata, Osmosis, Transpiration",
@@ -3357,7 +3246,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "review-mc",
-  "group": "selective-breeding-term",
+  "group": "breeding",
   "question": "A plant that is selected because it is more resistant to disease is an example of?",
   "choices": [
    "Personal preference",
@@ -3374,6 +3263,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "review-mc",
+  "group": "clearing-land",
   "question": "Before planting a brand new crop farmers will clear the land, how does this increase the yield of the crop?",
   "choices": [
    "Increases soil nutrients",
@@ -3390,6 +3280,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "review-mc",
+  "group": "rotation-monoculture",
   "question": "When farmers plant a different crop in a particular field every year to let the soil build up nutrients and reduce harmful bacteria in the soil it is called:",
   "choices": [
    "Crop rotation",
@@ -3406,6 +3297,7 @@
   "difficulty": "medium",
   "type": "tf",
   "source": "review-mc",
+  "group": "transpiration-stomata",
   "question": "Stomata are small holes on the bottom of leaves that allow water to enter the plant",
   "choices": [
    "True",
@@ -3421,6 +3313,7 @@
   "difficulty": "easy",
   "type": "tf",
   "source": "review-mc",
+  "group": "seed-contents",
   "question": "Plant embryos are part of the seed",
   "choices": [
    "True",
@@ -3436,6 +3329,7 @@
   "difficulty": "medium",
   "type": "tf",
   "source": "review-mc",
+  "group": "organic-chem",
   "question": "Farmers can control the exact amount of nutrients in organic fertilizer",
   "choices": [
    "True",
@@ -3467,6 +3361,7 @@
   "difficulty": "easy",
   "type": "tf",
   "source": "review-mc",
+  "group": "salinization-irrigation",
   "question": "Irrigation is the act of using streams, pipes, pumps and sprinklers to transport water to areas where it is needed",
   "choices": [
    "True",
@@ -3482,6 +3377,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "soil-makeup",
   "question": "Soil is made up of which two main things?",
   "choices": [
    "Water and air",
@@ -3498,6 +3394,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "soil-makeup",
   "question": "The minerals in soil come from",
   "choices": [
    "decaying leaves.",
@@ -3514,6 +3411,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "soil-makeup",
   "question": "What is organic matter in soil?",
   "choices": [
    "Decaying or decayed living things",
@@ -3530,6 +3428,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "soil-factors",
   "question": "Which of these is one of the five factors that determine how soils develop?",
   "choices": [
    "Fertilizer",
@@ -3546,6 +3445,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "decomposers",
   "question": "Which of these is one of the main types of decomposers in soil?",
   "choices": [
    "Ladybugs",
@@ -3562,6 +3462,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "earthworms",
   "question": "How do earthworm tunnels help the soil?",
   "choices": [
    "They add air to the soil.",
@@ -3578,6 +3479,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "soil-types",
   "question": "Which type of soil feels crumbly, soft and feathery?",
   "choices": [
    "Sandy soil",
@@ -3593,6 +3495,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "soil-types",
   "question": "Which type of soil runs between your fingers and has few lumps?",
   "choices": [
    "Sandy soil",
@@ -3624,6 +3527,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "rotation-monoculture",
   "question": "What does monoculture mean?",
   "choices": [
    "Growing many crops mixed in one field",
@@ -3640,7 +3544,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "fert-nitrogen",
+  "group": "fert-npk",
   "question": "On a bag of fertilizer, the FIRST number tells the amount of which nutrient?",
   "choices": [
    "Nitrogen",
@@ -3657,6 +3561,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "salinization-irrigation",
   "question": "A white crusty ring around a pond is a sign of which soil problem?",
   "choices": [
    "Erosion",
@@ -3704,7 +3609,8 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "question": "Maria's compost pile of leaves has started to break down, but it is not fully decayed yet. Soil that contains this kind of material is called",
+  "group": "humus",
+  "question": "Leaves on the forest floor have started to break down, but they are not fully decayed yet. Partly decayed organic matter like this in soil is called",
   "choices": [
    "humus.",
    "clay.",
@@ -3712,23 +3618,7 @@
    "parent material."
   ],
   "answer": 0,
-  "explanation": "Humus is soil that contains partly decayed organic matter, like half-rotted leaves."
- },
- {
-  "id": "so-016",
-  "section": "Soil",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "question": "Which soil development factor decides the amount and type of organic matter in the soil?",
-  "choices": [
-   "Parent material",
-   "Landscape",
-   "Vegetation",
-   "Time"
-  ],
-  "answer": 2,
-  "explanation": "Vegetation (the plants growing there) decides how much and what kind of organic matter gets into the soil."
+  "explanation": "Humus is partly decayed organic matter in the soil, like half-rotted leaves. Decomposers make it, and it helps roots by trapping water and air."
  },
  {
   "id": "so-017",
@@ -3736,6 +3626,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "plowing",
   "question": "Ploughing adds air to the soil. What can happen if a field is ploughed too much?",
   "choices": [
    "The soil particles become too fine.",
@@ -3752,6 +3643,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "humus",
   "question": "Decomposers turn dead plants and animals into humus. How does humus help roots grow?",
   "choices": [
    "It traps water and air.",
@@ -3768,31 +3660,16 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "earthworms",
   "question": "Earthworms make mucus (slime). How does the mucus help the soil?",
   "choices": [
-   "It kills harmful bacteria.",
+   "It kills the harmful bacteria in soil.",
    "It helps stick soil particles together.",
-   "It dries out wet soil.",
-   "It turns rock into minerals."
+   "It dries out soil that is too wet.",
+   "It turns pieces of rock into minerals."
   ],
   "answer": 1,
   "explanation": "The mucus from earthworms helps stick soil particles together. Their tunnels also add air."
- },
- {
-  "id": "so-020",
-  "section": "Soil Practices",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "question": "Farmers use very large machinery to seed and harvest large pieces of land. What does this mainly help them do?",
-  "choices": [
-   "Make more money than they spend",
-   "Add more organic matter to the soil",
-   "Keep salt from building up in the soil",
-   "Plant a different crop every year"
-  ],
-  "answer": 0,
-  "explanation": "To be economically sustainable, farmers must make more money from their crops than they spend. Very large machines let them seed and harvest large pieces of land."
  },
  {
   "id": "so-021",
@@ -3800,6 +3677,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "soil-types",
   "question": "When moistened and squeezed, which soil stays together in a tight ball?",
   "choices": [
    "Sandy soil",
@@ -3815,12 +3693,13 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "soil-types",
   "question": "Why does sandy soil dry out so quickly?",
   "choices": [
    "It has large spaces between its particles.",
-   "It has very small pore spaces.",
-   "It is full of humus.",
-   "It is dark brown or black."
+   "It has very small pore spaces that hold water.",
+   "It is full of humus that soaks up the water.",
+   "It is dark brown or black, like loam soil."
   ],
   "answer": 0,
   "explanation": "Sandy soil has large spaces between particles, so water drains through and it does not hold water well."
@@ -3841,27 +3720,12 @@
   "explanation": "False. Loam is best for most plants, but not all plants grow well in it. Plants are adapted to different soils."
  },
  {
-  "id": "so-024",
-  "section": "Soil Practices",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "question": "Urea and ammonia are added to fertilizers as a source of which nutrient?",
-  "choices": [
-   "Potassium",
-   "Phosphorus",
-   "Calcium",
-   "Nitrogen"
-  ],
-  "answer": 3,
-  "explanation": "Urea and ammonia are both sources of nitrogen, which helps leaves grow and stay green."
- },
- {
   "id": "so-025",
   "section": "Soil Practices",
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "fert-npk",
   "question": "A gardener wants her flowers to be bigger and more colourful. Which nutrient should her fertilizer be high in?",
   "choices": [
    "Nitrogen",
@@ -3870,8 +3734,7 @@
    "Magnesium"
   ],
   "answer": 1,
-  "explanation": "Potassium (potash) is used by plants for flower colour and size. It also helps strengthen the plant.",
-  "group": "potassium"
+  "explanation": "Potassium (potash) is used by plants for flower colour and size. It also helps strengthen the plant."
  },
  {
   "id": "so-026",
@@ -3879,6 +3742,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "soil-saving-practices",
   "question": "What is summer fallow?",
   "choices": [
    "Cultivating a field without planting a crop",
@@ -3895,6 +3759,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "salinization-irrigation",
   "question": "Which two things lead to more salinization?",
   "choices": [
    "Too many shelterbelts and too much humus",
@@ -3911,6 +3776,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "clearing-land",
   "question": "Clearing the land makes it easier to plant crops. What is one problem it can cause?",
   "choices": [
    "It can lead to soil erosion.",
@@ -3927,6 +3793,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "fertilizer",
   "question": "Fertilizing adds nutrients to the soil. What is one drawback of using fertilizer?",
   "choices": [
    "It can pollute.",
@@ -3943,6 +3810,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "forestry-soil",
   "question": "After trees are harvested, foresters often leave branches and other debris on the cut area. Why?",
   "choices": [
    "To lower erosion and add organic matter",
@@ -3959,6 +3827,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "soil-types",
   "passage": "<table><tr><th>Sample</th><th>Colour</th><th>Feel</th><th>Squeeze test (moist)</th></tr><tr><td>1</td><td>Light brown</td><td>Runs between fingers</td><td>Falls apart</td></tr><tr><td>2</td><td>Dark brown</td><td>Crumbly</td><td>Loose ball</td></tr><tr><td>3</td><td>Colour of its minerals</td><td>Slippery when wet</td><td>Tight ball</td></tr></table>",
   "question": "A class tested three soil samples. Which sample would be best for growing most garden plants?",
   "choices": [
@@ -3973,9 +3842,10 @@
  {
   "id": "so-032",
   "section": "Soil",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "soil-types",
   "question": "Which of these is NOT a characteristic of loam soil?",
   "choices": [
    "It is dark brown or black.",
@@ -3992,6 +3862,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "soil-types",
   "question": "Jacob's garden soil is light brown, dries quickly, and his plants grow poorly because there is little food for them. Which change would most likely make his soil more like loam?",
   "choices": [
    "Mixing in more sand",
@@ -4008,6 +3879,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "soil-factors",
   "question": "Forest A is in a warm, wet place. Forest B is in a cold, dry place. Dead leaves break down much faster in Forest A. Which soil development factor best explains this difference?",
   "choices": [
    "Parent material",
@@ -4024,6 +3896,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "soil-types",
   "question": "After a rain, puddles stay on Ava's garden for days. When the soil finally dries, it is very hard. What type of soil does she most likely have, and why?",
   "choices": [
    "Clay, because its tiny pore spaces hold water",
@@ -4040,6 +3913,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "salinization-irrigation",
   "question": "A farmer sees a white crust around a pond (slough) on his land. His crops nearby grow poorly, as if there were a drought. There are very few plants on that part of the field. What is the best way to fix this problem?",
   "choices": [
    "Irrigate the field more often",
@@ -4077,11 +3951,11 @@
   "choices": [
    "Planting shelterbelts",
    "Using zero tillage",
-   "Using a Noble blade and drill",
+   "Rotating crops with forage crops",
    "Regular summer fallow"
   ],
   "answer": 3,
-  "explanation": "Regular summer fallow leaves soil bare and damages it. Shelterbelts, zero tillage and the Noble blade and drill all help protect soil."
+  "explanation": "Regular summer fallow leaves the soil bare, which damages it and leads to erosion. Shelterbelts, zero tillage and crop rotation with forage crops all help protect soil."
  },
  {
   "id": "so-039",
@@ -4089,7 +3963,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
-  "group": "fert-nitrogen",
+  "group": "fert-npk",
   "question": "A fertilizer bag is labelled 20-10-10. The first number is the highest. Which result would this fertilizer mostly help with?",
   "choices": [
    "Leafy plants with greener leaves",
@@ -4106,7 +3980,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
-  "group": "irrigation-drawback",
+  "group": "salinization-irrigation",
   "question": "Which farming practice is matched with its correct benefit (+) and drawback (−)?",
   "choices": [
    "Irrigation: + crops grow in dry areas; − can saturate the soil",
@@ -4123,6 +3997,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "rotation-monoculture",
   "question": "For years, a farmer grew wheat in the same field. Now she changes crops each year, includes a forage crop, and spreads manure from her cattle. What is the most likely result?",
   "choices": [
    "The soil gains organic matter and keeps a better balance of nutrients.",
@@ -4155,6 +4030,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "six-nutrients",
   "question": "Plants need six basic nutrients from the soil. Which list names only nutrients from those six?",
   "choices": [
    "Nitrogen, calcium, sulphur",
@@ -4171,7 +4047,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "fert-phosphorus",
+  "group": "fert-npk",
   "question": "Which nutrient do plants use to grow more fruit and a strong root system?",
   "choices": [
    "Nitrogen",
@@ -4188,7 +4064,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
-  "group": "fert-phosphorus",
+  "group": "fert-npk",
   "question": "Ana grows strawberries. She wants more fruit and stronger roots. Which fertilizer label should she choose?",
   "choices": [
    "30-10-10",
@@ -4200,65 +4076,17 @@
   "explanation": "The second number is phosphorus, which helps fruit develop and builds strong roots. 10-30-10 has the most phosphorus."
  },
  {
-  "id": "so-046",
-  "section": "Soil",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "question": "Which soil development factor is the mineral matter, such as rock, that soil forms from?",
-  "choices": [
-   "Climate",
-   "Vegetation",
-   "Parent material",
-   "Landscape"
-  ],
-  "answer": 2,
-  "explanation": "Parent material is the mineral matter, like rock, that soil forms from. It is one of the five soil development factors."
- },
- {
-  "id": "so-047",
-  "section": "Soil",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "question": "The processes that build soil happen very slowly, over many years. Which soil development factor is this?",
-  "choices": [
-   "Time",
-   "Climate",
-   "Landscape",
-   "Vegetation"
-  ],
-  "answer": 0,
-  "explanation": "Time is a soil development factor because all the processes that make soil happen over long periods of time."
- },
- {
-  "id": "so-048",
-  "section": "Soil",
-  "difficulty": "hard",
-  "type": "mc",
-  "source": "new",
-  "question": "Which soil development factor is matched with what it does?",
-  "choices": [
-   "Landscape: helps to prevent erosion",
-   "Time: decides the type of organic matter",
-   "Vegetation: is the rock that soil forms from",
-   "Parent material: decides how fast things decompose"
-  ],
-  "answer": 0,
-  "explanation": "Landscape helps prevent erosion. Vegetation decides the organic matter, parent material is the rock, and climate affects how fast things decompose."
- },
- {
   "id": "so-049",
   "section": "Soil",
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "question": "Your notes say soil is a community. What does this mean?",
+  "question": "Soil is called a community. Why?",
   "choices": [
-   "It is home to billions of organisms.",
-   "It is shared by many farmers.",
-   "It is made only of rock pieces.",
-   "It is the same in every place."
+   "It is home to billions of living things.",
+   "It is shared by all the farmers nearby.",
+   "It is made only of tiny pieces of rock.",
+   "It is exactly the same in every place."
   ],
   "answer": 0,
   "explanation": "Soil is a community because billions of living things, like bacteria, fungi and earthworms, live in it."
@@ -4267,32 +4095,17 @@
   "id": "so-050",
   "section": "Soil",
   "difficulty": "easy",
-  "type": "tf",
+  "type": "mc",
   "source": "new",
-  "question": "Soil is a natural resource, like water and minerals.",
+  "question": "Soil is a natural resource, like which of these?",
   "choices": [
-   "True",
-   "False"
+   "Water and minerals",
+   "Plastic and glass",
+   "Fertilizer and pesticides",
+   "Concrete and steel"
   ],
   "answer": 0,
-  "shuffle": false,
-  "explanation": "True. Soil is a natural resource. Healthy soil is needed to grow plants for food and fibre."
- },
- {
-  "id": "so-051",
-  "section": "Soil",
-  "difficulty": "medium",
-  "type": "tf",
-  "source": "new",
-  "group": "actinomycetes",
-  "question": "Actinomycetes are a type of earthworm that lives in soil.",
-  "choices": [
-   "True",
-   "False"
-  ],
-  "answer": 1,
-  "shuffle": false,
-  "explanation": "False. Actinomycetes are tiny decomposers that are a special type of bacteria, not earthworms."
+  "explanation": "Soil, water and minerals are natural resources that come from nature. Healthy soil is needed to grow plants for food and fibre."
  },
  {
   "id": "so-052",
@@ -4300,6 +4113,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "decomposers",
   "question": "Which decomposers, such as moulds and mushrooms, make nutrients available to plants?",
   "choices": [
    "Bacteria",
@@ -4316,6 +4130,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "soil-types",
   "question": "What decides the colour of clay soil?",
   "choices": [
    "The minerals it contains",
@@ -4332,6 +4147,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "soil-types",
   "question": "Which of these describes clay soil?",
   "choices": [
    "Feels slippery when wet",
@@ -4359,22 +4175,6 @@
   "explanation": "Plants slow down water runoff so more water soaks in, and their roots anchor the soil so the wind cannot blow it away."
  },
  {
-  "id": "so-056",
-  "section": "Soil Practices",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "question": "The Noble blade and drill is special farm equipment that replaced which tool?",
-  "choices": [
-   "Irrigation canals",
-   "Traditional ploughs",
-   "Shelterbelts",
-   "Large harvesters"
-  ],
-  "answer": 1,
-  "explanation": "The Noble blade and drill replaced traditional ploughs. It helps save the soil from erosion."
- },
- {
   "id": "so-057",
   "section": "Soil Practices",
   "difficulty": "hard",
@@ -4397,6 +4197,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "forestry-soil",
   "question": "A forestry company cuts the trees on a hillside next to a creek. Which plan would best protect the soil?",
   "choices": [
    "Replant the area and leave plants by the creek",
@@ -4430,7 +4231,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "irrigation-drawback",
+  "group": "salinization-irrigation",
   "question": "Irrigation lets farmers grow crops in dry areas. What is one drawback of irrigation?",
   "choices": [
    "It can saturate the soil with water.",
@@ -4442,29 +4243,12 @@
   "explanation": "Too much irrigation water can saturate (soak) the soil and cause alkali (salt) to form. Making particles too fine is a problem caused by ploughing too much."
  },
  {
-  "id": "so-061",
-  "section": "Soil",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "group": "actinomycetes",
-  "question": "Tiny actinomycetes in the soil are a special type of which decomposer?",
-  "choices": [
-   "Bacteria",
-   "Fungi",
-   "Earthworms",
-   "Mushrooms"
-  ],
-  "answer": 0,
-  "explanation": "Actinomycetes are a special type of bacteria. Bacteria, fungi, actinomycetes and earthworms are the four main decomposers in soil."
- },
- {
   "id": "so-062",
   "section": "Soil Practices",
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "potassium",
+  "group": "fert-npk",
   "question": "Potassium (potash) helps with flower colour and size. What else does it do for a plant?",
   "choices": [
    "It helps strengthen the plant.",
@@ -4497,6 +4281,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "cones-or-flowers",
   "question": "Which group of plants is the largest group of plants in the world?",
   "choices": [
    "Seed plants",
@@ -4513,6 +4298,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "root-jobs",
   "question": "Which plant structure absorbs water from the soil and anchors the plant?",
   "choices": [
    "Roots",
@@ -4529,6 +4315,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "seed-plant-leaves",
   "question": "Which plant structure produces food for the plant?",
   "choices": [
    "Leaves",
@@ -4545,7 +4332,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "seed-plants",
+  "group": "seed-contents",
   "question": "What two things are found inside a seed?",
   "choices": [
    "An embryo and a food supply",
@@ -4562,6 +4349,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "chlorophyll",
   "question": "What is the name of the green pigment in leaves?",
   "choices": [
    "Chlorophyll",
@@ -4578,7 +4366,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "transpiration",
+  "group": "transpiration-stomata",
   "question": "What is the loss of water from a plant through evaporation called?",
   "choices": [
    "Transpiration",
@@ -4595,7 +4383,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "photosynthesis-oxygen",
+  "group": "photo-resp",
   "question": "During photosynthesis, which gas do leaves give off?",
   "choices": [
    "Oxygen",
@@ -4612,6 +4400,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "water-movement",
   "question": "Which process uses energy to move nutrients in and out of a plant?",
   "choices": [
    "Active transport",
@@ -4628,6 +4417,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "seed-plant-stem",
   "question": "Which plant structure provides a pathway for water and food to move through the plant?",
   "choices": [
    "Stem",
@@ -4644,6 +4434,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "seed-plant-flower",
   "question": "What is the main job of a flower?",
   "choices": [
    "Reproduction",
@@ -4660,6 +4451,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "cones-or-flowers",
   "question": "Seed plants have roots, stems, leaves, and either flowers or ____.",
   "choices": [
    "Cones",
@@ -4676,7 +4468,8 @@
   "difficulty": "easy",
   "type": "tf",
   "source": "new",
-  "question": "True or false: Leaves allow water to exit the plant.",
+  "group": "transpiration-stomata",
+  "question": "Leaves allow water to exit the plant.",
   "choices": [
    "True",
    "False"
@@ -4691,8 +4484,8 @@
   "difficulty": "easy",
   "type": "tf",
   "source": "new",
-  "group": "respiration-oxygen",
-  "question": "True or false: Cellular respiration releases oxygen into the air.",
+  "group": "photo-resp",
+  "question": "Cellular respiration releases oxygen into the air.",
   "choices": [
    "True",
    "False"
@@ -4707,6 +4500,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "water-movement",
   "question": "Osmosis is a special type of which other process?",
   "choices": [
    "Diffusion",
@@ -4723,8 +4517,8 @@
   "difficulty": "medium",
   "type": "tf",
   "source": "new",
-  "group": "osmosis-diffusion",
-  "question": "True or false: Osmosis is the movement of any particles from high to low concentration.",
+  "group": "water-movement",
+  "question": "Osmosis is the movement of any particles from high to low concentration.",
   "choices": [
    "True",
    "False"
@@ -4739,7 +4533,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "transpiration",
+  "group": "transpiration-stomata",
   "question": "Ava ties a clear plastic bag around some leaves on a plant. The next day, there are water drops inside the bag. Which process caused this?",
   "choices": [
    "Transpiration",
@@ -4756,6 +4550,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "water-movement",
   "question": "Noah puts a celery stalk in red-coloured water. Later, the red colour has moved up the thin tubes in the stem to the leaves. Which process helps pull the water up the thin tubes?",
   "choices": [
    "Capillary action",
@@ -4772,7 +4567,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "respiration-oxygen",
+  "group": "photo-resp",
   "question": "A plant lets oxygen into its cells and releases carbon dioxide. What is this gas exchange process called?",
   "choices": [
    "Cellular respiration",
@@ -4789,7 +4584,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "word-equations",
+  "group": "photo-resp",
   "question": "Which is the word equation for cellular respiration?",
   "choices": [
    "Sugar + Oxygen → Carbon Dioxide + Water + Energy",
@@ -4806,6 +4601,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "transpiration-stomata",
   "question": "What happens when the guard cells of a leaf absorb water?",
   "choices": [
    "They swell and open the stoma",
@@ -4822,6 +4618,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "seed-plant-leaves",
   "question": "Which plant structure takes in and releases oxygen and carbon dioxide?",
   "choices": [
    "Leaves",
@@ -4830,7 +4627,7 @@
    "Flowers"
   ],
   "answer": 0,
-  "explanation": "Leaves take in and release oxygen and carbon dioxide. They also make food and let water exit the plant."
+  "explanation": "Leaves take in and release oxygen and carbon dioxide. Roots, seeds and flowers do not do this job."
  },
  {
   "id": "sp-022",
@@ -4838,6 +4635,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "seed-plant-stem",
   "question": "A plant's stem is crushed in one spot, but the plant still stands up straight. A few days later, the leaves above the crushed spot wilt. Which job of the stem was blocked?",
   "choices": [
    "Carrying water and food",
@@ -4854,6 +4652,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "cones-or-flowers",
   "question": "A spruce tree has no flowers, but it still makes seeds. Which structure does it use to make its seeds?",
   "choices": [
    "Cones",
@@ -4886,7 +4685,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "osmosis-diffusion",
+  "group": "water-movement",
   "question": "Fertilizer particles in the soil are crowded where the farmer spread them. Slowly they spread out to where there are fewer particles. What is this movement called?",
   "choices": [
    "Diffusion",
@@ -4903,6 +4702,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "photo-resp",
   "question": "Photosynthesis stops at night. Which process does a plant still carry out at night to use its food?",
   "choices": [
    "Cellular respiration",
@@ -4935,6 +4735,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "seed-contents",
   "question": "Why do seed plants produce seeds?",
   "choices": [
    "To make new plants",
@@ -4951,7 +4752,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
-  "group": "water-up-three",
+  "group": "water-movement",
   "question": "Water is moved from the roots to the top of a plant by three processes working together. Which of these is NOT one of them?",
   "choices": [
    "Photosynthesis",
@@ -4968,7 +4769,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
-  "group": "word-equations",
+  "group": "photo-resp",
   "passage": "<table><tr><th>Process</th><th>Uses</th><th>Makes</th></tr><tr><td>Photosynthesis</td><td>carbon dioxide, water and the sun's energy</td><td><b>A</b> ________</td></tr><tr><td>Cellular respiration</td><td>sugar and oxygen</td><td><b>B</b> ________</td></tr></table>",
   "question": "Which choice correctly fills in blanks A and B?",
   "choices": [
@@ -4986,6 +4787,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "photo-resp",
   "question": "Maria leaves a healthy plant in a dark closet for three weeks. Why will the plant run low on food?",
   "choices": [
    "It cannot trap the sun's energy to make sugar",
@@ -4999,9 +4801,10 @@
  {
   "id": "sp-032",
   "section": "Plant Structures",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "root-jobs",
   "question": "A gardener accidentally cuts most of the roots of a tomato plant. The next day the plant is wilting and a light wind tips it over. Which two root jobs were lost?",
   "choices": [
    "Absorbing water and anchoring the plant",
@@ -5015,9 +4818,10 @@
  {
   "id": "sp-033",
   "section": "Plant Structures",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "seed-plant-stem",
   "passage": "Jayden made a list of the functions of a stem:<br>i. Provides a pathway for water and food<br>ii. Supports the leaves and reproductive structures<br>iii. Stores food, like a potato does<br>iv. Contains an embryo that grows into a new plant",
   "question": "Which item on Jayden's list is NOT a function of the stem?",
   "choices": [
@@ -5036,7 +4840,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
-  "group": "transpiration",
+  "group": "transpiration-stomata",
   "question": "On a hot, windy day, a plant loses a lot of water from its leaves. Which process is this, and where does the water leave?",
   "choices": [
    "Transpiration, through the stomata",
@@ -5053,7 +4857,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
-  "group": "osmosis-membrane",
+  "group": "water-movement",
   "passage": "Jordan made three flash cards:<br><b>Card 1:</b> Water particles are attracted to each other and to the sides of tiny tubes.<br><b>Card 2:</b> Particles move from an area of high concentration to an area of low concentration.<br><b>Card 3:</b> Water diffuses through a differentially permeable membrane.",
   "question": "Which answer names Jordan's three flash cards in order (1, 2, 3)?",
   "choices": [
@@ -5068,7 +4872,7 @@
  {
   "id": "sp-036",
   "section": "Plant Structures",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
   "question": "Which list shows the path water takes as it moves through a plant?",
@@ -5087,7 +4891,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
-  "group": "seed-plants",
+  "group": "seed-contents",
   "question": "A bean seed is planted and starts to grow. Before its first leaves open, where does the young plant get its food?",
   "choices": [
    "From the food supply stored in the seed",
@@ -5104,7 +4908,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
-  "group": "respiration-oxygen",
+  "group": "photo-resp",
   "question": "Sam says, \"Plants only take in carbon dioxide. They never need oxygen.\" Which fact shows Sam is wrong?",
   "choices": [
    "Cellular respiration lets oxygen into the cells",
@@ -5118,9 +4922,10 @@
  {
   "id": "sp-039",
   "section": "Plant Structures",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "root-jobs",
   "question": "Which structure is matched with the WRONG function?",
   "choices": [
    "Roots – produce food for the plant",
@@ -5137,6 +4942,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "group": "water-movement",
   "question": "A root cell already has more of a certain nutrient than the soil around it, but the plant still takes in more. Which process makes this possible?",
   "choices": [
    "Active transport",
@@ -5153,7 +4959,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "word-equations",
+  "group": "photo-resp",
   "question": "Which two things do leaves use in photosynthesis to make sugar?",
   "choices": [
    "Carbon dioxide and water",
@@ -5170,6 +4976,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "cones-or-flowers",
   "question": "Which two structures do the same job in different seed plants?",
   "choices": [
    "Flowers and cones",
@@ -5186,7 +4993,8 @@
   "difficulty": "easy",
   "type": "tf",
   "source": "new",
-  "question": "True or false: Each flower usually has both male and female parts for reproduction.",
+  "group": "seed-plant-flower",
+  "question": "Each flower usually has both male and female parts for reproduction.",
   "choices": [
    "True",
    "False"
@@ -5201,6 +5009,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "chlorophyll",
   "question": "The sun's energy is trapped in the leaves. What kind of energy is it changed into?",
   "choices": [
    "Chemical energy",
@@ -5217,7 +5026,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "osmosis-membrane",
+  "group": "water-movement",
   "question": "During osmosis, only some particles can pass through a barrier. What is this barrier called?",
   "choices": [
    "A differentially permeable membrane",
@@ -5234,6 +5043,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "seed-plant-stem",
   "question": "Most stems grow above the ground. How does this help the plant?",
   "choices": [
    "It holds the leaves up so they get enough light",
@@ -5243,6 +5053,194 @@
   ],
   "answer": 0,
   "explanation": "One job of the stem is to support the leaves so they get enough light. Growing above the ground holds the leaves up toward the sun."
+ },
+ {
+  "id": "sp-047",
+  "section": "Plant Processes",
+  "difficulty": "easy",
+  "type": "mc",
+  "source": "new",
+  "group": "photo-resp",
+  "question": "Which gas do leaves take in from the air to use in photosynthesis?",
+  "choices": [
+   "Carbon dioxide",
+   "Oxygen",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "answer": 0,
+  "explanation": "Leaves take in carbon dioxide and use it, with water and the sun's energy, to make sugar. Oxygen is the gas they give off."
+ },
+ {
+  "id": "sp-048",
+  "section": "Plant Processes",
+  "difficulty": "easy",
+  "type": "mc",
+  "source": "new",
+  "group": "photo-resp",
+  "question": "Which plant process can only happen when there is light?",
+  "choices": [
+   "Photosynthesis",
+   "Cellular respiration",
+   "Osmosis",
+   "Diffusion"
+  ],
+  "answer": 0,
+  "explanation": "Photosynthesis traps the sun's energy to make sugar, so it stops at night. Cellular respiration keeps going day and night."
+ },
+ {
+  "id": "sp-049",
+  "section": "Plant Processes",
+  "difficulty": "easy",
+  "type": "mc",
+  "source": "new",
+  "group": "transpiration-stomata",
+  "question": "Through which tiny openings in a leaf does carbon dioxide get in and water vapour get out?",
+  "choices": [
+   "Stomata",
+   "Root hairs",
+   "Xylem tubes",
+   "Chloroplasts"
+  ],
+  "answer": 0,
+  "explanation": "Guard cells open and close the stomata. When a stoma is open, carbon dioxide gets in and water vapour gets out."
+ },
+ {
+  "id": "sp-050",
+  "section": "Plant Processes",
+  "difficulty": "medium",
+  "type": "mc",
+  "source": "new",
+  "group": "water-movement",
+  "question": "A limp carrot stick is left in a glass of plain water. A few hours later it is firm again, because water moved into its cells through their membranes. Which process moved the water?",
+  "choices": [
+   "Osmosis",
+   "Transpiration",
+   "Photosynthesis",
+   "Active transport"
+  ],
+  "answer": 0,
+  "explanation": "Water moving through a cell membrane, from where there is more water to where there is less, is osmosis. The carrot's cells took in water and became firm."
+ },
+ {
+  "id": "sp-051",
+  "section": "Plant Processes",
+  "difficulty": "medium",
+  "type": "mc",
+  "source": "new",
+  "group": "water-movement",
+  "question": "Which statement correctly compares diffusion and osmosis?",
+  "choices": [
+   "Diffusion moves any kind of particle; osmosis moves only water through a membrane",
+   "Osmosis moves any kind of particle; diffusion moves only water through a membrane",
+   "Diffusion moves particles from low to high concentration; osmosis moves them from high to low",
+   "Diffusion needs energy from the plant; osmosis needs light from the sun"
+  ],
+  "answer": 0,
+  "explanation": "Both move from high concentration to low concentration. Diffusion is for any particles, and osmosis is the special kind of diffusion where only water passes through a differentially permeable membrane."
+ },
+ {
+  "id": "sp-052",
+  "section": "Plant Processes",
+  "difficulty": "hard",
+  "type": "mc",
+  "source": "new",
+  "group": "fertilizer",
+  "question": "Ben pours far too much chemical fertilizer around his tomato plant. Now the concentration of salts outside the root cells is much higher than inside them. Why does the plant start to wilt and \"burn\"?",
+  "choices": [
+   "Water moves out of the root cells by osmosis",
+   "Water moves into the root cells by osmosis",
+   "The salts block the sunlight from reaching the leaves",
+   "The roots use the salts to make too much sugar"
+  ],
+  "answer": 0,
+  "explanation": "With so much salt outside, there is less water outside the root cells than inside them. Osmosis moves water from high to low concentration, so water leaves the cells and the plant dries out."
+ },
+ {
+  "id": "sp-053",
+  "section": "Plant Processes",
+  "difficulty": "medium",
+  "type": "mc",
+  "source": "new",
+  "group": "water-movement",
+  "question": "Which statement correctly describes two of the processes that move water through a plant?",
+  "choices": [
+   "Capillary action helps pull water up the stem; transpiration is water evaporating from the leaves",
+   "Transpiration pulls water into the roots; capillary action lets water vapour out of the leaves",
+   "Capillary action makes sugar in the leaves; transpiration gives off oxygen into the air",
+   "Transpiration happens only in the roots; capillary action happens only inside the flowers"
+  ],
+  "answer": 0,
+  "explanation": "Water particles stick to each other and to the sides of the tiny tubes, so capillary action helps move water up the stem. Transpiration is the loss of water by evaporation from the leaves."
+ },
+ {
+  "id": "sp-054",
+  "section": "Plant Processes",
+  "difficulty": "medium",
+  "type": "mc",
+  "source": "new",
+  "group": "transpiration-stomata",
+  "question": "On a very hot afternoon, the guard cells in a leaf lose water and shrink, so the stoma closes. What happens while it is closed?",
+  "choices": [
+   "Less water vapour leaves the leaf",
+   "More water vapour leaves the leaf",
+   "More carbon dioxide enters the leaf",
+   "The leaf makes more chlorophyll"
+  ],
+  "answer": 0,
+  "explanation": "An open stoma lets carbon dioxide in and water vapour out. When the guard cells shrink and close it, less water vapour can escape, so the plant saves water."
+ },
+ {
+  "id": "sp-055",
+  "section": "Plant Processes",
+  "difficulty": "hard",
+  "type": "mc",
+  "source": "new",
+  "group": "photo-resp",
+  "question": "Which statement correctly compares photosynthesis and cellular respiration?",
+  "choices": [
+   "Photosynthesis makes sugar and needs light; cellular respiration uses sugar and also happens at night",
+   "Photosynthesis uses sugar and happens at night; cellular respiration makes sugar and needs light",
+   "Both processes make sugar, and both of them can only happen when there is light",
+   "Both processes take in oxygen, and both of them give off carbon dioxide into the air"
+  ],
+  "answer": 0,
+  "explanation": "Photosynthesis uses the sun's energy to make sugar, so it needs light. Cellular respiration uses that sugar to release energy, and it keeps going at night when photosynthesis stops."
+ },
+ {
+  "id": "sp-056",
+  "section": "Plant Processes",
+  "difficulty": "hard",
+  "type": "mc",
+  "source": "new",
+  "group": "water-movement",
+  "passage": "<p>Ella wrote four facts about how a plant moves water and nutrients:</p><p><b>1.</b> Water evaporates from the leaves.<br><b>2.</b> The roots use energy to take in nutrients.<br><b>3.</b> Water moves into the root cells through a membrane.<br><b>4.</b> Water particles stick to each other and to the sides of tiny tubes.</p>",
+  "question": "Which answer names the process for each fact, in order (1, 2, 3, 4)?",
+  "choices": [
+   "Transpiration, active transport, osmosis, capillary action",
+   "Transpiration, osmosis, active transport, capillary action",
+   "Capillary action, active transport, osmosis, transpiration",
+   "Transpiration, active transport, capillary action, osmosis"
+  ],
+  "answer": 0,
+  "explanation": "Losing water by evaporation is transpiration. Using energy to take in nutrients is active transport. Water crossing a membrane is osmosis. Water sticking to itself and to the tube walls is capillary action."
+ },
+ {
+  "id": "sp-057",
+  "section": "Plant Processes",
+  "difficulty": "hard",
+  "type": "mc",
+  "source": "new",
+  "group": "photo-resp",
+  "question": "A plant is sealed inside a clear jar and kept in a dark closet for two days. Which gas builds up in the jar, and why?",
+  "choices": [
+   "Carbon dioxide, because in the dark the plant only does cellular respiration",
+   "Oxygen, because in the dark the plant only carries out photosynthesis",
+   "Oxygen, because cellular respiration gives off oxygen into the jar's air",
+   "Carbon dioxide, because photosynthesis gives off carbon dioxide in the dark"
+  ],
+  "answer": 0,
+  "explanation": "With no light, photosynthesis stops, but cellular respiration keeps going. Cellular respiration takes in oxygen and releases carbon dioxide, so carbon dioxide builds up."
  },
  {
   "id": "su-001",
@@ -5267,7 +5265,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "yield-methods",
+  "group": "hydroponics",
   "question": "What is the name for growing plants without soil, in a water solution?",
   "choices": [
    "Irrigation",
@@ -5284,7 +5282,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "greenhouse",
+  "group": "greenhouse-vs-outdoor",
   "question": "A greenhouse is an example of",
   "choices": [
    "an artificial environment",
@@ -5299,16 +5297,18 @@
   "id": "su-004",
   "section": "Yield & Technology",
   "difficulty": "easy",
-  "type": "tf",
+  "type": "mc",
   "source": "new",
-  "question": "Adding fertilizer to a crop can increase its yield because it gives the plants more nutrients.",
+  "group": "fertilizer",
+  "question": "How does adding fertilizer to a field increase the yield of a crop?",
   "choices": [
-   "True",
-   "False"
+   "It gives the plants more nutrients",
+   "It removes weeds that compete with the crop",
+   "It gets rid of insects that eat the crop",
+   "It lets the crop grow without any soil"
   ],
   "answer": 0,
-  "shuffle": false,
-  "explanation": "Fertilizing adds nutrients to the soil, which helps plants grow and produce more."
+  "explanation": "Fertilizer adds nutrients to the soil, which helps the plants grow and produce more."
  },
  {
   "id": "su-005",
@@ -5316,7 +5316,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "yield-methods",
+  "group": "herbicide-pesticide",
   "question": "How does spraying a herbicide on a wheat field help increase the yield of the wheat?",
   "choices": [
    "It kills insects that eat the wheat",
@@ -5333,7 +5333,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "chemical-controls",
+  "group": "herbicide-pesticide",
   "question": "Pesticides that kill selected insects are also called",
   "choices": [
    "insecticides",
@@ -5350,7 +5350,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "greenhouse",
+  "group": "greenhouse-vs-outdoor",
   "question": "A grower in Alberta wants to grow tomatoes in January. Which technology would help the most?",
   "choices": [
    "Summer fallow",
@@ -5367,7 +5367,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "yield-methods",
+  "group": "herbicide-pesticide",
   "passage": "<p>Four students each describe a way to increase yield:</p><ul><li><b>Ana:</b> Get rid of the weeds growing in the crop.</li><li><b>Ben:</b> Grow lettuce with its roots in a water solution instead of soil.</li><li><b>Cara:</b> Get rid of the insects eating the leaves.</li><li><b>Dev:</b> Add nutrients to the soil before planting.</li></ul>",
   "question": "Which student is describing a herbicide, and which is describing a pesticide?",
   "choices": [
@@ -5377,7 +5377,7 @@
    "Herbicide: Ana; Pesticide: Ben"
   ],
   "answer": 0,
-  "explanation": "Herbicides get rid of unwanted plants (Ana's weeds) and pesticides get rid of insects that feed on crops (Cara). Ben describes hydroponics and Dev describes fertilizing."
+  "explanation": "Herbicides get rid of unwanted plants, like Ana's weeds. Pesticides get rid of insects that feed on crops, like the ones Cara describes."
  },
  {
   "id": "su-009",
@@ -5432,28 +5432,12 @@
   "explanation": "A variety is a subset of a species. It has special traits that make it different from other varieties."
  },
  {
-  "id": "su-012",
-  "section": "Selective Breeding",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "question": "How many varieties of apples are grown in the world?",
-  "choices": [
-   "Over 75",
-   "Over 750",
-   "Over 7500",
-   "Over 75 000"
-  ],
-  "answer": 2,
-  "explanation": "There are over 7500 varieties of apples in the world, and about 2500 of them are grown in North America."
- },
- {
   "id": "su-013",
   "section": "Selective Breeding",
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "breeding-vs-ge",
+  "group": "breeding",
   "question": "What is selective breeding?",
   "choices": [
    "Having plants with wanted traits reproduce",
@@ -5486,6 +5470,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "canola-superweed",
   "question": "Canola was developed by selective breeding from which plant?",
   "choices": [
    "Rapeseed",
@@ -5502,6 +5487,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "breeding-goals",
   "question": "A plant breeder develops a new variety of wheat that can survive cold Alberta winters. This wheat was bred for its",
   "choices": [
    "appearance",
@@ -5518,7 +5504,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "breeding-vs-ge",
+  "group": "breeding",
   "question": "How is genetic engineering different from selective breeding?",
   "choices": [
    "Genetic engineering chooses which plants reproduce; selective breeding changes genes inside a cell",
@@ -5535,16 +5521,16 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "breeding-vs-ge",
-  "question": "Which word is another name for genetic modification?",
+  "group": "breeding",
+  "question": "Changing a plant by going inside its cells and combining genetic material is called genetic modification. What is another name for it?",
   "choices": [
-   "Bioaccumulation",
+   "Genetic engineering",
+   "Selective breeding",
    "Biological control",
-   "Biodiversity",
-   "Biotechnology"
+   "Bioaccumulation"
   ],
-  "answer": 3,
-  "explanation": "Changing a plant's genes inside its cells is called genetic modification, genetic engineering or biotechnology."
+  "answer": 0,
+  "explanation": "Genetic modification and genetic engineering mean the same thing: scientists change or combine a plant's genes inside its cells."
  },
  {
   "id": "su-019",
@@ -5582,9 +5568,10 @@
  {
   "id": "su-021",
   "section": "Selective Breeding",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "breeding-goals",
   "question": "Which of these is NOT a trait that plant breeders usually try to develop?",
   "choices": [
    "Resisting diseases and insects",
@@ -5687,7 +5674,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "dandelion-features",
+  "group": "dandelion",
   "question": "Which dandelion feature helps it escape being cut by a lawn mower?",
   "choices": [
    "Its long taproot",
@@ -5720,7 +5707,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "chemical-controls",
+  "group": "herbicide-pesticide",
   "question": "A farmer sees a disease spreading on the leaves of his wheat. Which chemical should he use?",
   "choices": [
    "A herbicide",
@@ -5788,6 +5775,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "herbicide-pesticide",
   "question": "What is one disadvantage of using herbicides?",
   "choices": [
    "They can kill plants that animals eat",
@@ -6107,7 +6095,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "dandelion-features",
+  "group": "dandelion",
   "question": "How do a dandelion's broad leaves help it succeed as a weed?",
   "choices": [
    "They shade other plants close by",
@@ -6174,6 +6162,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "soil-saving-practices",
   "question": "Regular summer fallow was once used to control pests. What was its main drawback?",
   "choices": [
    "It led to damage of the soil",
@@ -6207,6 +6196,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "herbicide-pesticide",
   "question": "Pesticides get rid of insects that feed on crops. What is one disadvantage of using them?",
   "choices": [
    "They can also kill pollinators like bees",
@@ -6303,17 +6293,18 @@
   "id": "su-064",
   "section": "Sustainability",
   "difficulty": "easy",
-  "type": "tf",
+  "type": "mc",
   "source": "new",
   "group": "fewer-chemicals",
-  "question": "Cleaning farm equipment can help reduce the need for chemicals.",
+  "question": "How does cleaning farm equipment help reduce the need for chemicals?",
   "choices": [
-   "True",
-   "False"
+   "It stops weeds and pests from being carried to other fields",
+   "It adds nutrients back into the soil of each field it is used on",
+   "It kills the insects that are living on the crop",
+   "It makes the machines use less fuel each year"
   ],
   "answer": 0,
-  "shuffle": false,
-  "explanation": "Clean equipment is less likely to carry weeds and pests from one field to another, so fewer chemicals are needed."
+  "explanation": "Clean equipment does not carry weed seeds and pests from one field to the next, so fewer chemicals are needed."
  },
  {
   "id": "su-065",
@@ -6372,6 +6363,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "breeding-goals",
   "question": "Sweetheart cherries were developed at a research station in Summerland, B.C. They are an example of plants bred for their",
   "choices": [
    "appearance",
@@ -6405,7 +6397,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "breeding-vs-ge",
+  "group": "breeding",
   "question": "In genetic modification, genes from one plant are combined with genes from another plant. What is the result?",
   "choices": [
    "A new plant with characteristics from both plants",
@@ -6454,7 +6446,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "group": "dandelion-features",
+  "group": "dandelion",
   "question": "Which list describes features that help dandelions succeed as weeds?",
   "choices": [
    "Long taproot, broad leaves, seeds carried by wind",
@@ -6474,8 +6466,8 @@
   "group": "rotation-monoculture",
   "question": "Crop rotation helps the environment. How can it also help the farmer's business?",
   "choices": [
-   "It can raise yield by as much as 15%",
-   "It lets the farmer grow only one crop",
+   "It can raise the yield of the farmer's crops",
+   "It lets the farmer grow only one crop every year",
    "It removes the need to buy new seeds",
    "It means the farmer never has to plough"
   ],
@@ -6509,9 +6501,9 @@
   "question": "Thanks to selective breeding, canola crops are now more resistant to",
   "choices": [
    "diseases, drought and certain chemicals",
-   "frost, flooding and strong winds",
-   "salty soil, shade and hail",
-   "flooding, frost and soil erosion"
+   "frost, flooding and very strong winds",
+   "salty soil, deep shade and heavy hail",
+   "flooding, early frost and soil erosion"
   ],
   "answer": 0,
   "explanation": "Canola was bred from rapeseed. Canola crops are now more resistant to diseases, drought and even certain chemicals."
@@ -6532,23 +6524,6 @@
   ],
   "answer": 0,
   "explanation": "Jobs lost or created are both an economic consequence (money) and a social consequence (people). Environmental consequences are about pollution."
- },
- {
-  "id": "su-078",
-  "section": "Sustainability",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "group": "rotation-monoculture",
-  "question": "Crop rotation helps people as well as the soil. Which is one way it helps people?",
-  "choices": [
-   "It keeps the farm a safe place to work",
-   "It lets workers harvest one crop everywhere",
-   "It lets workers spray more pesticide",
-   "It means the farm never needs new seeds"
-  ],
-  "answer": 0,
-  "explanation": "The notes say crop rotation maintains a secure (safe) work environment for the grower and the workers."
  },
  {
   "id": "su-079",
@@ -6585,11 +6560,287 @@
   "explanation": "Long-term use of these chemicals can make pests resistant, kill off helpful species and pollute the soil and water."
  },
  {
+  "id": "su-081",
+  "section": "Selective Breeding",
+  "difficulty": "easy",
+  "type": "mc",
+  "source": "new",
+  "group": "breeding",
+  "question": "Every fall, Mai saves seeds only from her biggest, healthiest bean plants and plants them the next spring. What is she doing?",
+  "choices": [
+   "Selective breeding",
+   "Genetic engineering",
+   "Crop rotation",
+   "Vegetative reproduction"
+  ],
+  "answer": 0,
+  "explanation": "Mai chooses the plants with the traits she wants and lets only those plants reproduce. That is selective breeding."
+ },
+ {
+  "id": "su-082",
+  "section": "Selective Breeding",
+  "difficulty": "easy",
+  "type": "mc",
+  "source": "new",
+  "group": "breeding-goals",
+  "question": "Plant breeders often want \"hardiness\" in a new variety. What does hardiness mean?",
+  "choices": [
+   "Being able to withstand tough conditions, like cold winters",
+   "Producing much more food on each plant every year",
+   "Fighting off a disease, such as a fungus on the leaves",
+   "Having fruit that looks bright, shiny and colourful"
+  ],
+  "answer": 0,
+  "explanation": "Hardiness is a plant's ability to withstand certain environmental conditions, such as cold. More food per plant is yield, and fighting disease is disease resistance."
+ },
+ {
+  "id": "su-083",
+  "section": "Selective Breeding",
+  "difficulty": "medium",
+  "type": "mc",
+  "source": "new",
+  "group": "species-variety-trait",
+  "question": "Cherry tomatoes and beefsteak tomatoes are both tomatoes. Cherry tomatoes are small and sweet. In this example, what is a cherry tomato?",
+  "choices": [
+   "A variety",
+   "A species",
+   "A trait",
+   "A gene"
+  ],
+  "answer": 0,
+  "explanation": "All tomatoes belong to one species. A cherry tomato is a variety (a subset of that species), and being small and sweet are its traits."
+ },
+ {
+  "id": "su-084",
+  "section": "Selective Breeding",
+  "difficulty": "medium",
+  "type": "mc",
+  "source": "new",
+  "group": "breeding",
+  "question": "Which of these is an example of genetic engineering, not selective breeding?",
+  "choices": [
+   "Scientists combine genes from two different plants inside a cell",
+   "A farmer lets only her sweetest strawberry plants reproduce",
+   "A grower saves seeds from the wheat plants that survived winter",
+   "A gardener plants seeds from his largest pumpkins each spring"
+  ],
+  "answer": 0,
+  "explanation": "In genetic engineering, scientists go inside a plant's cells and combine genetic material. The other choices are selective breeding: people choose which plants reproduce."
+ },
+ {
+  "id": "su-085",
+  "section": "Selective Breeding",
+  "difficulty": "hard",
+  "type": "mc",
+  "source": "new",
+  "group": "breeding-goals",
+  "passage": "<p>Four new plant varieties were bred for different reasons.</p><table><tr><th>Variety</th><th>What makes it special</th></tr><tr><td>W</td><td>Survives very cold winters</td></tr><tr><td>X</td><td>Makes much more grain on each plant</td></tr><tr><td>Y</td><td>Is not harmed by a common fungus</td></tr><tr><td>Z</td><td>Has bright, shiny red fruit</td></tr></table>",
+  "question": "Which answer matches each variety with the reason it was bred?",
+  "choices": [
+   "W: hardiness; X: yield; Y: disease resistance; Z: appearance",
+   "W: yield; X: hardiness; Y: disease resistance; Z: appearance",
+   "W: hardiness; X: yield; Y: appearance; Z: disease resistance",
+   "W: disease resistance; X: yield; Y: hardiness; Z: appearance"
+  ],
+  "answer": 0,
+  "explanation": "Surviving cold is hardiness, more grain is yield, not being harmed by a fungus is disease resistance, and how the fruit looks is appearance."
+ },
+ {
+  "id": "su-086",
+  "section": "Selective Breeding",
+  "difficulty": "hard",
+  "type": "mc",
+  "source": "new",
+  "group": "breeding",
+  "passage": "<p><b>X:</b> Scientists move genes from one plant's cells into another plant's cells.<br><b>Y:</b> A grower lets only the sweetest strawberry plants reproduce.<br><b>Z:</b> A gardener grows an exact copy of a plant from a piece of its stem.</p>",
+  "question": "Which answer names the method used in X, Y and Z?",
+  "choices": [
+   "X: genetic engineering; Y: selective breeding; Z: vegetative reproduction",
+   "X: selective breeding; Y: genetic engineering; Z: vegetative reproduction",
+   "X: genetic engineering; Y: vegetative reproduction; Z: selective breeding",
+   "X: vegetative reproduction; Y: selective breeding; Z: genetic engineering"
+  ],
+  "answer": 0,
+  "explanation": "Changing genes inside cells is genetic engineering. Choosing which plants reproduce is selective breeding. Growing an exact copy from a piece of stem, with no seeds, is vegetative (asexual) reproduction."
+ },
+ {
+  "id": "su-087",
+  "section": "Selective Breeding",
+  "difficulty": "hard",
+  "type": "mc",
+  "source": "new",
+  "group": "breed-cross",
+  "question": "A farmer has one wheat plant that never gets a certain disease and another that gives lots of grain. She wants a new variety with BOTH traits. What should she do?",
+  "choices": [
+   "Move pollen between the two plants, then keep seeds from offspring that have both traits",
+   "Take a cutting from each plant and plant the two cuttings side by side in the field",
+   "Plant only the seeds from the high-yield plant and spray the field with fungicide",
+   "Graft a stem from one plant onto the other so the two plants grow together"
+  ],
+  "answer": 0,
+  "explanation": "Moving pollen by hand (artificial pollination) lets the two plants reproduce together. Choosing the offspring with both traits and letting them reproduce is selective breeding. Cuttings and grafts only copy one parent."
+ },
+ {
+  "id": "su-088",
+  "section": "Yield & Technology",
+  "difficulty": "easy",
+  "type": "mc",
+  "source": "new",
+  "group": "herbicide-pesticide",
+  "question": "How does spraying a pesticide on a crop help increase its yield?",
+  "choices": [
+   "It gets rid of insects that feed on the crop",
+   "It removes weeds that compete with the crop",
+   "It adds nutrients that the crop needs to grow",
+   "It lets the crop grow without any soil"
+  ],
+  "answer": 0,
+  "explanation": "Pesticides get rid of insects that feed on plants, so less of the crop is eaten and more is left to harvest."
+ },
+ {
+  "id": "su-089",
+  "section": "Yield & Technology",
+  "difficulty": "easy",
+  "type": "mc",
+  "source": "new",
+  "group": "greenhouse-vs-outdoor",
+  "question": "A greenhouse is an artificial environment. Which growing conditions can a grower control inside it?",
+  "choices": [
+   "Temperature, light and nutrients",
+   "Only the amount of rain that falls",
+   "Only the number of hours of daylight",
+   "None, because it uses outdoor weather"
+  ],
+  "answer": 0,
+  "explanation": "In a greenhouse, people control the temperature, light and nutrients, so the plants do not depend on the weather outside."
+ },
+ {
+  "id": "su-090",
+  "section": "Yield & Technology",
+  "difficulty": "easy",
+  "type": "mc",
+  "source": "new",
+  "group": "salinization-irrigation",
+  "question": "A farmer wants to grow crops in a very dry area. Which technology changes the environment to give the crops enough water?",
+  "choices": [
+   "Irrigation",
+   "Summer fallow",
+   "Monoculture",
+   "Selective breeding"
+  ],
+  "answer": 0,
+  "explanation": "Irrigation uses streams, canals, pipes and sprinklers to bring water to crops, so they can grow in dry areas."
+ },
+ {
+  "id": "su-091",
+  "section": "Yield & Technology",
+  "difficulty": "medium",
+  "type": "mc",
+  "source": "new",
+  "question": "Which list names ONLY ways that farmers increase the yield of their crops?",
+  "choices": [
+   "Fertilizing, spraying herbicides and using greenhouses",
+   "Fertilizing, letting weeds grow and using greenhouses",
+   "Using hydroponics, letting insects feed and fertilizing",
+   "Using greenhouses, over-ploughing and spraying pesticides"
+  ],
+  "answer": 0,
+  "explanation": "Fertilizing, spraying herbicides and pesticides, greenhouses and hydroponics all increase yield. Letting weeds or insects take over lowers yield, and over-ploughing damages the soil."
+ },
+ {
+  "id": "su-092",
+  "section": "Yield & Technology",
+  "difficulty": "medium",
+  "type": "mc",
+  "source": "new",
+  "group": "hydroponics",
+  "question": "A hydroponic lettuce farm has no soil at all. How do the lettuce plants get the nutrients they need?",
+  "choices": [
+   "Nutrients are mixed into the water around their roots",
+   "Their leaves take in nutrients from the air",
+   "They make all of their nutrients by photosynthesis",
+   "Their roots reach down into soil under the tanks"
+  ],
+  "answer": 0,
+  "explanation": "Hydroponics grows plants without soil, in a water solution. The nutrients the plants need are mixed into that water."
+ },
+ {
+  "id": "su-093",
+  "section": "Yield & Technology",
+  "difficulty": "medium",
+  "type": "mc",
+  "source": "new",
+  "group": "yield-useful-part",
+  "question": "A farmer grows canola for the oil that is pressed from its seeds. Which measurement best shows the yield of her crop?",
+  "choices": [
+   "The mass of seeds from each plant",
+   "The height of each canola plant",
+   "The number of flowers on each plant",
+   "The number of leaves on each plant"
+  ],
+  "answer": 0,
+  "explanation": "Yield is the amount of useful plant part per plant. Canola oil comes from the seeds, so the seeds are the useful part."
+ },
+ {
+  "id": "su-094",
+  "section": "Yield & Technology",
+  "difficulty": "hard",
+  "type": "mc",
+  "source": "new",
+  "group": "herbicide-pesticide",
+  "passage": "<p>A farmer has four problems:</p><p><b>1.</b> Weeds are crowding the crop.<br><b>2.</b> Insects are eating the leaves.<br><b>3.</b> The soil is low in nutrients.<br><b>4.</b> The growing season is too cold.</p>",
+  "question": "Which answer matches each problem with a technology that would help?",
+  "choices": [
+   "1: herbicide; 2: pesticide; 3: fertilizer; 4: greenhouse",
+   "1: pesticide; 2: herbicide; 3: fertilizer; 4: greenhouse",
+   "1: herbicide; 2: pesticide; 3: greenhouse; 4: fertilizer",
+   "1: fertilizer; 2: pesticide; 3: herbicide; 4: greenhouse"
+  ],
+  "answer": 0,
+  "explanation": "Herbicides get rid of weeds, pesticides get rid of insects, fertilizer adds nutrients, and a greenhouse lets the grower control the temperature."
+ },
+ {
+  "id": "su-095",
+  "section": "Yield & Technology",
+  "difficulty": "hard",
+  "type": "mc",
+  "source": "new",
+  "group": "yield-useful-part",
+  "passage": "<p>A farmer tested a new fertilizer on two plots of wheat.</p><table><tr><th></th><th>Plot A (no fertilizer)</th><th>Plot B (fertilizer)</th></tr><tr><td>Average plant height</td><td>80 cm</td><td>82 cm</td></tr><tr><td>Average grain per plant</td><td>2 g</td><td>3 g</td></tr></table>",
+  "question": "From the table you can conclude that",
+  "choices": [
+   "the fertilizer increased the yield of the wheat.",
+   "the fertilizer made the wheat plants much taller.",
+   "the fertilizer polluted the soil in Plot B.",
+   "wheat cannot grow at all without fertilizer."
+  ],
+  "answer": 0,
+  "explanation": "Yield is the amount of useful plant part per plant. Plot B made 3 g of grain per plant instead of 2 g, so the fertilizer raised the yield. The plants were only 2 cm taller, and the table says nothing about pollution."
+ },
+ {
+  "id": "su-096",
+  "section": "Yield & Technology",
+  "difficulty": "medium",
+  "type": "mc",
+  "source": "new",
+  "group": "hydroponics",
+  "question": "A grower in northern Alberta wants to grow lettuce all winter, with no soil. Which TWO technologies should she use together?",
+  "choices": [
+   "A greenhouse and hydroponics",
+   "Irrigation and summer fallow",
+   "Herbicides and crop rotation",
+   "A greenhouse and zero tillage"
+  ],
+  "answer": 0,
+  "explanation": "A greenhouse lets her control the temperature and light in winter, and hydroponics grows plants in a water solution without soil. In Canada, hydroponics is often done inside greenhouses."
+ },
+ {
   "id": "ur-001",
   "section": "Uses of Plants",
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "major-crops",
   "question": "Nearly 75% of the world's food supply is based on how many major crops?",
   "choices": [
    "Three",
@@ -6622,7 +6873,6 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "sugar-beet",
   "question": "About half of the world's sugar comes from which part of the sugar beet?",
   "choices": [
    "The leaves",
@@ -6639,6 +6889,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "fibre-def",
   "question": "What is fibre?",
   "choices": [
    "Plant tissue from stems, leaves, seeds or roots",
@@ -6655,6 +6906,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "flax-strength",
   "question": "Cotton fibres come from which part of the cotton plant?",
   "choices": [
    "The stem",
@@ -6671,6 +6923,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "rubber",
   "question": "Natural rubber comes from which tree?",
   "choices": [
    "Brazilian rubber tree",
@@ -6704,7 +6957,7 @@
   "difficulty": "easy",
   "type": "tf",
   "source": "new",
-  "question": "True or false: Over 7000 medicines contain ingredients made from plants.",
+  "question": "Over 7000 medicines contain ingredients made from plants.",
   "choices": [
    "True",
    "False"
@@ -6714,43 +6967,12 @@
   "explanation": "True. Many medicines, over 7000, use ingredients from plants. Herbal remedies like ginger tea are one example."
  },
  {
-  "id": "ur-009",
-  "section": "Uses of Plants",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "question": "Seaweed is used in soup broths and sushi. Which substance does seaweed contain?",
-  "choices": [
-   "Quinine",
-   "Iodine",
-   "Codeine",
-   "Ethanol"
-  ],
-  "answer": 1,
-  "explanation": "Seaweed contains iodine. It is used in soup broths and sushi."
- },
- {
-  "id": "ur-010",
-  "section": "Uses of Plants",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "question": "About 78% of vegetable oil is made from which crop?",
-  "choices": [
-   "Canola",
-   "Sugar beets",
-   "Cocoa",
-   "Seaweed"
-  ],
-  "answer": 0,
-  "explanation": "78% of vegetable oil comes from canola. The oil is pressed from canola seeds."
- },
- {
   "id": "ur-011",
   "section": "Managing Living Resources",
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "living-resource",
   "question": "What are living resources?",
   "choices": [
    "Rocks and minerals dug out of the ground",
@@ -6760,38 +6982,6 @@
   ],
   "answer": 2,
   "explanation": "Living resources are living things, such as trees, berry bushes and bison, that can be used for human needs."
- },
- {
-  "id": "ur-012",
-  "section": "Managing Living Resources",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "question": "About how much of the world's forests are in Canada?",
-  "choices": [
-   "About 1%",
-   "About 10%",
-   "About 50%",
-   "About 75%"
-  ],
-  "answer": 1,
-  "explanation": "Canada has about 10% of the world's forests."
- },
- {
-  "id": "ur-013",
-  "section": "Managing Living Resources",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "question": "In Alberta, the food industry earns more money than every other industry except one. Which one?",
-  "choices": [
-   "Oil and gas",
-   "Tourism",
-   "Fishing",
-   "Car making"
-  ],
-  "answer": 0,
-  "explanation": "The food industry in Alberta is second only to oil and gas in earnings. Alberta crops are worth almost $3 billion."
  },
  {
   "id": "ur-014",
@@ -6832,6 +7022,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "major-crops",
   "question": "Which list contains ONLY major world food crops?",
   "choices": [
    "Wheat, canola and cocoa",
@@ -6841,22 +7032,6 @@
   ],
   "answer": 1,
   "explanation": "The seven major crops are wheat, rice, maize (corn), potatoes, barley, cassava and sorghum. Wheat, rice and potatoes are all on that list."
- },
- {
-  "id": "ur-017",
-  "section": "Uses of Plants",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "question": "Alginate, agar and carrageenan are used to thicken foods like ice cream and jellies. Where do they come from?",
-  "choices": [
-   "Canola seeds",
-   "Seaweed",
-   "Cocoa beans",
-   "Sugar beet roots"
-  ],
-  "answer": 1,
-  "explanation": "Seaweed products such as alginate, agar and carrageenan are often used to thicken foods."
  },
  {
   "id": "ur-018",
@@ -6880,6 +7055,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "bark-uses",
   "question": "The Aboriginal people of the west coast wove cloth from the bark of which tree?",
   "choices": [
    "White birch",
@@ -6889,23 +7065,6 @@
   ],
   "answer": 2,
   "explanation": "West coast Aboriginal people wove cloth from the bark of the western red cedar tree. This is a use of plants for fibre."
- },
- {
-  "id": "ur-020",
-  "section": "Uses of Plants",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "group": "sugar-beet",
-  "question": "How is sugar made from sugar beets?",
-  "choices": [
-   "The leaves are dried, ground and boiled in water",
-   "The roots are shredded and heated in water",
-   "The seeds are pressed and the oil is dried",
-   "The stems are crushed and the juice is dried in the sun"
-  ],
-  "answer": 1,
-  "explanation": "The sugar is in the roots. The roots are shredded and heated in running water, and the clear liquid crystallizes into sugar."
  },
  {
   "id": "ur-021",
@@ -6929,6 +7088,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "flax-strength",
   "question": "Which plant has smooth, straight fibres from its stem that are two to three times stronger than cotton?",
   "choices": [
    "Hemp",
@@ -6937,8 +7097,7 @@
    "Western red cedar"
   ],
   "answer": 1,
-  "explanation": "Flax fibres come from the stem and are two to three times stronger than cotton. Flax is used for linen and linseed oil.",
-  "group": "flax-strength"
+  "explanation": "Flax fibres come from the stem and are two to three times stronger than cotton. Flax is used for linen and linseed oil."
  },
  {
   "id": "ur-023",
@@ -6946,7 +7105,7 @@
   "difficulty": "medium",
   "type": "tf",
   "source": "new",
-  "question": "True or false: Cotton is the oldest cultivated fibre plant in the world.",
+  "question": "Cotton is the oldest cultivated fibre plant in the world.",
   "choices": [
    "True",
    "False"
@@ -6961,6 +7120,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "synthetic",
   "question": "Which of these is a synthetic (manufactured) fibre?",
   "choices": [
    "Cotton",
@@ -6989,22 +7149,6 @@
   "explanation": "Ginger root tea is used to soothe an upset stomach. Quinine prevents malaria and codeine is used in cough medicine."
  },
  {
-  "id": "ur-026",
-  "section": "Uses of Plants",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "question": "Which pair correctly matches a plant material with the fuel it can make?",
-  "choices": [
-   "Sugar → ethanol, wood → methanol",
-   "Sugar → methanol, wood → ethanol",
-   "Sugar → coal, wood → ethanol",
-   "Sugar → methanol, wood → coal"
-  ],
-  "answer": 0,
-  "explanation": "Sugar can be turned into ethanol, and wood can make methanol, which is also called wood alcohol."
- },
- {
   "id": "ur-027",
   "section": "Uses of Plants",
   "difficulty": "medium",
@@ -7020,22 +7164,6 @@
   ],
   "answer": 2,
   "explanation": "Aloe, Aspirin and eucalyptus are all medicines. Plants are used for food, fibre, medicine and other products."
- },
- {
-  "id": "ur-028",
-  "section": "Uses of Plants",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "question": "Lubricants are oils that help machine parts move smoothly. Which plants provide oils used as lubricants?",
-  "choices": [
-   "Coconut and castor bean",
-   "Cotton and flax",
-   "Wheat and barley",
-   "Cocoa and sugar beet"
-  ],
-  "answer": 0,
-  "explanation": "Oils pressed from coconuts and castor beans are used as lubricants to help machine parts move smoothly."
  },
  {
   "id": "ur-029",
@@ -7059,6 +7187,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "forest-replant",
   "question": "A forester removes only some chosen trees from an area and leaves the rest standing. What is this called?",
   "choices": [
    "Clear cutting",
@@ -7102,23 +7231,6 @@
   "explanation": "Scientists, farmers and foresters work together to find better ways to manage our living resources."
  },
  {
-  "id": "ur-033",
-  "section": "Uses of Plants",
-  "difficulty": "hard",
-  "type": "mc",
-  "source": "new",
-  "question": "Which of these is NOT a reason that hemp is better for the environment?",
-  "choices": [
-   "It uses less land area than trees",
-   "It can be harvested in one year",
-   "It chokes out weeds naturally",
-   "Its fibres are two to three times stronger than cotton"
-  ],
-  "answer": 3,
-  "explanation": "Hemp uses less land than trees, is harvested in a year and chokes out weeds. Being two to three times stronger than cotton describes flax fibres, not hemp.",
-  "group": "flax-strength"
- },
- {
   "id": "ur-034",
   "section": "Uses of Plants",
   "difficulty": "medium",
@@ -7137,7 +7249,7 @@
  {
   "id": "ur-035",
   "section": "Managing Living Resources",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
   "passage": "Alberta has about <b>60 million hectares</b> of land. Over <b>20 million hectares</b> of it is now farmland.",
@@ -7158,6 +7270,7 @@
   "difficulty": "hard",
   "type": "mc",
   "source": "new",
+  "passage": "<p>Jordan counted the kinds of plants and animals in two areas. One area is a natural forest. The other is a field of wheat.</p><table><tr><th>Area</th><th>Kinds of plants</th><th>Kinds of animals</th></tr><tr><td>Area A</td><td>2</td><td>5</td></tr><tr><td>Area B</td><td>30</td><td>45</td></tr></table>",
   "question": "Which area is most likely the natural forest, and why?",
   "choices": [
    "Area B, because natural areas have more variety",
@@ -7166,8 +7279,7 @@
    "Area A, because a forest is only one kind of tree"
   ],
   "answer": 0,
-  "explanation": "A natural forest has many kinds of trees, shrubs, smaller plants and animals, so it has a higher diversity than a wheat field. Area B has the most variety.",
-  "passage": "<p>Jordan counted the kinds of plants and animals in two areas. One area is a natural forest. The other is a field of wheat.</p><table><tr><th>Area</th><th>Kinds of plants</th><th>Kinds of animals</th></tr><tr><td>Area A</td><td>2</td><td>5</td></tr><tr><td>Area B</td><td>30</td><td>45</td></tr></table>"
+  "explanation": "A natural forest has many kinds of trees, shrubs, smaller plants and animals, so it has a higher diversity than a wheat field. Area B has the most variety."
  },
  {
   "id": "ur-037",
@@ -7206,7 +7318,7 @@
  {
   "id": "ur-039",
   "section": "Uses of Plants",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
   "group": "medicine-pairs",
@@ -7226,6 +7338,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "synthetic",
   "question": "Maya's shirt label says \"100% polyester.\" Her friend's shirt label says \"100% cotton.\" Which statement is correct?",
   "choices": [
    "Both shirts are made of natural fibres from plant stems",
@@ -7242,6 +7355,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "rubber",
   "question": "Which statement about rubber is correct?",
   "choices": [
    "All rubber is now synthetic, so rubber trees are not needed",
@@ -7251,22 +7365,6 @@
   ],
   "answer": 1,
   "explanation": "Synthetic rubber is made from coal and oil by-products, but natural rubber from the Brazilian rubber tree is still an important ingredient."
- },
- {
-  "id": "ur-042",
-  "section": "Uses of Plants",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "question": "When chocolate is made, which step comes right after the cocoa beans are crushed?",
-  "choices": [
-   "The beans are roasted",
-   "The beans are shelled",
-   "Cocoa butter and cocoa powder are separated",
-   "The cocoa powder is mixed with milk"
-  ],
-  "answer": 2,
-  "explanation": "Cocoa beans are roasted, shelled, then crushed. Next the cocoa butter and cocoa powder are separated, and the powder is mixed with milk to make chocolate."
  },
  {
   "id": "ur-043",
@@ -7287,7 +7385,7 @@
  {
   "id": "ur-044",
   "section": "Uses of Plants",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "type": "mc",
   "source": "new",
   "group": "medicine-pairs",
@@ -7307,7 +7405,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "group": "spruce-scurvy",
+  "group": "medicine-pairs",
   "question": "Tea made from white spruce and hemlock was used to prevent which illness?",
   "choices": [
    "Scurvy",
@@ -7324,6 +7422,7 @@
   "difficulty": "easy",
   "type": "mc",
   "source": "new",
+  "group": "bark-uses",
   "question": "The bark of which tree has been used to ease pain?",
   "choices": [
    "White willow",
@@ -7340,7 +7439,8 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
-  "question": "Linen, linseed oil for paints and varnish, and printing inks are all made from which plant?",
+  "group": "flax-strength",
+  "question": "Linen cloth is made from the fibres of which plant?",
   "choices": [
    "Flax",
    "Cotton",
@@ -7348,7 +7448,7 @@
    "Canola"
   ],
   "answer": 0,
-  "explanation": "Flax fibre is used to make linen and linseed oil. Linseed oil is a drying oil used in paints, varnish and printing inks."
+  "explanation": "Linen is made from flax fibres, which are smooth, straight and come from the stem of the flax plant."
  },
  {
   "id": "ur-048",
@@ -7365,21 +7465,6 @@
   ],
   "answer": 0,
   "explanation": "A canoe carries people across water, so carving one from a tree uses plants for transportation."
- },
- {
-  "id": "ur-049",
-  "section": "Uses of Plants",
-  "difficulty": "easy",
-  "type": "tf",
-  "source": "new",
-  "question": "True or false: Softwood lumber from British Columbia is used as a building material in North America.",
-  "choices": [
-   "True",
-   "False"
-  ],
-  "answer": 0,
-  "shuffle": false,
-  "explanation": "True. The construction industry in North America uses softwood lumber from British Columbia to build things."
  },
  {
   "id": "ur-050",
@@ -7438,7 +7523,7 @@
   "difficulty": "easy",
   "type": "tf",
   "source": "new",
-  "question": "True or false: Canada grows less food than it uses, so it cannot export any crops.",
+  "question": "Canada grows less food than it uses, so it cannot export any crops.",
   "choices": [
    "True",
    "False"
@@ -7453,6 +7538,7 @@
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "living-resource",
   "question": "Which of these is an example of a living resource?",
   "choices": [
    "A herd of bison",
@@ -7498,54 +7584,6 @@
   "explanation": "Fires are natural in forests, so foresters try to make sure they burn in a controlled way as much as possible."
  },
  {
-  "id": "ur-057",
-  "section": "Uses of Plants",
-  "difficulty": "medium",
-  "type": "mc",
-  "source": "new",
-  "question": "Why are cotton fibres ideal for spinning into thread?",
-  "choices": [
-   "They have a gradual spiral, so they interlock when twisted",
-   "They are smooth and straight, so they slide past each other",
-   "They come from the stem and are very thick and stiff",
-   "They are short and fuzzy, like cotton batting"
-  ],
-  "answer": 0,
-  "explanation": "Cotton's silky fibres have a gradual spiral that makes them lock together when twisted, which is perfect for making thread."
- },
- {
-  "id": "ur-058",
-  "section": "Managing Living Resources",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "question": "Canada is a world leader in which kind of research?",
-  "choices": [
-   "Forestry and agricultural research",
-   "Space and rocket research",
-   "Ocean and weather research",
-   "Oil and mining research"
-  ],
-  "answer": 0,
-  "explanation": "Canada is a leader in forestry and agricultural research. This research helps us find better ways to manage our living resources."
- },
- {
-  "id": "ur-059",
-  "section": "Uses of Plants",
-  "difficulty": "hard",
-  "type": "mc",
-  "source": "new",
-  "question": "Hemp fibre has been used to make many products. Which of these was NOT made from hemp?",
-  "choices": [
-   "Early jeans",
-   "Ship sails",
-   "Ropes",
-   "Linen cloth"
-  ],
-  "answer": 3,
-  "explanation": "Early jeans, sails and ropes were made from hemp. Linen is made from flax fibres, which come from the flax stem."
- },
- {
   "id": "ur-060",
   "section": "Managing Living Resources",
   "difficulty": "hard",
@@ -7562,22 +7600,6 @@
   ],
   "answer": 0,
   "explanation": "Crowded young trees are thinned or pruned so they do not compete, and fertilizer is dropped from a helicopter to give the young trees more nutrients."
- },
- {
-  "id": "ur-061",
-  "section": "Uses of Plants",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "question": "Which two materials are burned to heat homes?",
-  "choices": [
-   "Wood and coal",
-   "Cotton and flax",
-   "Cocoa and sugar",
-   "Seaweed and aloe"
-  ],
-  "answer": 0,
-  "explanation": "Wood and coal are used to heat homes. Wood comes from trees, and coal is a fossil fuel."
  },
  {
   "id": "ur-062",
@@ -7597,27 +7619,12 @@
   "explanation": "Kinnikinick, also called buffalo berry, was used to treat kidney problems. Quinine prevents malaria and spruce tea prevents scurvy."
  },
  {
-  "id": "ur-063",
-  "section": "Managing Living Resources",
-  "difficulty": "easy",
-  "type": "mc",
-  "source": "new",
-  "question": "About how much are Alberta's crops worth each year?",
-  "choices": [
-   "Almost $3 thousand",
-   "Almost $3 million",
-   "Almost $3 billion",
-   "Almost $3 trillion"
-  ],
-  "answer": 2,
-  "explanation": "Alberta crops are worth almost $3 billion. That is why agriculture is such an important industry in Alberta."
- },
- {
   "id": "ur-064",
   "section": "Uses of Plants",
   "difficulty": "medium",
   "type": "mc",
   "source": "new",
+  "group": "fibre-def",
   "question": "Plant fibres are used to meet three human needs. Which three?",
   "choices": [
    "Clothing, paper and shelter",
@@ -7629,20 +7636,89 @@
   "explanation": "Fibre is plant tissue from stems, leaves, seeds or roots. People use plant fibres for clothing, paper and shelter."
  },
  {
-  "id": "ur-065",
-  "section": "Uses of Plants",
-  "difficulty": "hard",
+  "id": "ur-066",
+  "section": "Managing Living Resources",
+  "difficulty": "easy",
   "type": "mc",
   "source": "new",
-  "passage": "<p>A class wants to make posters from a plant fibre that lasts longer than ordinary paper and can be recycled up to seven times.</p>",
-  "question": "Based on the notes, which plant fibre should they choose?",
+  "group": "forest-replant",
+  "question": "Who sets the rules that foresters must follow when a forest is harvested?",
   "choices": [
-   "Hemp",
-   "Cotton",
-   "Flax",
-   "Western red cedar"
+   "Agencies that manage forest resources",
+   "The workers who replant the trees by hand",
+   "The companies that buy the lumber",
+   "The people who camp in the forest"
   ],
   "answer": 0,
-  "explanation": "Hemp lasts longer than paper and can be recycled up to seven times. That is one reason hemp is better for the environment."
+  "explanation": "Agencies that manage forest resources set the methods and regulations for harvesting. Foresters must follow these rules."
+ },
+ {
+  "id": "ur-067",
+  "section": "Uses of Plants",
+  "difficulty": "easy",
+  "type": "mc",
+  "source": "new",
+  "group": "fibre-def",
+  "question": "Which of these uses a plant for FIBRE?",
+  "choices": [
+   "Making paper from wood pulp",
+   "Eating a bowl of rice for lunch",
+   "Using a plant to make cough medicine",
+   "Burning wood to heat a home"
+  ],
+  "answer": 0,
+  "explanation": "Fibre is plant tissue used to make things like paper, clothing and lumber. Rice is food, cough medicine is a medicine use, and burning wood is a fuel use."
+ },
+ {
+  "id": "ur-068",
+  "section": "Uses of Plants",
+  "difficulty": "medium",
+  "type": "mc",
+  "source": "new",
+  "group": "flax-strength",
+  "passage": "A farmer grows flax. She sells the seeds to a food company, and she sells the stems to a company that makes linen cloth.",
+  "question": "Which statement about her flax crop is correct?",
+  "choices": [
+   "The seeds are a food use, and the stems are a fibre use",
+   "The seeds are a fibre use, and the stems are a food use",
+   "Both the seeds and the stems are fibre uses of flax",
+   "Both the seeds and the stems are food uses of flax"
+  ],
+  "answer": 0,
+  "explanation": "Flax is a food and fibre crop. The seeds are eaten, and the strong fibres from the stem are made into linen."
+ },
+ {
+  "id": "ur-069",
+  "section": "Uses of Plants",
+  "difficulty": "medium",
+  "type": "mc",
+  "source": "new",
+  "group": "medicine-pairs",
+  "question": "Which of these is NOT a use of plants as medicine?",
+  "choices": [
+   "Rope made from hemp fibres",
+   "Tea from white spruce to prevent scurvy",
+   "Quinine from the cinchona tree for malaria",
+   "Codeine from the poppy in cough medicine"
+  ],
+  "answer": 0,
+  "explanation": "Rope is a fibre use of plants. Spruce tea, quinine and codeine are all medicines that come from plants."
+ },
+ {
+  "id": "ur-070",
+  "section": "Uses of Plants",
+  "difficulty": "medium",
+  "type": "mc",
+  "source": "new",
+  "group": "plant-use-groups",
+  "question": "Which list contains ONLY plant products used for fibre?",
+  "choices": [
+   "Cotton, rope and lumber",
+   "Cotton, aloe and rope",
+   "Peas, rope and lumber",
+   "Rubber, glue and lumber"
+  ],
+  "answer": 0,
+  "explanation": "Cotton, rope and lumber are all made from plant fibre. Aloe is a medicine, peas are food, and rubber and glue are other products."
  }
 ]

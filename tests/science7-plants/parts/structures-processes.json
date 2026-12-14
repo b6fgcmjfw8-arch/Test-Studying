@@ -5,6 +5,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "cones-or-flowers",
     "question": "Which group of plants is the largest group of plants in the world?",
     "choices": [
       "Seed plants",
@@ -21,6 +22,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "root-jobs",
     "question": "Which plant structure absorbs water from the soil and anchors the plant?",
     "choices": [
       "Roots",
@@ -37,6 +39,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "seed-plant-leaves",
     "question": "Which plant structure produces food for the plant?",
     "choices": [
       "Leaves",
@@ -53,7 +56,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
-    "group": "seed-plants",
+    "group": "seed-contents",
     "question": "What two things are found inside a seed?",
     "choices": [
       "An embryo and a food supply",
@@ -70,6 +73,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "chlorophyll",
     "question": "What is the name of the green pigment in leaves?",
     "choices": [
       "Chlorophyll",
@@ -86,7 +90,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
-    "group": "transpiration",
+    "group": "transpiration-stomata",
     "question": "What is the loss of water from a plant through evaporation called?",
     "choices": [
       "Transpiration",
@@ -103,7 +107,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
-    "group": "photosynthesis-oxygen",
+    "group": "photo-resp",
     "question": "During photosynthesis, which gas do leaves give off?",
     "choices": [
       "Oxygen",
@@ -120,6 +124,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "water-movement",
     "question": "Which process uses energy to move nutrients in and out of a plant?",
     "choices": [
       "Active transport",
@@ -136,6 +141,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "seed-plant-stem",
     "question": "Which plant structure provides a pathway for water and food to move through the plant?",
     "choices": [
       "Stem",
@@ -152,6 +158,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "seed-plant-flower",
     "question": "What is the main job of a flower?",
     "choices": [
       "Reproduction",
@@ -168,6 +175,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "cones-or-flowers",
     "question": "Seed plants have roots, stems, leaves, and either flowers or ____.",
     "choices": [
       "Cones",
@@ -184,7 +192,8 @@
     "difficulty": "easy",
     "type": "tf",
     "source": "new",
-    "question": "True or false: Leaves allow water to exit the plant.",
+    "group": "transpiration-stomata",
+    "question": "Leaves allow water to exit the plant.",
     "choices": [
       "True",
       "False"
@@ -199,8 +208,8 @@
     "difficulty": "easy",
     "type": "tf",
     "source": "new",
-    "group": "respiration-oxygen",
-    "question": "True or false: Cellular respiration releases oxygen into the air.",
+    "group": "photo-resp",
+    "question": "Cellular respiration releases oxygen into the air.",
     "choices": [
       "True",
       "False"
@@ -215,6 +224,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "water-movement",
     "question": "Osmosis is a special type of which other process?",
     "choices": [
       "Diffusion",
@@ -231,8 +241,8 @@
     "difficulty": "medium",
     "type": "tf",
     "source": "new",
-    "group": "osmosis-diffusion",
-    "question": "True or false: Osmosis is the movement of any particles from high to low concentration.",
+    "group": "water-movement",
+    "question": "Osmosis is the movement of any particles from high to low concentration.",
     "choices": [
       "True",
       "False"
@@ -247,7 +257,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "transpiration",
+    "group": "transpiration-stomata",
     "question": "Ava ties a clear plastic bag around some leaves on a plant. The next day, there are water drops inside the bag. Which process caused this?",
     "choices": [
       "Transpiration",
@@ -264,6 +274,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "water-movement",
     "question": "Noah puts a celery stalk in red-coloured water. Later, the red colour has moved up the thin tubes in the stem to the leaves. Which process helps pull the water up the thin tubes?",
     "choices": [
       "Capillary action",
@@ -280,7 +291,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "respiration-oxygen",
+    "group": "photo-resp",
     "question": "A plant lets oxygen into its cells and releases carbon dioxide. What is this gas exchange process called?",
     "choices": [
       "Cellular respiration",
@@ -297,7 +308,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "word-equations",
+    "group": "photo-resp",
     "question": "Which is the word equation for cellular respiration?",
     "choices": [
       "Sugar + Oxygen → Carbon Dioxide + Water + Energy",
@@ -314,6 +325,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "transpiration-stomata",
     "question": "What happens when the guard cells of a leaf absorb water?",
     "choices": [
       "They swell and open the stoma",
@@ -330,6 +342,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "seed-plant-leaves",
     "question": "Which plant structure takes in and releases oxygen and carbon dioxide?",
     "choices": [
       "Leaves",
@@ -338,7 +351,7 @@
       "Flowers"
     ],
     "answer": 0,
-    "explanation": "Leaves take in and release oxygen and carbon dioxide. They also make food and let water exit the plant."
+    "explanation": "Leaves take in and release oxygen and carbon dioxide. Roots, seeds and flowers do not do this job."
   },
   {
     "id": "sp-022",
@@ -346,6 +359,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "seed-plant-stem",
     "question": "A plant's stem is crushed in one spot, but the plant still stands up straight. A few days later, the leaves above the crushed spot wilt. Which job of the stem was blocked?",
     "choices": [
       "Carrying water and food",
@@ -362,6 +376,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "cones-or-flowers",
     "question": "A spruce tree has no flowers, but it still makes seeds. Which structure does it use to make its seeds?",
     "choices": [
       "Cones",
@@ -394,7 +409,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "osmosis-diffusion",
+    "group": "water-movement",
     "question": "Fertilizer particles in the soil are crowded where the farmer spread them. Slowly they spread out to where there are fewer particles. What is this movement called?",
     "choices": [
       "Diffusion",
@@ -411,6 +426,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "photo-resp",
     "question": "Photosynthesis stops at night. Which process does a plant still carry out at night to use its food?",
     "choices": [
       "Cellular respiration",
@@ -443,6 +459,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "seed-contents",
     "question": "Why do seed plants produce seeds?",
     "choices": [
       "To make new plants",
@@ -459,7 +476,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
-    "group": "water-up-three",
+    "group": "water-movement",
     "question": "Water is moved from the roots to the top of a plant by three processes working together. Which of these is NOT one of them?",
     "choices": [
       "Photosynthesis",
@@ -476,7 +493,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
-    "group": "word-equations",
+    "group": "photo-resp",
     "passage": "<table><tr><th>Process</th><th>Uses</th><th>Makes</th></tr><tr><td>Photosynthesis</td><td>carbon dioxide, water and the sun's energy</td><td><b>A</b> ________</td></tr><tr><td>Cellular respiration</td><td>sugar and oxygen</td><td><b>B</b> ________</td></tr></table>",
     "question": "Which choice correctly fills in blanks A and B?",
     "choices": [
@@ -494,6 +511,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "photo-resp",
     "question": "Maria leaves a healthy plant in a dark closet for three weeks. Why will the plant run low on food?",
     "choices": [
       "It cannot trap the sun's energy to make sugar",
@@ -507,9 +525,10 @@
   {
     "id": "sp-032",
     "section": "Plant Structures",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "root-jobs",
     "question": "A gardener accidentally cuts most of the roots of a tomato plant. The next day the plant is wilting and a light wind tips it over. Which two root jobs were lost?",
     "choices": [
       "Absorbing water and anchoring the plant",
@@ -523,9 +542,10 @@
   {
     "id": "sp-033",
     "section": "Plant Structures",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "seed-plant-stem",
     "passage": "Jayden made a list of the functions of a stem:<br>i. Provides a pathway for water and food<br>ii. Supports the leaves and reproductive structures<br>iii. Stores food, like a potato does<br>iv. Contains an embryo that grows into a new plant",
     "question": "Which item on Jayden's list is NOT a function of the stem?",
     "choices": [
@@ -544,7 +564,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
-    "group": "transpiration",
+    "group": "transpiration-stomata",
     "question": "On a hot, windy day, a plant loses a lot of water from its leaves. Which process is this, and where does the water leave?",
     "choices": [
       "Transpiration, through the stomata",
@@ -561,7 +581,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
-    "group": "osmosis-membrane",
+    "group": "water-movement",
     "passage": "Jordan made three flash cards:<br><b>Card 1:</b> Water particles are attracted to each other and to the sides of tiny tubes.<br><b>Card 2:</b> Particles move from an area of high concentration to an area of low concentration.<br><b>Card 3:</b> Water diffuses through a differentially permeable membrane.",
     "question": "Which answer names Jordan's three flash cards in order (1, 2, 3)?",
     "choices": [
@@ -576,7 +596,7 @@
   {
     "id": "sp-036",
     "section": "Plant Structures",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "new",
     "question": "Which list shows the path water takes as it moves through a plant?",
@@ -595,7 +615,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
-    "group": "seed-plants",
+    "group": "seed-contents",
     "question": "A bean seed is planted and starts to grow. Before its first leaves open, where does the young plant get its food?",
     "choices": [
       "From the food supply stored in the seed",
@@ -612,7 +632,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
-    "group": "respiration-oxygen",
+    "group": "photo-resp",
     "question": "Sam says, \"Plants only take in carbon dioxide. They never need oxygen.\" Which fact shows Sam is wrong?",
     "choices": [
       "Cellular respiration lets oxygen into the cells",
@@ -626,9 +646,10 @@
   {
     "id": "sp-039",
     "section": "Plant Structures",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "root-jobs",
     "question": "Which structure is matched with the WRONG function?",
     "choices": [
       "Roots – produce food for the plant",
@@ -645,6 +666,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "water-movement",
     "question": "A root cell already has more of a certain nutrient than the soil around it, but the plant still takes in more. Which process makes this possible?",
     "choices": [
       "Active transport",
@@ -661,7 +683,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "group": "word-equations",
+    "group": "photo-resp",
     "question": "Which two things do leaves use in photosynthesis to make sugar?",
     "choices": [
       "Carbon dioxide and water",
@@ -678,6 +700,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "cones-or-flowers",
     "question": "Which two structures do the same job in different seed plants?",
     "choices": [
       "Flowers and cones",
@@ -694,7 +717,8 @@
     "difficulty": "easy",
     "type": "tf",
     "source": "new",
-    "question": "True or false: Each flower usually has both male and female parts for reproduction.",
+    "group": "seed-plant-flower",
+    "question": "Each flower usually has both male and female parts for reproduction.",
     "choices": [
       "True",
       "False"
@@ -709,6 +733,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "chlorophyll",
     "question": "The sun's energy is trapped in the leaves. What kind of energy is it changed into?",
     "choices": [
       "Chemical energy",
@@ -725,7 +750,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
-    "group": "osmosis-membrane",
+    "group": "water-movement",
     "question": "During osmosis, only some particles can pass through a barrier. What is this barrier called?",
     "choices": [
       "A differentially permeable membrane",
@@ -742,6 +767,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "seed-plant-stem",
     "question": "Most stems grow above the ground. How does this help the plant?",
     "choices": [
       "It holds the leaves up so they get enough light",
@@ -751,5 +777,193 @@
     ],
     "answer": 0,
     "explanation": "One job of the stem is to support the leaves so they get enough light. Growing above the ground holds the leaves up toward the sun."
+  },
+  {
+    "id": "sp-047",
+    "section": "Plant Processes",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "photo-resp",
+    "question": "Which gas do leaves take in from the air to use in photosynthesis?",
+    "choices": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen"
+    ],
+    "answer": 0,
+    "explanation": "Leaves take in carbon dioxide and use it, with water and the sun's energy, to make sugar. Oxygen is the gas they give off."
+  },
+  {
+    "id": "sp-048",
+    "section": "Plant Processes",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "photo-resp",
+    "question": "Which plant process can only happen when there is light?",
+    "choices": [
+      "Photosynthesis",
+      "Cellular respiration",
+      "Osmosis",
+      "Diffusion"
+    ],
+    "answer": 0,
+    "explanation": "Photosynthesis traps the sun's energy to make sugar, so it stops at night. Cellular respiration keeps going day and night."
+  },
+  {
+    "id": "sp-049",
+    "section": "Plant Processes",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "transpiration-stomata",
+    "question": "Through which tiny openings in a leaf does carbon dioxide get in and water vapour get out?",
+    "choices": [
+      "Stomata",
+      "Root hairs",
+      "Xylem tubes",
+      "Chloroplasts"
+    ],
+    "answer": 0,
+    "explanation": "Guard cells open and close the stomata. When a stoma is open, carbon dioxide gets in and water vapour gets out."
+  },
+  {
+    "id": "sp-050",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "water-movement",
+    "question": "A limp carrot stick is left in a glass of plain water. A few hours later it is firm again, because water moved into its cells through their membranes. Which process moved the water?",
+    "choices": [
+      "Osmosis",
+      "Transpiration",
+      "Photosynthesis",
+      "Active transport"
+    ],
+    "answer": 0,
+    "explanation": "Water moving through a cell membrane, from where there is more water to where there is less, is osmosis. The carrot's cells took in water and became firm."
+  },
+  {
+    "id": "sp-051",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "water-movement",
+    "question": "Which statement correctly compares diffusion and osmosis?",
+    "choices": [
+      "Diffusion moves any kind of particle; osmosis moves only water through a membrane",
+      "Osmosis moves any kind of particle; diffusion moves only water through a membrane",
+      "Diffusion moves particles from low to high concentration; osmosis moves them from high to low",
+      "Diffusion needs energy from the plant; osmosis needs light from the sun"
+    ],
+    "answer": 0,
+    "explanation": "Both move from high concentration to low concentration. Diffusion is for any particles, and osmosis is the special kind of diffusion where only water passes through a differentially permeable membrane."
+  },
+  {
+    "id": "sp-052",
+    "section": "Plant Processes",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "fertilizer",
+    "question": "Ben pours far too much chemical fertilizer around his tomato plant. Now the concentration of salts outside the root cells is much higher than inside them. Why does the plant start to wilt and \"burn\"?",
+    "choices": [
+      "Water moves out of the root cells by osmosis",
+      "Water moves into the root cells by osmosis",
+      "The salts block the sunlight from reaching the leaves",
+      "The roots use the salts to make too much sugar"
+    ],
+    "answer": 0,
+    "explanation": "With so much salt outside, there is less water outside the root cells than inside them. Osmosis moves water from high to low concentration, so water leaves the cells and the plant dries out."
+  },
+  {
+    "id": "sp-053",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "water-movement",
+    "question": "Which statement correctly describes two of the processes that move water through a plant?",
+    "choices": [
+      "Capillary action helps pull water up the stem; transpiration is water evaporating from the leaves",
+      "Transpiration pulls water into the roots; capillary action lets water vapour out of the leaves",
+      "Capillary action makes sugar in the leaves; transpiration gives off oxygen into the air",
+      "Transpiration happens only in the roots; capillary action happens only inside the flowers"
+    ],
+    "answer": 0,
+    "explanation": "Water particles stick to each other and to the sides of the tiny tubes, so capillary action helps move water up the stem. Transpiration is the loss of water by evaporation from the leaves."
+  },
+  {
+    "id": "sp-054",
+    "section": "Plant Processes",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "transpiration-stomata",
+    "question": "On a very hot afternoon, the guard cells in a leaf lose water and shrink, so the stoma closes. What happens while it is closed?",
+    "choices": [
+      "Less water vapour leaves the leaf",
+      "More water vapour leaves the leaf",
+      "More carbon dioxide enters the leaf",
+      "The leaf makes more chlorophyll"
+    ],
+    "answer": 0,
+    "explanation": "An open stoma lets carbon dioxide in and water vapour out. When the guard cells shrink and close it, less water vapour can escape, so the plant saves water."
+  },
+  {
+    "id": "sp-055",
+    "section": "Plant Processes",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "photo-resp",
+    "question": "Which statement correctly compares photosynthesis and cellular respiration?",
+    "choices": [
+      "Photosynthesis makes sugar and needs light; cellular respiration uses sugar and also happens at night",
+      "Photosynthesis uses sugar and happens at night; cellular respiration makes sugar and needs light",
+      "Both processes make sugar, and both of them can only happen when there is light",
+      "Both processes take in oxygen, and both of them give off carbon dioxide into the air"
+    ],
+    "answer": 0,
+    "explanation": "Photosynthesis uses the sun's energy to make sugar, so it needs light. Cellular respiration uses that sugar to release energy, and it keeps going at night when photosynthesis stops."
+  },
+  {
+    "id": "sp-056",
+    "section": "Plant Processes",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "water-movement",
+    "passage": "<p>Ella wrote four facts about how a plant moves water and nutrients:</p><p><b>1.</b> Water evaporates from the leaves.<br><b>2.</b> The roots use energy to take in nutrients.<br><b>3.</b> Water moves into the root cells through a membrane.<br><b>4.</b> Water particles stick to each other and to the sides of tiny tubes.</p>",
+    "question": "Which answer names the process for each fact, in order (1, 2, 3, 4)?",
+    "choices": [
+      "Transpiration, active transport, osmosis, capillary action",
+      "Transpiration, osmosis, active transport, capillary action",
+      "Capillary action, active transport, osmosis, transpiration",
+      "Transpiration, active transport, capillary action, osmosis"
+    ],
+    "answer": 0,
+    "explanation": "Losing water by evaporation is transpiration. Using energy to take in nutrients is active transport. Water crossing a membrane is osmosis. Water sticking to itself and to the tube walls is capillary action."
+  },
+  {
+    "id": "sp-057",
+    "section": "Plant Processes",
+    "difficulty": "hard",
+    "type": "mc",
+    "source": "new",
+    "group": "photo-resp",
+    "question": "A plant is sealed inside a clear jar and kept in a dark closet for two days. Which gas builds up in the jar, and why?",
+    "choices": [
+      "Carbon dioxide, because in the dark the plant only does cellular respiration",
+      "Oxygen, because in the dark the plant only carries out photosynthesis",
+      "Oxygen, because cellular respiration gives off oxygen into the jar's air",
+      "Carbon dioxide, because photosynthesis gives off carbon dioxide in the dark"
+    ],
+    "answer": 0,
+    "explanation": "With no light, photosynthesis stops, but cellular respiration keeps going. Cellular respiration takes in oxygen and releases carbon dioxide, so carbon dioxide builds up."
   }
 ]

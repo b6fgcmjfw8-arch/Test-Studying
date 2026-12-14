@@ -3,19 +3,26 @@
 
 const PREFIX = 'tsq.v1.';
 const MAX_HISTORY = 300;
-const memory = new Map(); // fallback when localStorage is unavailable
+// Fallback when localStorage can't be written (storage full, private mode, blocked by a setting).
+// Anything that failed to save lives here for the rest of the page load, and is read FIRST, so a
+// stale copy still sitting in localStorage never hides the newer value.
+const memory = new Map();
+let persistent = true;
 
 function rawGet(key) {
+  if (memory.has(key)) return memory.get(key);
   try {
     return window.localStorage.getItem(PREFIX + key);
   } catch {
-    return memory.has(key) ? memory.get(key) : null;
+    return null;
   }
 }
 function rawSet(key, value) {
   try {
     window.localStorage.setItem(PREFIX + key, value);
+    memory.delete(key);
   } catch {
+    persistent = false;
     memory.set(key, value);
   }
 }
@@ -27,6 +34,16 @@ function rawDel(key) {
   }
   memory.delete(key);
 }
+
+// Probe once at start-up so the app can say "scores can't be saved on this device".
+try {
+  window.localStorage.setItem(PREFIX + 'probe', '1');
+  window.localStorage.removeItem(PREFIX + 'probe');
+} catch {
+  persistent = false;
+}
+/** False when this browser won't keep scores after the page closes. */
+export const canSave = () => persistent;
 
 function get(key, fallback) {
   const s = rawGet(key);

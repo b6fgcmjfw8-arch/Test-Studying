@@ -2,9 +2,10 @@
   {
     "id": "rv-001",
     "section": "Soil Practices",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "review-mc",
+    "group": "six-nutrients",
     "question": "Which of the following nutrients is not an essential nutrient for plants?",
     "choices": [
       "Calcium",
@@ -21,7 +22,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "review-mc",
-    "group": "photosynthesis-oxygen",
+    "group": "photo-resp",
     "question": "Plants play a major role in the oxygen cycle because of the following process:",
     "choices": [
       "Osmosis",
@@ -38,6 +39,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "review-mc",
+    "group": "flower-parts",
     "question": "Pollen is to the Anther, as Ovules are to the ____",
     "choices": [
       "Anther",
@@ -54,6 +56,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "review-mc",
+    "group": "chlorophyll",
     "question": "The small green units floating around a plant cell are responsible for converting light energy into chemical energy through photosynthesis. What are they?",
     "choices": [
       "Stomata",
@@ -70,6 +73,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "review-mc",
+    "group": "vegetative",
     "question": "The process of snipping a branch from a plant and immersing it in a glass of water allowing it to grow roots, it is part of what vegetative reproduction technique?",
     "choices": [
       "Grafting",
@@ -86,6 +90,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "review-mc",
+    "group": "hydroponics",
     "question": "Growing plants inside a greenhouse using pipes and pumps that pump nutrient rich water is a form of:",
     "choices": [
       "Plowing",
@@ -102,6 +107,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "review-mc",
+    "group": "soil-types",
     "question": "A soil that is a good balance between mineral and organic particles is:",
     "choices": [
       "Clay soil",
@@ -110,7 +116,7 @@
       "Sandy soil"
     ],
     "answer": 2,
-    "explanation": "Loam soil has a balance of mineral particles and organic matter, so it has lots of nutrients for plants."
+    "explanation": "Loam soil has a balance of mineral particles and organic matter, so it has lots of nutrients for plants. Humus is the decayed matter inside soil, not a type of soil."
   },
   {
     "id": "rv-008",
@@ -135,6 +141,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "review-mc",
+    "group": "species-variety-trait",
     "question": "________ distinguishes plants from other variety of plants",
     "choices": [
       "Yield",
@@ -151,6 +158,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "review-mc",
+    "group": "soil-types",
     "question": "This type of soil is dark brown and absorbs water well",
     "choices": [
       "Clay Soil",
@@ -159,7 +167,7 @@
       "Humus Soil"
     ],
     "answer": 1,
-    "explanation": "In the notes' soil table, loam is the soil that is dark brown or black and absorbs water very well. Humus is the partly decayed organic matter found inside soil, not one of the three soil types (sandy, clay, loam)."
+    "explanation": "Loam is the soil that is dark brown or black and absorbs water very well. Humus is partly decayed organic matter in the soil, not one of the three soil types (sandy, clay, loam)."
   },
   {
     "id": "rv-011",
@@ -183,6 +191,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "review-mc",
+    "group": "breeding",
     "question": "The process which combines genetic material to create a desired characteristic in an organism is called:",
     "choices": [
       "Gene diversity",
@@ -199,7 +208,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "review-mc",
-    "group": "photosynthesis-oxygen",
+    "group": "photo-resp",
     "question": "Which process do plants undertake to create oxygen.",
     "choices": [
       "Osmosis",
@@ -216,6 +225,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "review-mc",
+    "group": "fertilizer",
     "question": "Too much ___________ ____________ can cause the plant to burn from high concentration of salts outside the plant cell",
     "choices": [
       "Abiotic fertilizer",
@@ -266,7 +276,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "review-mc",
-    "group": "selective-breeding-term",
+    "group": "breeding",
     "question": "Modern day strawberries are a lot larger than the strawberries found in the wild. Over time farmers have selected to breed strawberries that are large. This is called",
     "choices": [
       "Cross Breeding",
@@ -283,6 +293,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "review-mc",
+    "group": "rotation-monoculture",
     "question": "In order to make money farmers grow one particular crop in an area, this is called:",
     "choices": [
       "Unicrops",
@@ -299,6 +310,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "review-mc",
+    "group": "species-variety-trait",
     "question": "A group of organisms that all have similar appearance, anatomy, and physiology due to common ancestry are called?",
     "choices": [
       "subgroup",
@@ -315,7 +327,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "review-mc",
-    "group": "osmosis-diffusion",
+    "group": "water-movement",
     "question": "Osmosis is the movement of:",
     "choices": [
       "Particles - from a high concentration to low concentration",
@@ -332,7 +344,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "review-mc",
-    "group": "osmosis-diffusion",
+    "group": "water-movement",
     "question": "Diffusion is the movement of:",
     "choices": [
       "Particles - from a high concentration to low concentration",
@@ -349,7 +361,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "review-mc",
-    "group": "water-up-three",
+    "group": "water-movement",
     "question": "The three processes that allow water to be drawn up a plant stem are:",
     "choices": [
       "Stomata, Osmosis, Transpiration",
@@ -366,7 +378,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "review-mc",
-    "group": "selective-breeding-term",
+    "group": "breeding",
     "question": "A plant that is selected because it is more resistant to disease is an example of?",
     "choices": [
       "Personal preference",
@@ -383,6 +395,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "review-mc",
+    "group": "clearing-land",
     "question": "Before planting a brand new crop farmers will clear the land, how does this increase the yield of the crop?",
     "choices": [
       "Increases soil nutrients",
@@ -399,6 +412,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "review-mc",
+    "group": "rotation-monoculture",
     "question": "When farmers plant a different crop in a particular field every year to let the soil build up nutrients and reduce harmful bacteria in the soil it is called:",
     "choices": [
       "Crop rotation",
@@ -415,6 +429,7 @@
     "difficulty": "medium",
     "type": "tf",
     "source": "review-mc",
+    "group": "transpiration-stomata",
     "question": "Stomata are small holes on the bottom of leaves that allow water to enter the plant",
     "choices": [
       "True",
@@ -430,6 +445,7 @@
     "difficulty": "easy",
     "type": "tf",
     "source": "review-mc",
+    "group": "seed-contents",
     "question": "Plant embryos are part of the seed",
     "choices": [
       "True",
@@ -445,6 +461,7 @@
     "difficulty": "medium",
     "type": "tf",
     "source": "review-mc",
+    "group": "organic-chem",
     "question": "Farmers can control the exact amount of nutrients in organic fertilizer",
     "choices": [
       "True",
@@ -476,6 +493,7 @@
     "difficulty": "easy",
     "type": "tf",
     "source": "review-mc",
+    "group": "salinization-irrigation",
     "question": "Irrigation is the act of using streams, pipes, pumps and sprinklers to transport water to areas where it is needed",
     "choices": [
       "True",

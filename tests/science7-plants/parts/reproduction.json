@@ -37,6 +37,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "seed-contents",
     "question": "Which part of a seed is the young living plant?",
     "choices": [
       "Embryo",
@@ -69,6 +70,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
     "question": "Which flower part is brightly coloured to attract insects and birds?",
     "choices": [
       "Sepal",
@@ -85,6 +87,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
     "question": "In a flower, where is pollen produced and stored?",
     "choices": [
       "In the stigma",
@@ -93,8 +96,7 @@
       "In the sepal"
     ],
     "answer": 2,
-    "explanation": "The anther sits on top of the filament and is where pollen is produced and stored.",
-    "group": "flower-functions"
+    "explanation": "The anther sits on top of the filament and is where pollen is produced and stored."
   },
   {
     "id": "rp-007",
@@ -102,6 +104,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
     "question": "What is the male reproductive organ of a flower called?",
     "choices": [
       "Stamen",
@@ -110,8 +113,7 @@
       "Ovule"
     ],
     "answer": 0,
-    "explanation": "The stamen is the male part of the flower. It is made of the anther and the filament.",
-    "group": "stamen-pistil"
+    "explanation": "The stamen is the male part of the flower. It is made of the anther and the filament."
   },
   {
     "id": "rp-008",
@@ -119,6 +121,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "bee-pollinator",
     "question": "Which insect spreads pollen over more crops than any other insect?",
     "choices": [
       "The butterfly",
@@ -135,6 +138,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "dispersal",
     "question": "What is seed dispersal?",
     "choices": [
       "Joining pollen and the ovary in a flower",
@@ -151,6 +155,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "cones",
     "question": "In cone-bearing trees, what carries pollen from the male cones to the female cones?",
     "choices": [
       "Bees",
@@ -159,8 +164,7 @@
       "Birds"
     ],
     "answer": 2,
-    "explanation": "Cone-bearing trees rely on the wind to carry their pollen grains to the female cones.",
-    "group": "wind-pollen"
+    "explanation": "Cone-bearing trees rely on the wind to carry their pollen grains to the female cones."
   },
   {
     "id": "rp-011",
@@ -168,6 +172,7 @@
     "difficulty": "easy",
     "type": "tf",
     "source": "new",
+    "group": "flower-parts",
     "question": "Pollination is the joining of pollen and ovary.",
     "choices": [
       "True",
@@ -175,7 +180,7 @@
     ],
     "answer": 0,
     "shuffle": false,
-    "explanation": "True. Pollination joins the pollen (male) with the ovary (female), where the ovules are found."
+    "explanation": "True. Pollen lands on the stigma, a pollen tube grows down to an ovule inside the ovary, and cells from the pollen grain move into the ovule."
   },
   {
     "id": "rp-012",
@@ -183,6 +188,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "vegetative",
     "question": "Strawberry plants grow long stems along the ground that take root and form new plants. What are these stems called?",
     "choices": [
       "Runners",
@@ -199,6 +205,7 @@
     "difficulty": "easy",
     "type": "tf",
     "source": "new",
+    "group": "vegetative",
     "question": "Plants made by vegetative reproduction are genetically different from their parent plant.",
     "choices": [
       "True",
@@ -214,6 +221,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
     "question": "Why do flowers have colour, scent and nectar?",
     "choices": [
       "To protect the flower before it opens",
@@ -230,6 +238,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "life-stages",
     "question": "Which statement best describes the seedling stage?",
     "choices": [
       "It produces cones or seeds",
@@ -238,8 +247,7 @@
       "It is covered by a hard seed coat"
     ],
     "answer": 1,
-    "explanation": "In the seedling stage the plant grows very fast and makes its own food by photosynthesis.",
-    "group": "life-stages"
+    "explanation": "In the seedling stage the plant grows very fast and makes its own food by photosynthesis."
   },
   {
     "id": "rp-016",
@@ -247,6 +255,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "life-stages",
     "question": "When is a seed plant considered to be an adult?",
     "choices": [
       "When its first leaves push above the soil",
@@ -255,8 +264,7 @@
       "When it produces cones or seeds"
     ],
     "answer": 3,
-    "explanation": "A plant is an adult when it produces reproductive structures, either cones or seeds.",
-    "group": "life-stages"
+    "explanation": "A plant is an adult when it produces reproductive structures, either cones or seeds."
   },
   {
     "id": "rp-017",
@@ -264,6 +272,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "seed-contents",
     "question": "What is the job of the cotyledon in a seed?",
     "choices": [
       "It is the food supply for the young plant",
@@ -272,8 +281,7 @@
       "It captures pollen grains"
     ],
     "answer": 0,
-    "explanation": "The cotyledon is the seed's food supply. It feeds the embryo until the seedling can make its own food.",
-    "group": "seed-parts"
+    "explanation": "The cotyledon is the seed's food supply. It feeds the embryo until the seedling can make its own food."
   },
   {
     "id": "rp-018",
@@ -281,6 +289,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
     "question": "Which flower part is the sticky 'lip' of the pistil that captures pollen grains?",
     "choices": [
       "Anther",
@@ -297,6 +306,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
     "question": "What are ovules?",
     "choices": [
       "Cases containing male reproductive cells",
@@ -313,6 +323,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
     "question": "What is the job of the sepals on a flower?",
     "choices": [
       "They protect the flower before it opens",
@@ -321,8 +332,7 @@
       "They produce and store the pollen grains"
     ],
     "answer": 0,
-    "explanation": "Sepals are green and protect the flower before it opens. Afterward they sit underneath the flower.",
-    "group": "flower-functions"
+    "explanation": "Sepals are green and protect the flower before it opens. Afterward they sit underneath the flower."
   },
   {
     "id": "rp-021",
@@ -330,6 +340,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
     "question": "Which group lists only parts of the pistil?",
     "choices": [
       "Anther, filament, pollen",
@@ -346,6 +357,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
     "question": "After a pollen grain lands on the stigma, what grows down to the ovule?",
     "choices": [
       "A filament",
@@ -354,8 +366,7 @@
       "A root hair"
     ],
     "answer": 1,
-    "explanation": "The pollen grain grows a pollen tube down from the stigma to the ovule. Cells travel through this tube to the ovule.",
-    "group": "pollen-tube"
+    "explanation": "The pollen grain grows a pollen tube down from the stigma to the ovule. Cells travel through this tube to the ovule."
   },
   {
     "id": "rp-023",
@@ -363,6 +374,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
     "question": "After pollination, what does the ovule grow into?",
     "choices": [
       "A pollen grain",
@@ -371,8 +383,7 @@
       "A seed"
     ],
     "answer": 3,
-    "explanation": "Once cells from the pollen reach the ovule, the ovule grows into a seed.",
-    "group": "pollen-tube"
+    "explanation": "Once cells from the pollen reach the ovule, the ovule grows into a seed."
   },
   {
     "id": "rp-024",
@@ -380,6 +391,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "self-cross",
     "question": "A bee carries pollen from a flower on one apple tree to a flower on a different apple tree. What is this called?",
     "choices": [
       "Self-pollination",
@@ -388,24 +400,7 @@
       "Vegetative reproduction"
     ],
     "answer": 1,
-    "explanation": "When pollen moves from one plant to a different plant, it is cross-pollination. Self-pollination uses pollen from the same plant.",
-    "group": "self-cross"
-  },
-  {
-    "id": "rp-025",
-    "section": "Reproduction & Life Cycle",
-    "difficulty": "medium",
-    "type": "mc",
-    "source": "new",
-    "question": "Gladioli can grow new plants from a swollen underground stem. What is this structure called?",
-    "choices": [
-      "A runner",
-      "A rhizome",
-      "A corm",
-      "A sucker"
-    ],
-    "answer": 2,
-    "explanation": "Gladioli reproduce from corms. A corm is a stem part that can grow buds and roots for new plants."
+    "explanation": "When pollen moves from one plant to a different plant, it is cross-pollination. Self-pollination uses pollen from the same plant."
   },
   {
     "id": "rp-026",
@@ -413,6 +408,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "vegetative",
     "question": "Cattails spread by growing horizontal stems that produce new plants. What are these stems called?",
     "choices": [
       "Rhizomes",
@@ -429,6 +425,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "vegetative",
     "question": "What are new plants that grow from the roots of a parent plant called?",
     "choices": [
       "Runners",
@@ -437,8 +434,7 @@
       "Suckers"
     ],
     "answer": 3,
-    "explanation": "Plants that reproduce from their roots make suckers. Runners, corms and rhizomes come from stems instead.",
-    "group": "suckers"
+    "explanation": "Plants that reproduce from their roots make suckers. Runners, corms and rhizomes come from stems instead."
   },
   {
     "id": "rp-028",
@@ -446,6 +442,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "vegetative",
     "question": "Which statement describes grafting?",
     "choices": [
       "Planting a small piece of stem with a few leaves so it grows roots",
@@ -462,6 +459,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "vegetative",
     "question": "Which type of reproduction produces seeds and fruits from specialized cells of two plants?",
     "choices": [
       "Vegetative reproduction",
@@ -478,6 +476,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "cones",
     "question": "On a pine tree, where do the pollen grains develop?",
     "choices": [
       "On the smaller male cones",
@@ -491,9 +490,10 @@
   {
     "id": "rp-031",
     "section": "Reproduction & Life Cycle",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "dispersal",
     "question": "Which of these is NOT a way that seeds are dispersed?",
     "choices": [
       "Fire",
@@ -510,6 +510,8 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
+    "passage": "<b>W:</b> The ovule grows into a seed.<br><b>X:</b> A pollen grain lands on the stigma.<br><b>Y:</b> Cells move from the pollen grain to the ovule.<br><b>Z:</b> A pollen tube grows down to the ovule.",
     "question": "The steps of pollination above are mixed up. Which order is correct?",
     "choices": [
       "X, Z, Y, W",
@@ -518,17 +520,16 @@
       "X, W, Z, Y"
     ],
     "answer": 0,
-    "explanation": "First pollen lands on the stigma (X), then a pollen tube grows to the ovule (Z). Cells travel through the tube to the ovule (Y), and then the ovule grows into a seed (W).",
-    "group": "pollen-tube",
-    "passage": "<b>W:</b> The ovule grows into a seed.<br><b>X:</b> A pollen grain lands on the stigma.<br><b>Y:</b> Cells move from the pollen grain to the ovule.<br><b>Z:</b> A pollen tube grows down to the ovule.",
-    "shuffle": true
+    "shuffle": true,
+    "explanation": "First pollen lands on the stigma (X), then a pollen tube grows to the ovule (Z). Cells travel through the tube to the ovule (Y), and then the ovule grows into a seed (W)."
   },
   {
     "id": "rp-033",
     "section": "Reproduction & Life Cycle",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "germination-needs",
     "passage": "Maria planted bean seeds in a pot of dry soil and kept it in a warm, sunny room. She forgot to water it. After two weeks, nothing had sprouted.",
     "question": "Why didn't Maria's seeds germinate?",
     "choices": [
@@ -546,6 +547,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "vegetative",
     "question": "A farmer has one apple tree that grows the best apples. She wants new trees that are exactly the same as this tree. What should she do?",
     "choices": [
       "Plant seeds from that tree's apples",
@@ -562,6 +564,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "cones",
     "question": "Which statement about reproduction in cone-bearing trees is correct?",
     "choices": [
       "Bees carry pollen from male cones to female cones",
@@ -578,6 +581,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
     "passage": "<p>Jacob made this table of flower parts and their jobs:</p><table><tr><th>Flower part</th><th>Function</th></tr><tr><td>Anther</td><td>Where pollen is produced and stored</td></tr><tr><td>Filament</td><td>Stalk that supports the stigma</td></tr><tr><td>Ovary</td><td>Swollen base of the pistil</td></tr><tr><td>Sepal</td><td>Protects the flower before it opens</td></tr></table>",
     "question": "Jacob's table has one mistake. Which flower part has the WRONG function beside it?",
     "choices": [
@@ -587,8 +591,7 @@
       "Sepal"
     ],
     "answer": 1,
-    "explanation": "The filament is the stalk that supports the anther, not the stigma. The style is the stalk that supports the stigma.",
-    "group": "flower-functions"
+    "explanation": "The filament is the stalk that supports the anther, not the stigma. The style is the stalk that supports the stigma."
   },
   {
     "id": "rp-037",
@@ -596,6 +599,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "vegetative",
     "question": "Which of these is NOT an example of vegetative (asexual) reproduction?",
     "choices": [
       "A strawberry plant growing runners",
@@ -612,6 +616,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "vegetative",
     "question": "Liam sees small new plants coming up from the roots of a shrub in his yard. What are they, and how do they compare to the shrub?",
     "choices": [
       "Suckers that are genetically identical to the shrub",
@@ -620,8 +625,7 @@
       "Seedlings that are genetically different from the shrub"
     ],
     "answer": 0,
-    "explanation": "New plants that grow from roots are suckers. Like all vegetative reproduction, they are genetically identical to the parent.",
-    "group": "suckers"
+    "explanation": "New plants that grow from roots are suckers. Like all vegetative reproduction, they are genetically identical to the parent."
   },
   {
     "id": "rp-039",
@@ -646,6 +650,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "seed-survival",
     "passage": "The longest-lasting seed on record was frozen for over 10,000 years. When it was finally given the right conditions, it sprouted and even flowered.",
     "question": "What does this record show about seeds?",
     "choices": [
@@ -655,8 +660,7 @@
       "Frozen seeds can sprout but never grow into adult plants"
     ],
     "answer": 1,
-    "explanation": "The notes say how long a seed stays alive depends on the conditions it experiences. This seed stayed inactive while frozen, then germinated and even flowered once conditions were right.",
-    "group": "seed-survival"
+    "explanation": "The notes say how long a seed stays alive depends on the conditions it experiences. This seed stayed inactive while frozen, then germinated and even flowered once conditions were right."
   },
   {
     "id": "rp-041",
@@ -664,8 +668,9 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "seed-survival",
     "passage": "In a field, seeds lying on the ground survived a cold night in early fall. Later, during a very long and very cold winter, many of the seeds died.",
-    "question": "Which idea from the notes best explains what happened?",
+    "question": "Which idea best explains what happened?",
     "choices": [
       "Any cold temperature kills seeds right away",
       "Seeds die once they become warm and moist",
@@ -673,8 +678,7 @@
       "Seeds can only stay alive for a few days"
     ],
     "answer": 2,
-    "explanation": "The notes say it is not just cold that kills seeds, but prolonged (long) exposure to cold. A short cold snap did little harm.",
-    "group": "seed-survival"
+    "explanation": "It is not just cold that kills seeds, but long (prolonged) exposure to cold. One cold night did little harm, but the long winter killed many seeds."
   },
   {
     "id": "rp-042",
@@ -682,6 +686,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "breed-cross",
     "question": "Scientists move pollen by hand from a wheat plant that survives cold winters to a wheat plant with a high yield. What are they doing, and why?",
     "choices": [
       "Artificial pollination, to breed a variety for a purpose",
@@ -698,6 +703,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "cones",
     "question": "What is a cone?",
     "choices": [
       "The part of a tree with a series of woody scales",
@@ -709,27 +715,12 @@
     "explanation": "A cone is the part of a cone-bearing tree that has a series of woody scales. The female cones hold the ovules on their scales."
   },
   {
-    "id": "rp-044",
-    "section": "Reproduction & Life Cycle",
-    "difficulty": "easy",
-    "type": "mc",
-    "source": "new",
-    "question": "When do the female cones of pine trees open and release their seeds?",
-    "choices": [
-      "In the fall or winter",
-      "In early spring",
-      "In the middle of summer",
-      "The same week pollen lands"
-    ],
-    "answer": 0,
-    "explanation": "Female pine cones mature, open and release their seeds in the fall or winter months. The whole process takes at least two years."
-  },
-  {
     "id": "rp-045",
     "section": "Reproduction & Life Cycle",
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "vegetative",
     "question": "A flattened stem breaks off a cactus, lands on the ground and grows into a new cactus. What kind of reproduction is this?",
     "choices": [
       "Sexual reproduction",
@@ -746,6 +737,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "vegetative",
     "question": "Which of these describes a cutting?",
     "choices": [
       "A stem that grows along the ground and takes root",
@@ -762,6 +754,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "dispersal",
     "question": "Burrs full of seeds stick to a dog's fur. Later they fall off in a yard far away. What is this an example of?",
     "choices": [
       "Pollination",
@@ -778,6 +771,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "self-cross",
     "question": "Pollen from a flower's anther lands on the stigma of that same flower. What is this called?",
     "choices": [
       "Cross-pollination",
@@ -786,8 +780,7 @@
       "Germination"
     ],
     "answer": 1,
-    "explanation": "When pollen reaches the stigma of the same flower or plant, it is self-pollination. Cross-pollination uses pollen from a different plant.",
-    "group": "self-cross"
+    "explanation": "When pollen reaches the stigma of the same flower or plant, it is self-pollination. Cross-pollination uses pollen from a different plant."
   },
   {
     "id": "rp-049",
@@ -795,6 +788,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
     "question": "A hummingbird drinks nectar from a flower. Pollen sticks to it and is carried to the next flower it visits. What is the hummingbird acting as?",
     "choices": [
       "A seed disperser",
@@ -811,7 +805,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
-    "group": "seed-parts",
+    "group": "seed-contents",
     "question": "Kai soaks a bean seed and peels off its thin outer skin, the seed coat. What is the job of the seed coat?",
     "choices": [
       "It feeds the young plant",
@@ -823,26 +817,12 @@
     "explanation": "A seed has three parts: the embryo (young plant), the cotyledon (food supply) and the seed coat. The seed coat is the outer covering that protects the parts inside."
   },
   {
-    "id": "rp-051",
-    "section": "Reproduction & Life Cycle",
-    "difficulty": "easy",
-    "type": "tf",
-    "source": "new",
-    "question": "In pine trees, the whole process of making and releasing seeds takes at least two years.",
-    "choices": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "shuffle": false,
-    "explanation": "True. The notes say the whole cone process takes at least two years, ending when the female cones open and release their seeds in fall or winter."
-  },
-  {
     "id": "rp-052",
     "section": "Reproduction & Life Cycle",
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "dispersal",
     "passage": "A robin eats berries from a bush in Ana's yard. The next spring, a small bush of the same kind sprouts in a field far away.",
     "question": "Which steps best explain how the new bush got there?",
     "choices": [
@@ -860,6 +840,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
     "question": "What is the name of the tiny case that holds the male reproductive cells of a flower?",
     "choices": [
       "Pollen grain",
@@ -871,27 +852,12 @@
     "explanation": "Pollen grains are cases that contain male reproductive cells. They are made in the anther and carried to the stigma."
   },
   {
-    "id": "rp-054",
-    "section": "Reproduction & Life Cycle",
-    "difficulty": "medium",
-    "type": "mc",
-    "source": "new",
-    "question": "A plant makes new plants using runners. What is this type of vegetative reproduction called?",
-    "choices": [
-      "Layering",
-      "Fragmentation",
-      "Grafting",
-      "Cuttings"
-    ],
-    "answer": 0,
-    "explanation": "Making new plants with runners, like strawberries do, is called layering. Fragmentation uses buds and root systems, and cuttings are small pieces of stem with a few leaves."
-  },
-  {
     "id": "rp-055",
     "section": "Reproduction & Life Cycle",
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
     "question": "What is the female reproductive organ of a flower called?",
     "choices": [
       "Pistil",
@@ -900,25 +866,7 @@
       "Sepal"
     ],
     "answer": 0,
-    "explanation": "The pistil is the female part of the flower. It is made of the stigma, the style and the ovary.",
-    "group": "stamen-pistil"
-  },
-  {
-    "id": "rp-056",
-    "section": "Reproduction & Life Cycle",
-    "difficulty": "easy",
-    "type": "mc",
-    "source": "new",
-    "group": "flower-functions",
-    "question": "What is the swollen base of the pistil called?",
-    "choices": [
-      "Ovary",
-      "Stigma",
-      "Style",
-      "Anther"
-    ],
-    "answer": 0,
-    "explanation": "The ovary is the swollen base of the pistil. It contains the ovules, which hold the female reproductive cells."
+    "explanation": "The pistil is the female part of the flower. It is made of the stigma, the style and the ovary."
   },
   {
     "id": "rp-057",
@@ -926,15 +874,15 @@
     "difficulty": "medium",
     "type": "tf",
     "source": "new",
-    "shuffle": false,
+    "group": "cones",
     "question": "Only animals, such as bees and birds, can carry pollen from one plant to another.",
     "choices": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation": "False. Wind can carry pollen too. In cone-bearing trees, the wind carries pollen grains from the male cones to the female cones.",
-    "group": "wind-pollen"
+    "shuffle": false,
+    "explanation": "False. Wind can carry pollen too. In cone-bearing trees, the wind carries pollen grains from the male cones to the female cones."
   },
   {
     "id": "rp-058",
@@ -942,6 +890,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "dispersal",
     "question": "Fluffy dandelion seeds from Sam's yard end up sprouting in a neighbour's lawn. What most likely dispersed them?",
     "choices": [
       "Wind",
@@ -958,6 +907,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "flower-parts",
     "question": "Nora removes the pistil from a flower before it opens. What can that flower no longer do?",
     "choices": [
       "Make seeds",
@@ -974,7 +924,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
-    "group": "flower-functions",
+    "group": "flower-parts",
     "question": "Which flower part is the thin stalk that supports the anther?",
     "choices": [
       "Filament",
@@ -986,28 +936,12 @@
     "explanation": "The filament is the stalk that holds up the anther. Together, the filament and anther make the stamen, the male organ."
   },
   {
-    "id": "rp-061",
-    "section": "Reproduction & Life Cycle",
-    "difficulty": "medium",
-    "type": "mc",
-    "source": "new",
-    "group": "flower-functions",
-    "question": "The style and the filament are both thin stalks in a flower. Which statement is correct?",
-    "choices": [
-      "The style holds up the stigma; the filament holds up the anther",
-      "The style holds up the anther; the filament holds up the stigma",
-      "The style and the filament both hold up the anther",
-      "The style and the filament both hold up the stigma"
-    ],
-    "answer": 0,
-    "explanation": "The style is part of the female pistil and supports the stigma. The filament is part of the male stamen and supports the anther."
-  },
-  {
     "id": "rp-062",
     "section": "Reproduction & Life Cycle",
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "cones",
     "question": "Tom looks closely at a female pine cone. He finds small bumps at the end of each scale. What are these bumps?",
     "choices": [
       "Ovules",
@@ -1024,6 +958,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "group": "dispersal",
     "passage": "Near Mia's cabin, a kind of wildflower grows along the bank of a river. Each year, new patches of the same flower appear farther downstream on the riverbank. No new patches appear upstream or away from the water.",
     "question": "Which explanation fits these observations best?",
     "choices": [

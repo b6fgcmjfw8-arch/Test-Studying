@@ -5,6 +5,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "major-crops",
     "question": "Nearly 75% of the world's food supply is based on how many major crops?",
     "choices": [
       "Three",
@@ -37,7 +38,6 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
-    "group": "sugar-beet",
     "question": "About half of the world's sugar comes from which part of the sugar beet?",
     "choices": [
       "The leaves",
@@ -54,6 +54,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "fibre-def",
     "question": "What is fibre?",
     "choices": [
       "Plant tissue from stems, leaves, seeds or roots",
@@ -70,6 +71,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "flax-strength",
     "question": "Cotton fibres come from which part of the cotton plant?",
     "choices": [
       "The stem",
@@ -86,6 +88,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "rubber",
     "question": "Natural rubber comes from which tree?",
     "choices": [
       "Brazilian rubber tree",
@@ -119,7 +122,7 @@
     "difficulty": "easy",
     "type": "tf",
     "source": "new",
-    "question": "True or false: Over 7000 medicines contain ingredients made from plants.",
+    "question": "Over 7000 medicines contain ingredients made from plants.",
     "choices": [
       "True",
       "False"
@@ -129,43 +132,12 @@
     "explanation": "True. Many medicines, over 7000, use ingredients from plants. Herbal remedies like ginger tea are one example."
   },
   {
-    "id": "ur-009",
-    "section": "Uses of Plants",
-    "difficulty": "easy",
-    "type": "mc",
-    "source": "new",
-    "question": "Seaweed is used in soup broths and sushi. Which substance does seaweed contain?",
-    "choices": [
-      "Quinine",
-      "Iodine",
-      "Codeine",
-      "Ethanol"
-    ],
-    "answer": 1,
-    "explanation": "Seaweed contains iodine. It is used in soup broths and sushi."
-  },
-  {
-    "id": "ur-010",
-    "section": "Uses of Plants",
-    "difficulty": "easy",
-    "type": "mc",
-    "source": "new",
-    "question": "About 78% of vegetable oil is made from which crop?",
-    "choices": [
-      "Canola",
-      "Sugar beets",
-      "Cocoa",
-      "Seaweed"
-    ],
-    "answer": 0,
-    "explanation": "78% of vegetable oil comes from canola. The oil is pressed from canola seeds."
-  },
-  {
     "id": "ur-011",
     "section": "Managing Living Resources",
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "living-resource",
     "question": "What are living resources?",
     "choices": [
       "Rocks and minerals dug out of the ground",
@@ -175,38 +147,6 @@
     ],
     "answer": 2,
     "explanation": "Living resources are living things, such as trees, berry bushes and bison, that can be used for human needs."
-  },
-  {
-    "id": "ur-012",
-    "section": "Managing Living Resources",
-    "difficulty": "easy",
-    "type": "mc",
-    "source": "new",
-    "question": "About how much of the world's forests are in Canada?",
-    "choices": [
-      "About 1%",
-      "About 10%",
-      "About 50%",
-      "About 75%"
-    ],
-    "answer": 1,
-    "explanation": "Canada has about 10% of the world's forests."
-  },
-  {
-    "id": "ur-013",
-    "section": "Managing Living Resources",
-    "difficulty": "easy",
-    "type": "mc",
-    "source": "new",
-    "question": "In Alberta, the food industry earns more money than every other industry except one. Which one?",
-    "choices": [
-      "Oil and gas",
-      "Tourism",
-      "Fishing",
-      "Car making"
-    ],
-    "answer": 0,
-    "explanation": "The food industry in Alberta is second only to oil and gas in earnings. Alberta crops are worth almost $3 billion."
   },
   {
     "id": "ur-014",
@@ -247,6 +187,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "major-crops",
     "question": "Which list contains ONLY major world food crops?",
     "choices": [
       "Wheat, canola and cocoa",
@@ -256,22 +197,6 @@
     ],
     "answer": 1,
     "explanation": "The seven major crops are wheat, rice, maize (corn), potatoes, barley, cassava and sorghum. Wheat, rice and potatoes are all on that list."
-  },
-  {
-    "id": "ur-017",
-    "section": "Uses of Plants",
-    "difficulty": "medium",
-    "type": "mc",
-    "source": "new",
-    "question": "Alginate, agar and carrageenan are used to thicken foods like ice cream and jellies. Where do they come from?",
-    "choices": [
-      "Canola seeds",
-      "Seaweed",
-      "Cocoa beans",
-      "Sugar beet roots"
-    ],
-    "answer": 1,
-    "explanation": "Seaweed products such as alginate, agar and carrageenan are often used to thicken foods."
   },
   {
     "id": "ur-018",
@@ -295,6 +220,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "bark-uses",
     "question": "The Aboriginal people of the west coast wove cloth from the bark of which tree?",
     "choices": [
       "White birch",
@@ -304,23 +230,6 @@
     ],
     "answer": 2,
     "explanation": "West coast Aboriginal people wove cloth from the bark of the western red cedar tree. This is a use of plants for fibre."
-  },
-  {
-    "id": "ur-020",
-    "section": "Uses of Plants",
-    "difficulty": "medium",
-    "type": "mc",
-    "source": "new",
-    "group": "sugar-beet",
-    "question": "How is sugar made from sugar beets?",
-    "choices": [
-      "The leaves are dried, ground and boiled in water",
-      "The roots are shredded and heated in water",
-      "The seeds are pressed and the oil is dried",
-      "The stems are crushed and the juice is dried in the sun"
-    ],
-    "answer": 1,
-    "explanation": "The sugar is in the roots. The roots are shredded and heated in running water, and the clear liquid crystallizes into sugar."
   },
   {
     "id": "ur-021",
@@ -344,6 +253,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "flax-strength",
     "question": "Which plant has smooth, straight fibres from its stem that are two to three times stronger than cotton?",
     "choices": [
       "Hemp",
@@ -352,8 +262,7 @@
       "Western red cedar"
     ],
     "answer": 1,
-    "explanation": "Flax fibres come from the stem and are two to three times stronger than cotton. Flax is used for linen and linseed oil.",
-    "group": "flax-strength"
+    "explanation": "Flax fibres come from the stem and are two to three times stronger than cotton. Flax is used for linen and linseed oil."
   },
   {
     "id": "ur-023",
@@ -361,7 +270,7 @@
     "difficulty": "medium",
     "type": "tf",
     "source": "new",
-    "question": "True or false: Cotton is the oldest cultivated fibre plant in the world.",
+    "question": "Cotton is the oldest cultivated fibre plant in the world.",
     "choices": [
       "True",
       "False"
@@ -376,6 +285,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "synthetic",
     "question": "Which of these is a synthetic (manufactured) fibre?",
     "choices": [
       "Cotton",
@@ -404,22 +314,6 @@
     "explanation": "Ginger root tea is used to soothe an upset stomach. Quinine prevents malaria and codeine is used in cough medicine."
   },
   {
-    "id": "ur-026",
-    "section": "Uses of Plants",
-    "difficulty": "medium",
-    "type": "mc",
-    "source": "new",
-    "question": "Which pair correctly matches a plant material with the fuel it can make?",
-    "choices": [
-      "Sugar → ethanol, wood → methanol",
-      "Sugar → methanol, wood → ethanol",
-      "Sugar → coal, wood → ethanol",
-      "Sugar → methanol, wood → coal"
-    ],
-    "answer": 0,
-    "explanation": "Sugar can be turned into ethanol, and wood can make methanol, which is also called wood alcohol."
-  },
-  {
     "id": "ur-027",
     "section": "Uses of Plants",
     "difficulty": "medium",
@@ -435,22 +329,6 @@
     ],
     "answer": 2,
     "explanation": "Aloe, Aspirin and eucalyptus are all medicines. Plants are used for food, fibre, medicine and other products."
-  },
-  {
-    "id": "ur-028",
-    "section": "Uses of Plants",
-    "difficulty": "medium",
-    "type": "mc",
-    "source": "new",
-    "question": "Lubricants are oils that help machine parts move smoothly. Which plants provide oils used as lubricants?",
-    "choices": [
-      "Coconut and castor bean",
-      "Cotton and flax",
-      "Wheat and barley",
-      "Cocoa and sugar beet"
-    ],
-    "answer": 0,
-    "explanation": "Oils pressed from coconuts and castor beans are used as lubricants to help machine parts move smoothly."
   },
   {
     "id": "ur-029",
@@ -474,6 +352,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "forest-replant",
     "question": "A forester removes only some chosen trees from an area and leaves the rest standing. What is this called?",
     "choices": [
       "Clear cutting",
@@ -517,23 +396,6 @@
     "explanation": "Scientists, farmers and foresters work together to find better ways to manage our living resources."
   },
   {
-    "id": "ur-033",
-    "section": "Uses of Plants",
-    "difficulty": "hard",
-    "type": "mc",
-    "source": "new",
-    "question": "Which of these is NOT a reason that hemp is better for the environment?",
-    "choices": [
-      "It uses less land area than trees",
-      "It can be harvested in one year",
-      "It chokes out weeds naturally",
-      "Its fibres are two to three times stronger than cotton"
-    ],
-    "answer": 3,
-    "explanation": "Hemp uses less land than trees, is harvested in a year and chokes out weeds. Being two to three times stronger than cotton describes flax fibres, not hemp.",
-    "group": "flax-strength"
-  },
-  {
     "id": "ur-034",
     "section": "Uses of Plants",
     "difficulty": "medium",
@@ -552,7 +414,7 @@
   {
     "id": "ur-035",
     "section": "Managing Living Resources",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "new",
     "passage": "Alberta has about <b>60 million hectares</b> of land. Over <b>20 million hectares</b> of it is now farmland.",
@@ -573,6 +435,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "new",
+    "passage": "<p>Jordan counted the kinds of plants and animals in two areas. One area is a natural forest. The other is a field of wheat.</p><table><tr><th>Area</th><th>Kinds of plants</th><th>Kinds of animals</th></tr><tr><td>Area A</td><td>2</td><td>5</td></tr><tr><td>Area B</td><td>30</td><td>45</td></tr></table>",
     "question": "Which area is most likely the natural forest, and why?",
     "choices": [
       "Area B, because natural areas have more variety",
@@ -581,8 +444,7 @@
       "Area A, because a forest is only one kind of tree"
     ],
     "answer": 0,
-    "explanation": "A natural forest has many kinds of trees, shrubs, smaller plants and animals, so it has a higher diversity than a wheat field. Area B has the most variety.",
-    "passage": "<p>Jordan counted the kinds of plants and animals in two areas. One area is a natural forest. The other is a field of wheat.</p><table><tr><th>Area</th><th>Kinds of plants</th><th>Kinds of animals</th></tr><tr><td>Area A</td><td>2</td><td>5</td></tr><tr><td>Area B</td><td>30</td><td>45</td></tr></table>"
+    "explanation": "A natural forest has many kinds of trees, shrubs, smaller plants and animals, so it has a higher diversity than a wheat field. Area B has the most variety."
   },
   {
     "id": "ur-037",
@@ -621,7 +483,7 @@
   {
     "id": "ur-039",
     "section": "Uses of Plants",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "new",
     "group": "medicine-pairs",
@@ -641,6 +503,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "synthetic",
     "question": "Maya's shirt label says \"100% polyester.\" Her friend's shirt label says \"100% cotton.\" Which statement is correct?",
     "choices": [
       "Both shirts are made of natural fibres from plant stems",
@@ -657,6 +520,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "rubber",
     "question": "Which statement about rubber is correct?",
     "choices": [
       "All rubber is now synthetic, so rubber trees are not needed",
@@ -666,22 +530,6 @@
     ],
     "answer": 1,
     "explanation": "Synthetic rubber is made from coal and oil by-products, but natural rubber from the Brazilian rubber tree is still an important ingredient."
-  },
-  {
-    "id": "ur-042",
-    "section": "Uses of Plants",
-    "difficulty": "medium",
-    "type": "mc",
-    "source": "new",
-    "question": "When chocolate is made, which step comes right after the cocoa beans are crushed?",
-    "choices": [
-      "The beans are roasted",
-      "The beans are shelled",
-      "Cocoa butter and cocoa powder are separated",
-      "The cocoa powder is mixed with milk"
-    ],
-    "answer": 2,
-    "explanation": "Cocoa beans are roasted, shelled, then crushed. Next the cocoa butter and cocoa powder are separated, and the powder is mixed with milk to make chocolate."
   },
   {
     "id": "ur-043",
@@ -702,7 +550,7 @@
   {
     "id": "ur-044",
     "section": "Uses of Plants",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "new",
     "group": "medicine-pairs",
@@ -722,7 +570,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
-    "group": "spruce-scurvy",
+    "group": "medicine-pairs",
     "question": "Tea made from white spruce and hemlock was used to prevent which illness?",
     "choices": [
       "Scurvy",
@@ -739,6 +587,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "new",
+    "group": "bark-uses",
     "question": "The bark of which tree has been used to ease pain?",
     "choices": [
       "White willow",
@@ -755,7 +604,8 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
-    "question": "Linen, linseed oil for paints and varnish, and printing inks are all made from which plant?",
+    "group": "flax-strength",
+    "question": "Linen cloth is made from the fibres of which plant?",
     "choices": [
       "Flax",
       "Cotton",
@@ -763,7 +613,7 @@
       "Canola"
     ],
     "answer": 0,
-    "explanation": "Flax fibre is used to make linen and linseed oil. Linseed oil is a drying oil used in paints, varnish and printing inks."
+    "explanation": "Linen is made from flax fibres, which are smooth, straight and come from the stem of the flax plant."
   },
   {
     "id": "ur-048",
@@ -780,21 +630,6 @@
     ],
     "answer": 0,
     "explanation": "A canoe carries people across water, so carving one from a tree uses plants for transportation."
-  },
-  {
-    "id": "ur-049",
-    "section": "Uses of Plants",
-    "difficulty": "easy",
-    "type": "tf",
-    "source": "new",
-    "question": "True or false: Softwood lumber from British Columbia is used as a building material in North America.",
-    "choices": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "shuffle": false,
-    "explanation": "True. The construction industry in North America uses softwood lumber from British Columbia to build things."
   },
   {
     "id": "ur-050",
@@ -853,7 +688,7 @@
     "difficulty": "easy",
     "type": "tf",
     "source": "new",
-    "question": "True or false: Canada grows less food than it uses, so it cannot export any crops.",
+    "question": "Canada grows less food than it uses, so it cannot export any crops.",
     "choices": [
       "True",
       "False"
@@ -868,6 +703,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "living-resource",
     "question": "Which of these is an example of a living resource?",
     "choices": [
       "A herd of bison",
@@ -913,54 +749,6 @@
     "explanation": "Fires are natural in forests, so foresters try to make sure they burn in a controlled way as much as possible."
   },
   {
-    "id": "ur-057",
-    "section": "Uses of Plants",
-    "difficulty": "medium",
-    "type": "mc",
-    "source": "new",
-    "question": "Why are cotton fibres ideal for spinning into thread?",
-    "choices": [
-      "They have a gradual spiral, so they interlock when twisted",
-      "They are smooth and straight, so they slide past each other",
-      "They come from the stem and are very thick and stiff",
-      "They are short and fuzzy, like cotton batting"
-    ],
-    "answer": 0,
-    "explanation": "Cotton's silky fibres have a gradual spiral that makes them lock together when twisted, which is perfect for making thread."
-  },
-  {
-    "id": "ur-058",
-    "section": "Managing Living Resources",
-    "difficulty": "easy",
-    "type": "mc",
-    "source": "new",
-    "question": "Canada is a world leader in which kind of research?",
-    "choices": [
-      "Forestry and agricultural research",
-      "Space and rocket research",
-      "Ocean and weather research",
-      "Oil and mining research"
-    ],
-    "answer": 0,
-    "explanation": "Canada is a leader in forestry and agricultural research. This research helps us find better ways to manage our living resources."
-  },
-  {
-    "id": "ur-059",
-    "section": "Uses of Plants",
-    "difficulty": "hard",
-    "type": "mc",
-    "source": "new",
-    "question": "Hemp fibre has been used to make many products. Which of these was NOT made from hemp?",
-    "choices": [
-      "Early jeans",
-      "Ship sails",
-      "Ropes",
-      "Linen cloth"
-    ],
-    "answer": 3,
-    "explanation": "Early jeans, sails and ropes were made from hemp. Linen is made from flax fibres, which come from the flax stem."
-  },
-  {
     "id": "ur-060",
     "section": "Managing Living Resources",
     "difficulty": "hard",
@@ -977,22 +765,6 @@
     ],
     "answer": 0,
     "explanation": "Crowded young trees are thinned or pruned so they do not compete, and fertilizer is dropped from a helicopter to give the young trees more nutrients."
-  },
-  {
-    "id": "ur-061",
-    "section": "Uses of Plants",
-    "difficulty": "easy",
-    "type": "mc",
-    "source": "new",
-    "question": "Which two materials are burned to heat homes?",
-    "choices": [
-      "Wood and coal",
-      "Cotton and flax",
-      "Cocoa and sugar",
-      "Seaweed and aloe"
-    ],
-    "answer": 0,
-    "explanation": "Wood and coal are used to heat homes. Wood comes from trees, and coal is a fossil fuel."
   },
   {
     "id": "ur-062",
@@ -1012,27 +784,12 @@
     "explanation": "Kinnikinick, also called buffalo berry, was used to treat kidney problems. Quinine prevents malaria and spruce tea prevents scurvy."
   },
   {
-    "id": "ur-063",
-    "section": "Managing Living Resources",
-    "difficulty": "easy",
-    "type": "mc",
-    "source": "new",
-    "question": "About how much are Alberta's crops worth each year?",
-    "choices": [
-      "Almost $3 thousand",
-      "Almost $3 million",
-      "Almost $3 billion",
-      "Almost $3 trillion"
-    ],
-    "answer": 2,
-    "explanation": "Alberta crops are worth almost $3 billion. That is why agriculture is such an important industry in Alberta."
-  },
-  {
     "id": "ur-064",
     "section": "Uses of Plants",
     "difficulty": "medium",
     "type": "mc",
     "source": "new",
+    "group": "fibre-def",
     "question": "Plant fibres are used to meet three human needs. Which three?",
     "choices": [
       "Clothing, paper and shelter",
@@ -1044,20 +801,89 @@
     "explanation": "Fibre is plant tissue from stems, leaves, seeds or roots. People use plant fibres for clothing, paper and shelter."
   },
   {
-    "id": "ur-065",
-    "section": "Uses of Plants",
-    "difficulty": "hard",
+    "id": "ur-066",
+    "section": "Managing Living Resources",
+    "difficulty": "easy",
     "type": "mc",
     "source": "new",
-    "passage": "<p>A class wants to make posters from a plant fibre that lasts longer than ordinary paper and can be recycled up to seven times.</p>",
-    "question": "Based on the notes, which plant fibre should they choose?",
+    "group": "forest-replant",
+    "question": "Who sets the rules that foresters must follow when a forest is harvested?",
     "choices": [
-      "Hemp",
-      "Cotton",
-      "Flax",
-      "Western red cedar"
+      "Agencies that manage forest resources",
+      "The workers who replant the trees by hand",
+      "The companies that buy the lumber",
+      "The people who camp in the forest"
     ],
     "answer": 0,
-    "explanation": "Hemp lasts longer than paper and can be recycled up to seven times. That is one reason hemp is better for the environment."
+    "explanation": "Agencies that manage forest resources set the methods and regulations for harvesting. Foresters must follow these rules."
+  },
+  {
+    "id": "ur-067",
+    "section": "Uses of Plants",
+    "difficulty": "easy",
+    "type": "mc",
+    "source": "new",
+    "group": "fibre-def",
+    "question": "Which of these uses a plant for FIBRE?",
+    "choices": [
+      "Making paper from wood pulp",
+      "Eating a bowl of rice for lunch",
+      "Using a plant to make cough medicine",
+      "Burning wood to heat a home"
+    ],
+    "answer": 0,
+    "explanation": "Fibre is plant tissue used to make things like paper, clothing and lumber. Rice is food, cough medicine is a medicine use, and burning wood is a fuel use."
+  },
+  {
+    "id": "ur-068",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "flax-strength",
+    "passage": "A farmer grows flax. She sells the seeds to a food company, and she sells the stems to a company that makes linen cloth.",
+    "question": "Which statement about her flax crop is correct?",
+    "choices": [
+      "The seeds are a food use, and the stems are a fibre use",
+      "The seeds are a fibre use, and the stems are a food use",
+      "Both the seeds and the stems are fibre uses of flax",
+      "Both the seeds and the stems are food uses of flax"
+    ],
+    "answer": 0,
+    "explanation": "Flax is a food and fibre crop. The seeds are eaten, and the strong fibres from the stem are made into linen."
+  },
+  {
+    "id": "ur-069",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "medicine-pairs",
+    "question": "Which of these is NOT a use of plants as medicine?",
+    "choices": [
+      "Rope made from hemp fibres",
+      "Tea from white spruce to prevent scurvy",
+      "Quinine from the cinchona tree for malaria",
+      "Codeine from the poppy in cough medicine"
+    ],
+    "answer": 0,
+    "explanation": "Rope is a fibre use of plants. Spruce tea, quinine and codeine are all medicines that come from plants."
+  },
+  {
+    "id": "ur-070",
+    "section": "Uses of Plants",
+    "difficulty": "medium",
+    "type": "mc",
+    "source": "new",
+    "group": "plant-use-groups",
+    "question": "Which list contains ONLY plant products used for fibre?",
+    "choices": [
+      "Cotton, rope and lumber",
+      "Cotton, aloe and rope",
+      "Peas, rope and lumber",
+      "Rubber, glue and lumber"
+    ],
+    "answer": 0,
+    "explanation": "Cotton, rope and lumber are all made from plant fibre. Aloe is a medicine, peas are food, and rubber and glue are other products."
   }
 ]

@@ -2,10 +2,10 @@
   {
     "id": "pt-001",
     "section": "Reproduction & Life Cycle",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "mc",
     "source": "practice-test",
-    "group": "seed-plants",
+    "group": "seed-contents",
     "question": "Which of the following is not true about seeds?",
     "choices": [
       "Cones are types of seed clusters.",
@@ -22,7 +22,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "practice-test",
-    "group": "seed-plants",
+    "group": "seed-contents",
     "passage": "<p>Flowers<br>Leaves<br>Roots<br>Stems<br>Seeds</p>",
     "question": "What is the best heading for the list in the box?",
     "choices": [
@@ -40,6 +40,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "practice-test",
+    "group": "water-movement",
     "passage": "<p>Water travels from the roots to the leaves through tiny tubes called vascular bundles. Water particles are attracted to one another. This attraction causes the water particles to “stick” to one another. The water particles are also attracted to the sides of the tiny tubes. This attraction, along with the attraction between the water particles themselves, helps to move the water up inside the plant.</p>",
     "question": "The process described is referred to as",
     "choices": [
@@ -57,6 +58,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "practice-test",
+    "group": "photo-resp",
     "question": "The main purpose of cellular respiration is",
     "choices": [
       "to produce food for the plant.",
@@ -89,7 +91,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "practice-test",
-    "group": "osmosis-diffusion",
+    "group": "water-movement",
     "question": "The movement of a substance from an area of higher concentration to an area of lower concentration is",
     "choices": [
       "diffusion.",
@@ -106,6 +108,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "practice-test",
+    "group": "water-movement",
     "question": "A plant absorbs water from the soil to its roots through the process of",
     "choices": [
       "transpiration.",
@@ -154,6 +157,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "practice-test",
+    "group": "bee-pollinator",
     "question": "Bees are important for fruit farmers because",
     "choices": [
       "they keep away many harmful insects.",
@@ -170,6 +174,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "practice-test",
+    "group": "germination-needs",
     "question": "Which of the following are necessary for seeds to germinate?",
     "choices": [
       "warmth and moisture.",
@@ -186,6 +191,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "practice-test",
+    "group": "vegetative",
     "question": "Runners, rhizomes, cuttings, and suckers are all",
     "choices": [
       "varieties of potatoes.",
@@ -202,6 +208,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "practice-test",
+    "group": "adaptation-def",
     "passage": "<p>Ben went to visit his cousin at Elmpoint Colony. At Elmpoint they grew sunflowers in their garden. He was surprised to see that the flower of the sunflower followed the sun as it made its way across the sky each day. It always faced the sun.</p>",
     "question": "The sunflower following the sun as it crossed the sky each day is an example of",
     "choices": [
@@ -219,6 +226,7 @@
     "difficulty": "medium",
     "type": "mc",
     "source": "practice-test",
+    "group": "plant-needs-scenario",
     "question": "Which of the following tells about things that all plants need?",
     "choices": [
       "water, nutrients, space, soil",
@@ -235,6 +243,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "practice-test",
+    "group": "plant-roles",
     "passage": "<ul><li>Provide oxygen</li><li>Provide shelter</li><li>Build up soil</li><li>Prevent soil erosion</li><li>__________</li></ul>",
     "question": "Judy’s teacher asked her to make a list of the roles that plants play in the environment. When she showed the list to her teacher, Judy’s teacher said she was missing one thing. Which of the following was Judy missing?",
     "choices": [
@@ -268,7 +277,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "practice-test",
-    "group": "spruce-scurvy",
+    "group": "medicine-pairs",
     "passage": "<p>In 1535, Haudenosaunee people showed Jacques Cartier and his men how to cure scurvy with a tea made from white spruce and hemlock.</p>",
     "question": "From the information you can conclude that the Haudenosaunee knew",
     "choices": [
@@ -302,6 +311,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "practice-test",
+    "group": "humus",
     "question": "Humus is",
     "choices": [
       "loam soil.",
@@ -310,7 +320,7 @@
       "plant matter found along river banks."
     ],
     "answer": 2,
-    "explanation": "Humus is soil made of partly decayed organic matter: dead plants and animals that decomposers have started to break down."
+    "explanation": "Humus is partly decayed organic matter in the soil: dead plants and animals that decomposers have started to break down."
   },
   {
     "id": "pt-020",
@@ -318,6 +328,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "practice-test",
+    "group": "soil-types",
     "passage": "<p>The gardener asked Peter to make a list of the characteristics of clay soil. Here is Peter’s list.</p><p>i. Feels slippery when wet<br>ii. Sticks together if you squeeze it when it is wet<br>iii. Lots of mineral particles and little humus<br>iv. Particles have a coarse texture<br>v. Holds water very well</p>",
     "question": "The gardener told Peter that one thing on his list was incorrect. Which item was it?",
     "choices": [
@@ -336,6 +347,7 @@
     "difficulty": "hard",
     "type": "mc",
     "source": "practice-test",
+    "group": "salinization-irrigation",
     "question": "Irrigation can degrade soil because",
     "choices": [
       "it can cause dissolved salts to make their way to the surface, leaving a white powdery coating on the soil’s surface.",
@@ -352,6 +364,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "practice-test",
+    "group": "rotation-monoculture",
     "question": "When crop rotation is being practiced, the best plants to use would be those that",
     "choices": [
       "use the same types of nutrients.",
@@ -384,6 +397,7 @@
     "difficulty": "easy",
     "type": "mc",
     "source": "practice-test",
+    "group": "breeding",
     "question": "The goal of selective breeding is",
     "choices": [
       "to always get the largest plants possible.",
