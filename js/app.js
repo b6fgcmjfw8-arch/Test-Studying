@@ -87,6 +87,16 @@ async function findTest(id) {
 // ---------------------------------------------------------------------------
 let renderToken = 0;
 let cleanup = null;
+// A new test only starts when she asked for one: a Start/New test button, or opening the page on a
+// #/test/… address. Arriving there through back/forward with nothing to resume goes Home instead.
+let startIntent = false;
+let firstRoute = true;
+
+/** Navigate to a test because she tapped a button that starts one. */
+function goToTest(id) {
+  startIntent = true;
+  location.hash = `#/test/${encodeURIComponent(id)}`;
+}
 
 function parseRoute() {
   const h = (location.hash || '#/').replace(/^#\/?/, '');
@@ -109,9 +119,12 @@ async function route() {
   closeOverlays();
   const r = parseRoute();
   const stale = () => token !== renderToken;
+  const intent = { start: startIntent, first: firstRoute };
+  startIntent = false;
+  firstRoute = false;
   try {
     if (r.name === 'home') await homeView(stale);
-    else if (r.name === 'test' && r.arg) await quizView(r.arg, stale);
+    else if (r.name === 'test' && r.arg) await quizView(r.arg, stale, intent);
     else if (r.name === 'results') await resultsView(stale);
     else if (r.name === 'history') await historyView(r.arg, stale);
     else location.replace('#/');
@@ -150,10 +163,27 @@ function wrapTables(root) {
     w.setAttribute('aria-label', 'Table (scroll sideways if needed)');
     t.replaceWith(w);
     w.appendChild(t);
-    // Number-only cells get a narrow, centred column so the text column can use the spare width.
-    t.querySelectorAll('td').forEach((td) => {
-      const txt = td.textContent.trim();
-      if (/\d/.test(txt) && /^[\d.,%\s–-]+$/.test(txt)) td.classList.add('num');
+    // Number-only cells are centred; when a whole column is numbers, its header is centred too.
+    const cols = new Map(); // column index -> { cells, nums, heads }
+    t.querySelectorAll('tr').forEach((tr) => {
+      let c = 0;
+      for (const cell of tr.children) {
+        const col = cols.get(c) || { cells: 0, nums: 0, heads: [] };
+        if (cell.tagName === 'TH') col.heads.push(cell);
+        else {
+          col.cells++;
+          const txt = cell.textContent.trim();
+          if (/\d/.test(txt) && /^[\d.,%\s–-]+$/.test(txt)) {
+            cell.classList.add('num');
+            col.nums++;
+          }
+        }
+        cols.set(c, col);
+        c += Math.max(1, Number(cell.getAttribute('colspan')) || 1);
+      }
+    });
+    cols.forEach((col) => {
+      if (col.cells && col.nums === col.cells) col.heads.forEach((th) => th.classList.add('num'));
     });
   });
   requestAnimationFrame(markScrollableTables);
@@ -164,12 +194,14 @@ function wrapTables(root) {
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => requestAnimationFrame(markScrollableTables));
 }
 
-/** Show a "swipe sideways" hint under tables that are wider than their box. */
+/** Show a "swipe sideways" hint ABOVE tables that are wider than their box (below could be out of view). */
 function markScrollableTables() {
   app.querySelectorAll('.table-wrap').forEach((w) => {
     const wide = w.scrollWidth > w.clientWidth + 2;
-    const hint = w.nextElementSibling && w.nextElementSibling.classList.contains('table-hint') ? w.nextElementSibling : null;
-    if (wide && !hint) w.insertAdjacentHTML('afterend', '<p class="table-hint" aria-hidden="true">↔ Swipe the table sideways to see more</p>');
+    const prev = w.previousElementSibling;
+    const hint = prev && prev.classList.contains('table-hint') ? prev : null;
+    w.classList.toggle('is-wide', wide);
+    if (wide && !hint) w.insertAdjacentHTML('beforebegin', '<p class="table-hint" aria-hidden="true">↔ Swipe the table sideways to see more</p>');
     else if (!wide && hint) hint.remove();
   });
 }
@@ -183,16 +215,21 @@ function errorView(err) {
   console.warn(err);
   const e = errorParts(err);
   const network = e.kind === 'network';
+  const onHome = parseRoute().name === 'home';
+  const retry = e.kind !== 'missing';
   show(`
-    <main class="page narrow">
+    <main class="page narrow page--error">
+      <div class="topbar">
+        <span class="brand"><span class="brand__logo" aria-hidden="true">✏️</span> Practice Tests</span>
+      </div>
       <section class="card error-card" role="alert">
         <div class="error-card__icon" aria-hidden="true">${e.kind === 'missing' ? '🔎' : '🌧️'}</div>
         <h1 tabindex="-1" data-autofocus>${e.kind === 'missing' ? "We couldn't find that test" : 'Oops — something went wrong'}</h1>
         <p class="error-card__msg">${esc(e.message)}</p>
         ${network ? '<p class="muted">Check your internet connection and try again.</p>' : ''}
         <div class="btn-row btn-row--center">
-          ${e.kind === 'missing' ? '' : '<button class="btn btn-primary" type="button" data-action="reload">Try again</button>'}
-          <a class="btn ${e.kind === 'missing' ? 'btn-primary' : 'btn-secondary'}" href="#/">Home</a>
+          ${retry ? '<button class="btn btn-primary" type="button" data-action="reload">Try again</button>' : ''}
+          ${onHome ? '' : `<a class="btn ${retry ? 'btn-secondary' : 'btn-primary'}" href="#/">Home</a>`}
         </div>
         ${e.detail ? `<details class="tech small muted"><summary>Details for a grown-up</summary><p>${esc(e.detail)}</p></details>` : ''}
       </section>
@@ -265,8 +302,9 @@ async function homeView(stale) {
     let info = '';
     if (bank.ok && n) {
       if (!sum) {
+        // With a test in progress the resume strip below is the only banner.
         const topics = new Set(bank.b.map((q) => q.section).filter(Boolean)).size;
-        info = `<p class="test-card__intro"><span aria-hidden="true">🌱</span> ${n} questions${topics ? ` across ${topics} topics` : ''}. Each test picks ${Math.min(per, n)}${t.core && t.core.perTest ? `, including ${t.core.perTest} from your teacher's review` : ''}, favouring ones you haven't seen yet.</p>`;
+        if (!cur) info = `<p class="test-card__intro"><span aria-hidden="true">${th.emoji}</span> ${n} questions${topics ? ` across ${topics} ${topics === 1 ? 'topic' : 'topics'}` : ''}. Each test picks ${Math.min(per, n)}${t.core && t.core.perTest ? `, including ${t.core.perTest} from your teacher's review` : ''}, favouring ones you haven't seen yet.</p>`;
       } else {
         const ids = new Set(bank.b.map((q) => q.id));
         const explored = Object.keys(store.getSeen(t.id)).filter((id) => ids.has(id)).length;
@@ -313,7 +351,10 @@ async function homeView(stale) {
             : n === 0
               ? `<p class="notice">No questions yet — check back soon!</p>`
               : cur
-                ? `<p class="notice notice--resume"><span aria-hidden="true">⏸️</span> You have a test in progress — ${done} of ${cur.items.length} answered.</p>
+                ? `<div class="resume">
+                     <p class="resume__text"><span aria-hidden="true">📝</span> <b>Test in progress</b> · ${done} of ${cur.items.length} answered</p>
+                     <div class="progress progress--mini" aria-hidden="true"><span style="width:${(100 * done) / cur.items.length}%"></span></div>
+                   </div>
                    <a class="btn btn-primary btn-big btn-block" href="#/test/${encodeURIComponent(t.id)}">Continue test</a>
                    <button class="btn btn-quiet btn-block" type="button" data-action="restart" data-id="${esc(t.id)}">Start a new test instead</button>`
                 : `<a class="btn btn-primary btn-big btn-block" href="#/test/${encodeURIComponent(t.id)}">Start practice test <span aria-hidden="true">→</span></a>
@@ -391,13 +432,19 @@ function streakAt(cur, idx) {
   return n;
 }
 
-async function quizView(testId, stale) {
+async function quizView(testId, stale, intent = { start: true, first: false }) {
   loadingView();
   const test = await findTest(testId);
   if (stale()) return;
   if (!test) throw new AppError('missing', "That test isn't on the list any more. Pick one from the home page.", `No test with id "${testId}" in tests.json.`);
   const raw = store.getCurrent(test.id);
   let cur = validCurrent(raw);
+  if (!cur && !intent.start && !intent.first) {
+    // Reached #/test/… with the back/forward gesture and nothing to resume: don't start a test she
+    // didn't ask for (it would also overwrite the "previous test" list). Home has the Start button.
+    location.replace('#/');
+    return;
+  }
   if (!cur) {
     if (raw) store.clearCurrent(test.id);
     const bank = await loadBank(test);
@@ -414,6 +461,12 @@ async function quizView(testId, stale) {
     const quiz = app.querySelector('.quiz');
     if (bar && quiz) quiz.style.setProperty('--quizbar-h', `${bar.offsetHeight}px`);
     if (act && quiz) quiz.style.setProperty('--actionbar-h', `${act.offsetHeight}px`);
+    // Where the landscape passage pane starts on the page (just under "Question 3 of 10").
+    const meta = app.querySelector('.has-stimulus .q-meta');
+    if (meta && quiz) {
+      const top = meta.getBoundingClientRect().bottom + window.scrollY + (parseFloat(getComputedStyle(meta).marginBottom) || 0);
+      quiz.style.setProperty('--stim-top', `${Math.round(top)}px`);
+    }
   };
 
   // Landscape two-pane view: the passage/diagram pane scrolls inside itself. iPad hides scrollbars,
@@ -569,10 +622,21 @@ async function quizView(testId, stale) {
         const topLimit = (top ? top.offsetHeight : 72) + 12;
         let dy = r.bottom - bottomLimit;
         if (r.top - dy < topLimit) dy = r.top - topLimit; // never push the top out of view
+        if (dy > 0) dy = avoidSlicedLine(dy, (top ? top.offsetHeight : 72) + 2, r.top - topLimit);
         if (dy > 0) window.scrollBy({ top: dy, behavior: reducedMotion() ? 'auto' : 'smooth' });
       });
       const next = app.querySelector('[data-action="next"]');
-      if (next) next.focus({ preventScroll: true });
+      if (next) {
+        next.focus({ preventScroll: true });
+        // Visibly "arm" the button during the double-tap guard instead of silently ignoring taps.
+        next.classList.add('is-cooling');
+        next.setAttribute('aria-disabled', 'true');
+        next.style.setProperty('--cool-ms', `${NEXT_GUARD_MS}ms`);
+        setTimeout(() => {
+          next.classList.remove('is-cooling');
+          next.removeAttribute('aria-disabled');
+        }, NEXT_GUARD_MS);
+      }
     }
   };
 
@@ -615,7 +679,9 @@ async function quizView(testId, stale) {
       });
       if (ok) {
         store.clearCurrent(test.id);
-        location.hash = '#/';
+        // replace(), not a new entry: a back swipe right after quitting must not land on
+        // #/test/… again and quietly start a brand-new test.
+        location.replace('#/');
       }
     }
   };
@@ -650,6 +716,34 @@ async function quizView(testId, stale) {
     if (lastChoiceObserver) lastChoiceObserver.disconnect();
   };
   render();
+}
+
+/**
+ * Scrolling by `dy` can leave a line of the question (or of a passage in the page flow) sliced in
+ * half under the quiz bar. Nudge the scroll so the bar's edge falls between lines: scroll a little
+ * further if that still keeps the feedback's top in view (`maxDy`), otherwise a little less.
+ */
+function avoidSlicedLine(dy, barBottom, maxDy) {
+  const edge = barBottom + dy; // where the bar's bottom edge will be, in today's viewport coordinates
+  for (const el of app.querySelectorAll('.q-stimulus .passage, .q-text')) {
+    const pane = el.closest('.q-stimulus');
+    if (pane && getComputedStyle(pane).overflowY !== 'visible') continue; // landscape pane scrolls by itself
+    const box = el.getBoundingClientRect();
+    if (box.bottom <= edge || box.top >= edge) continue;
+    const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    const range = document.createRange();
+    for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+      if (!n.nodeValue.trim()) continue;
+      range.selectNodeContents(n);
+      for (const line of range.getClientRects()) {
+        if (line.top >= edge || line.bottom <= edge) continue;
+        const further = line.bottom + 2 - barBottom; // hide the whole line
+        const less = line.top - 2 - barBottom; // show the whole line
+        return further <= maxDy ? further : Math.max(0, less);
+      }
+    }
+  }
+  return dy;
 }
 
 /**
@@ -905,7 +999,7 @@ async function resultsView(stale) {
     </main>`,
     { title: `Results · ${r.score}/${r.total}`, style: themeStyle(test) },
   );
-  if (p >= 90) confetti(90);
+  if (p >= 90) confetti(70);
   else if (chips.newBest) confetti(40);
 
   const onClick = (e) => {
@@ -913,7 +1007,7 @@ async function resultsView(stale) {
     if (!el) return;
     if (el.dataset.action === 'new-test') {
       store.clearCurrent(test.id);
-      location.hash = `#/test/${encodeURIComponent(test.id)}`;
+      goToTest(test.id);
     } else if (el.dataset.action === 'toggle-all') {
       const all = [...app.querySelectorAll('.review-item')];
       const open = !all.every((d) => d.open);
@@ -935,7 +1029,7 @@ async function resultsView(stale) {
   };
 }
 
-function confetti(count = 90) {
+function confetti(count = 70) {
   if (reducedMotion()) return;
   const box = document.createElement('div');
   box.className = 'confetti';
@@ -943,9 +1037,13 @@ function confetti(count = 90) {
   const colors = ['#0f9d78', '#ffc93c', '#ff6b6b', '#4f6bed', '#c56cf0', '#2ec4b6', '#ff9f43'];
   for (let i = 0; i < count; i++) {
     const s = document.createElement('i');
-    s.style.left = `${Math.random() * 100}%`;
+    // Most pieces fall down the sides so the score and message stay readable as they appear;
+    // the rest start a little later and may cross the middle.
+    const side = i < count * 0.6;
+    const x = side ? (Math.random() < 0.5 ? Math.random() * 28 : 72 + Math.random() * 28) : Math.random() * 100;
+    s.style.left = `${x}%`;
     s.style.background = colors[i % colors.length];
-    s.style.animationDelay = `${Math.random() * 0.9}s`;
+    s.style.animationDelay = `${side ? Math.random() * 0.9 : 0.9 + Math.random() * 0.8}s`;
     s.style.animationDuration = `${2.4 + Math.random() * 1.8}s`;
     s.style.setProperty('--drift', `${(Math.random() - 0.5) * 160}px`);
     s.style.setProperty('--spin', `${(Math.random() < 0.5 ? -1 : 1) * (360 + Math.random() * 720)}deg`);
@@ -953,7 +1051,7 @@ function confetti(count = 90) {
     box.appendChild(s);
   }
   document.body.appendChild(box);
-  setTimeout(() => box.remove(), 5000);
+  setTimeout(() => box.remove(), 6500);
 }
 
 // ---------------------------------------------------------------------------
@@ -1054,7 +1152,7 @@ async function historyView(testId, stale) {
       <dl class="stats stats--big">
         <div class="stat"><dt>Tests taken</dt><dd>${sum.attempts}</dd></div>
         <div class="stat"><dt>Best</dt><dd>${sum.bestPct}%</dd></div>
-        <div class="stat"><dt>Average</dt><dd>${sum.avg}%</dd></div>
+        <div class="stat"><dt>${h.length > CHART_SLOTS ? 'Average (all)' : 'Average'}</dt><dd>${sum.avg}%</dd></div>
         <div class="stat"><dt>Last</dt><dd>${pct(sum.last.score, sum.last.total)}%</dd></div>
       </dl>
       <section class="card">
@@ -1062,7 +1160,7 @@ async function historyView(testId, stale) {
         <div class="chart" role="group" aria-label="Bar chart of the last ${recent.length} scores. Average ${recentAvg} percent.">
           <div class="chart__grid" aria-hidden="true">
             <span style="top:0"><b>100</b></span><span style="top:50%"><b>50</b></span><span style="top:100%"><b>0</b></span>
-            ${recent.length > 1 ? `<span class="chart__avg" style="top:${100 - recentAvg}%"><i>avg ${recentAvg}</i></span>` : ''}
+            ${recent.length > 1 ? `<span class="chart__avg" style="top:${100 - recentAvg}%"><i>avg<br>${recentAvg}</i></span>` : ''}
           </div>
           <ol class="chart__bars">${bars}${empty}</ol>
         </div>
@@ -1273,6 +1371,7 @@ document.addEventListener('click', async (e) => {
   const el = e.target.closest('[data-action]');
   if (!el || !app.contains(el)) return;
   if (el.dataset.action === 'reload') {
+    startIntent = true; // "Try again" on a test that failed to load should still start it
     route();
   } else if (el.dataset.action === 'restart') {
     const id = el.dataset.id;
@@ -1284,10 +1383,20 @@ document.addEventListener('click', async (e) => {
     });
     if (ok) {
       store.clearCurrent(id);
-      location.hash = `#/test/${encodeURIComponent(id)}`;
+      goToTest(id);
     }
   }
 });
+
+// Start / Continue links are plain <a href="#/test/…">, so mark the intent when one is tapped.
+document.addEventListener(
+  'click',
+  (e) => {
+    const a = e.target.closest && e.target.closest('a[href^="#/test/"]');
+    if (a) startIntent = true;
+  },
+  true,
+);
 
 window.addEventListener('hashchange', route);
 window.addEventListener('resize', () => requestAnimationFrame(markScrollableTables));

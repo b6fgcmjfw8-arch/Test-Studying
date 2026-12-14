@@ -249,7 +249,15 @@ button, a, summary, [role="button"] { touch-action: manipulation; }
   padding: var(--s-3) var(--s-4); border-radius: var(--radius); background: var(--surface-2);
   border: 1px solid var(--line); color: var(--ink-2); font-size: 1rem;
 }
-.notice--resume { background: var(--warn-soft); border-color: #f6d79b; color: #6b3f05; font-weight: 600; }
+/* "Test in progress" on the home card: an invitation in the test's own colour, not a warning. */
+.resume {
+  margin: var(--s-4) 0 var(--s-4); padding: var(--s-3) var(--s-4) var(--s-4); border-radius: var(--radius);
+  background: var(--accent-tint); border: 1px solid var(--accent-soft); color: var(--ink-2);
+}
+.resume__text { margin: 0 0 var(--s-2); font-weight: 600; }
+.resume__text b { color: var(--accent-strong); }
+.progress--mini { max-width: none; margin: 0; height: 6px; background: var(--accent-soft); }
+.progress--mini > span { min-width: 6px; }
 .notice--error { background: var(--bad-soft); border-color: var(--bad-line); color: #7a1f1a; }
 .page-foot { text-align: center; margin-top: var(--s-5); font-weight: 600; }
 .page-foot a { display: inline-block; padding: var(--s-3); text-decoration: none; }
@@ -327,16 +335,20 @@ button, a, summary, [role="button"] { touch-action: manipulation; }
   border: 1px solid var(--line-strong); background: #fff;
 }
 .table-wrap:last-child { margin-bottom: 0; }
-.table-hint { margin: calc(-1 * var(--s-2)) 0 var(--s-3); font-size: 0.85rem; font-weight: 600; color: var(--muted); }
-.table-hint:last-child { margin-bottom: 0; }
+.table-hint { margin: var(--s-3) 0 0; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+.table-hint + .table-wrap { margin-top: var(--s-1); }
+.table-hint:first-child { margin-top: 0; }
 .table-wrap table { border-collapse: collapse; width: 100%; min-width: 0; font-size: 1rem; line-height: 1.45; }
 .table-wrap th, .table-wrap td {
   padding: 10px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top;
   min-width: 6ch;
 }
-.table-wrap td:first-child { min-width: 14ch; }
-.table-wrap td.num { text-align: center; white-space: nowrap; width: 1%; }
-.table-wrap th { hyphens: auto; -webkit-hyphens: auto; }
+/* A text first column gets room to breathe; a numbers-only first column ("Sample 1, 2, 3") doesn't. */
+.table-wrap td:first-child { min-width: 0; }
+.table-wrap td:first-child:not(.num) { min-width: 16ch; }
+.table-wrap td.num, .table-wrap th.num { text-align: center; }
+.table-wrap td.num { white-space: nowrap; }
+.table-wrap th { hyphens: manual; -webkit-hyphens: manual; min-width: 7ch; }
 .table-wrap td { font-variant-numeric: tabular-nums; }
 .table-wrap th { background: #f1f5f3; font-weight: 700; color: var(--ink); border-bottom-color: var(--line-strong); }
 .table-wrap tr:last-child td { border-bottom: 0; }
@@ -469,6 +481,15 @@ button, a, summary, [role="button"] { touch-action: manipulation; }
 }
 .action-bar__inner { max-width: var(--content); margin: 0 auto; }
 .action-bar .btn-primary[disabled] { background: #e3eae6; }
+/* Right after "Check answer", Next ignores taps for a moment (double-tap guard). A light veil
+   slides off the button as it becomes ready, so it never feels broken. */
+.btn.is-cooling { position: relative; overflow: hidden; }
+.btn.is-cooling::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: rgba(255, 255, 255, 0.32); transform-origin: right center;
+  animation: cool var(--cool-ms, 700ms) linear forwards;
+}
+@keyframes cool { from { transform: scaleX(1); } to { transform: scaleX(0); } }
 .more-arrow { display: none; }
 .has-more .more-arrow { display: inline; }
 
@@ -592,7 +613,7 @@ button, a, summary, [role="button"] { touch-action: manipulation; }
 }
 .tab.is-active { background: var(--accent-strong); border-color: var(--accent-strong); color: #fff; }
 
-.chart { position: relative; height: 250px; margin-top: var(--s-4); padding-left: 40px; }
+.chart { position: relative; height: 250px; margin-top: var(--s-4); padding-left: 40px; padding-right: 44px; }
 .chart__grid {
   position: absolute; left: 0; right: 0; top: 26px; bottom: 40px; pointer-events: none;
   font-size: 0.75rem; color: var(--muted); font-variant-numeric: tabular-nums;
@@ -604,9 +625,11 @@ button, a, summary, [role="button"] { touch-action: manipulation; }
 .chart__grid b { font-weight: 500; background: var(--surface); padding-right: 6px; }
 /* The avg line sits behind the bars; only its little label floats above them. */
 .chart__grid .chart__avg { left: 40px; border-top: 2px dashed var(--accent-strong); }
+/* …in the right-hand margin, outside the bars, so it never covers the newest score. */
 .chart__avg i {
-  position: absolute; z-index: 2; right: 0; top: -10px; font-style: normal; font-weight: 700; font-size: 0.75rem; line-height: 1;
-  color: var(--accent-strong); background: var(--surface); padding: 2px 4px; border-radius: 4px;
+  position: absolute; z-index: 2; right: 0; top: -14px; width: 40px; text-align: center;
+  font-style: normal; font-weight: 750; font-size: 0.75rem; line-height: 1.05;
+  color: var(--accent-strong); background: var(--surface); padding: 2px 0; border-radius: 4px;
 }
 .chart__bars {
   position: relative; z-index: 1; list-style: none; margin: 0; padding: 0; height: 100%;
@@ -727,6 +750,7 @@ button, a, summary, [role="button"] { touch-action: manipulation; }
   border: 3px solid var(--line); border-top-color: var(--accent); animation: spin 0.8s linear infinite;
 }
 @keyframes spin { to { transform: rotate(360deg); } }
+.page--error { padding-top: calc(var(--s-6) + var(--safe-t)); }
 .error-card { text-align: center; }
 .error-card__msg { font-size: 1.15rem; }
 .tech { margin-top: var(--s-5); }
@@ -764,8 +788,10 @@ button, a, summary, [role="button"] { touch-action: manipulation; }
   .has-stimulus .q-meta { grid-column: 1 / -1; }
   /* The pane fits between the two bars (no page wobble) and scrolls inside itself when needed. */
   .q-stimulus-wrap { position: sticky; top: calc(var(--quizbar-h) + var(--s-3)); }
+  /* The action bar only covers the right column, so the pane can run almost to the bottom of the
+     screen. --stim-top is where the pane starts before any scrolling (measured in JS). */
   .q-stimulus {
-    max-height: calc(100dvh - var(--quizbar-h) - var(--actionbar-h, 92px) - 84px);
+    max-height: calc(100dvh - var(--stim-top, 200px) - var(--s-5) - var(--safe-b));
     overflow: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
     border-radius: var(--radius-lg);
   }
@@ -783,12 +809,13 @@ button, a, summary, [role="button"] { touch-action: manipulation; }
   .q-stimulus .passage { padding-left: calc(var(--s-4) + 6px); padding-right: var(--s-4); }
   .q-stimulus .table-wrap table { font-size: 0.95rem; }
   .q-stimulus .table-wrap th, .q-stimulus .table-wrap td { padding: 8px 10px; }
-  .q-stimulus .table-wrap td:first-child { min-width: 18ch; }
-  .q-stimulus .q-figure__btn img { max-height: calc(100dvh - var(--quizbar-h) - var(--actionbar-h, 92px) - 112px); }
+  .q-stimulus .table-wrap td:first-child:not(.num) { min-width: 12ch; }
+  .q-stimulus .q-figure__btn img { max-height: calc(100dvh - var(--stim-top, 200px) - var(--s-5) - var(--safe-b) - 30px); }
   .more-hint {
     -webkit-appearance: none; appearance: none; font: inherit; cursor: pointer;
-    position: absolute; left: 50%; bottom: var(--s-2); transform: translateX(-50%); z-index: 2;
-    display: inline-flex; align-items: center; gap: 6px; min-height: 48px; padding: 0 var(--s-4);
+    /* Bottom-right corner, so it hides as little of the passage or table as possible. */
+    position: absolute; right: var(--s-3); bottom: var(--s-3); z-index: 2;
+    display: inline-flex; align-items: center; gap: 6px; min-height: 48px; padding: 0 var(--s-3);
     border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink-2);
     font-size: 0.9rem; font-weight: 700; box-shadow: var(--shadow); white-space: nowrap;
   }
@@ -797,7 +824,18 @@ button, a, summary, [role="button"] { touch-action: manipulation; }
   .quiz--split .action-bar__inner {
     max-width: 1180px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--s-6);
   }
-  .quiz--split .action-bar__inner > .btn { grid-column: 2; }
+  .quiz--split .action-bar__inner > .btn { grid-column: 2; pointer-events: auto; }
+  /* Split view: the bar takes no space in the flow and only shades the right (answers) column. */
+  .quiz--split .action-bar { margin-top: calc(-1 * var(--actionbar-h, 92px)); background: none; pointer-events: none; }
+  .quiz--split .action-bar::before { display: none; }
+  .quiz--split .action-bar__inner { position: relative; }
+  .quiz--split .action-bar__inner::before {
+    content: ''; position: absolute; z-index: -1; pointer-events: none;
+    top: calc(-1 * var(--s-4) - 28px); bottom: calc(-1 * (var(--s-4) + var(--safe-b)));
+    left: calc(50% + var(--s-6) / 2 - var(--s-3)); right: calc(-1 * (var(--s-5) + var(--safe-r)));
+    background: linear-gradient(to top, var(--bg) calc(100% - 52px), rgba(244, 247, 242, 0));
+  }
+  .quiz--split .q-work { padding-bottom: var(--actionbar-h, 92px); }
 }
 
 /* ------------------------------------------------------------------ responsive */
