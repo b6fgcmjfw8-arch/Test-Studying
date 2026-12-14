@@ -695,7 +695,8 @@ button, a, summary, [role="button"] { touch-action: manipulation; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .error-card { text-align: center; }
 .error-card__msg { font-size: 1.15rem; }
-.tech { margin-top: var(--s-5); text-align: left; }
+.tech { margin-top: var(--s-5); }
+.tech p { text-align: left; }
 .tech summary { cursor: pointer; display: inline-block; padding: var(--s-2) 0; min-height: 44px; }
 .tech p { margin: var(--s-2) 0 0; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.85rem; overflow-wrap: anywhere; }
 .error-card__icon { font-size: 3rem; }
@@ -730,6 +731,9 @@ button, a, summary, [role="button"] { touch-action: manipulation; }
     border-radius: var(--radius);
   }
   .q-stimulus > :last-child { margin-bottom: 0; }
+  .q-stimulus .passage { padding-left: var(--s-4); padding-right: var(--s-4); }
+  .q-stimulus .table-wrap table { font-size: 0.95rem; }
+  .q-stimulus .table-wrap th, .q-stimulus .table-wrap td { padding: 8px 10px; }
   .q-stimulus .q-figure__btn img { max-height: calc(100dvh - var(--quizbar-h) - 170px); }
   .quiz--split .action-bar__inner {
     max-width: 1180px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--s-6);

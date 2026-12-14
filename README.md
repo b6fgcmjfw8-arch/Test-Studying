@@ -14,15 +14,19 @@ First test: **Science 7 – Plants for Food and Fibre**.
 
 ## Features
 
-- **Home**: one card per test with question-bank size, best and last score, and the number of tests taken.
+- **Home**: one card per test. Before the first attempt it shows the bank size and number of topics; after
+  that, best and last score (with an up/down arrow), how many of the bank's questions she has explored,
+  the number of tests taken and her weakest topic.
 - **Smart question picking**: follows the test's difficulty mix. Questions she has never seen come first,
   then the ones seen longest ago. Questions from the previous test are avoided, and no question repeats
   within a test. Question order and answer order are shuffled, except when `"shuffle": false`.
 - **Question screen**: progress bar, difficulty badge, reading passages and tables, diagrams she can tap
-  to zoom, and big A/B/C/D answer cards. She taps an answer, then **Check answer**, then reads the
+  to zoom (two-pane layout in landscape so the passage or diagram stays in view), and big A/B/C/D answer
+  cards. Diagram-label answers ("B", "E") show the label itself, and True/False show two big buttons. She taps an answer, then **Check answer**, then reads the
   explanation. There's no timer.
 - **Resume**: if the page reloads or she leaves mid-test, the same test continues exactly where she stopped.
-- **Results**: score, an encouraging message (confetti for 90%+), topics to review, and every question
+- **Results**: score, an encouraging message (confetti for 90%+, a smaller burst for a new personal best),
+  progress chips ("New personal best!", "+2 since last time"), topics to review, and every question
   with her answer, the correct answer and the explanation.
 - **History**: all attempts, a chart of recent scores, best and average, and accuracy per topic
   (weakest first), so a parent can see which topics need work. "Clear history" removes the scores.
@@ -69,6 +73,14 @@ To try it on the iPad before publishing, run the server on a computer on the sam
    ```
 
 4. Commit and push. The new test card appears on the home page.
+
+> **Important:** the site only reads `tests/<id>/questions.json`. After **any** change to `parts/`,
+> run `python3 tools/build.py <id>` again and commit the regenerated `questions.json`, or the
+> changes won't show up. (Before going live, check that `questions.json` holds the full bank and not
+> a small sample — the home card shows how many questions it found.)
+
+Keep each test's `mix` adding up to `questionsPerTest`. If it adds up to more, the app scales it
+down in proportion; if it adds up to less, the rest is filled from any difficulty.
 
 The card colour and emoji come from the subject (Science = green, Math = blue, Social = orange,
 English = pink, anything else = purple). You can also add an optional `"accent": "#rrggbb"` to a test
