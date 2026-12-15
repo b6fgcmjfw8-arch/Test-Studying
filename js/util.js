@@ -19,6 +19,8 @@ export const trusted = (s) => String(s ?? '');
 export const plain = (s) =>
   String(s ?? '')
     .replace(/<br\s*\/?>/gi, ' ')
+    // Table cells, rows, list items and paragraphs become word breaks so previews don't run words together.
+    .replace(/<\/(td|th|tr|li|p)>/gi, ' ')
     .replace(/<[^>]*>/g, '')
     .replace(/&nbsp;/g, ' ')
     .replace(/&amp;/g, '&')
