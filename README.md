@@ -20,6 +20,10 @@ First test: **Science 7 – Plants for Food and Fibre**.
 - **Teacher's questions in every test**: a test can set `"core": {"sources": ["practice-test", "review-mc"], "perTest": 5}`
   in `tests/tests.json`. For Science 7, 5 of every 10 questions come from the teacher's practice test and review
   questions, and all 60 are used before any repeats.
+- **Practise one topic**: from Home, Results or History she can start a 10-question test from a single topic.
+  The topic list shows how she's doing on each one and suggests her weakest. Topic tests are labelled in
+  History and count toward "Accuracy by topic", but not toward the main best/average scores. A test's topic
+  order comes from `"sections"` in `tests/tests.json`.
 - **Topic spread**: at most 2 questions from one topic and 2 diagram questions per test (relaxed only if the bank is too small).
 - **Smart question picking**: follows the test's difficulty mix. Questions she has never seen come first,
   then the ones seen longest ago. Questions from the previous test are avoided, and no question repeats

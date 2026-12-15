@@ -91,11 +91,25 @@ let cleanup = null;
 // #/test/… address. Arriving there through back/forward with nothing to resume goes Home instead.
 let startIntent = false;
 let firstRoute = true;
+let startTopic = null; // section name for a one-topic practice test, set by goToTest()
 
-/** Navigate to a test because she tapped a button that starts one. */
-function goToTest(id) {
+/** Navigate to a test because she tapped a button that starts one (optionally a one-topic test). */
+function goToTest(id, topic = null) {
   startIntent = true;
-  location.hash = `#/test/${encodeURIComponent(id)}`;
+  startTopic = topic;
+  const target = `#/test/${encodeURIComponent(id)}`;
+  if (location.hash === target) route();
+  else location.hash = target;
+}
+
+/** Full practice tests only (one-topic tests are kept out of best/average/chart). */
+const fullTests = (h) => h.filter((a) => !a.topic);
+
+/** Topic names of a test in unit order: tests.json "sections" first, then any others in the bank. */
+function topicOrder(test, bank) {
+  const inBank = [...new Set(bank.map((q) => q.section).filter(Boolean))];
+  const listed = Array.isArray(test.sections) ? test.sections.filter((s) => inBank.includes(s)) : [];
+  return [...listed, ...inBank.filter((s) => !listed.includes(s))];
 }
 
 function parseRoute() {
@@ -119,14 +133,16 @@ async function route() {
   closeOverlays();
   const r = parseRoute();
   const stale = () => token !== renderToken;
-  const intent = { start: startIntent, first: firstRoute };
+  const intent = { start: startIntent, first: firstRoute, topic: startTopic };
   startIntent = false;
+  startTopic = null;
   firstRoute = false;
   try {
     if (r.name === 'home') await homeView(stale);
     else if (r.name === 'test' && r.arg) await quizView(r.arg, stale, intent);
     else if (r.name === 'results') await resultsView(stale);
     else if (r.name === 'history') await historyView(r.arg, stale);
+    else if (r.name === 'topics' && r.arg) await topicsView(r.arg, stale);
     else location.replace('#/');
   } catch (err) {
     if (!stale()) errorView(err);
@@ -290,7 +306,7 @@ async function homeView(stale) {
     const th = themeFor(t);
     const bank = banks[i];
     const h = store.getHistory(t.id);
-    const sum = summarize(h);
+    const sum = summarize(fullTests(h));
     // A stored in-progress test that is corrupt or stale is dropped rather than offered.
     const raw = store.getCurrent(t.id);
     const cur = validCurrent(raw);
@@ -327,7 +343,7 @@ async function homeView(stale) {
           </dl>
           <p class="test-card__meta">${sum.attempts} ${sum.attempts === 1 ? 'test' : 'tests'} taken${
             weakest
-              ? ` · Weakest topic: <b>${esc(weakest.s)}</b> <a href="#/history/${encodeURIComponent(t.id)}">review →</a>`
+              ? ` · Weakest topic: <b>${esc(weakest.s)}</b> <button class="link-btn" type="button" data-action="practise-topic" data-id="${esc(t.id)}" data-section="${esc(weakest.s)}">practise it →</button>`
               : ''
           }</p>`;
       }
@@ -352,12 +368,13 @@ async function homeView(stale) {
               ? `<p class="notice">No questions yet — check back soon!</p>`
               : cur
                 ? `<div class="resume">
-                     <p class="resume__text"><span aria-hidden="true">📝</span> <b>Test in progress</b> · ${done} of ${cur.items.length} answered</p>
+                     <p class="resume__text"><span aria-hidden="true">📝</span> <b>${cur.topic ? `Topic practice: ${esc(cur.topic)}` : 'Test in progress'}</b> · ${done} of ${cur.items.length} answered</p>
                      <div class="progress progress--mini" aria-hidden="true"><span style="width:${(100 * done) / cur.items.length}%"></span></div>
                    </div>
                    <a class="btn btn-primary btn-big btn-block" href="#/test/${encodeURIComponent(t.id)}">Continue test</a>
                    <button class="btn btn-quiet btn-block" type="button" data-action="restart" data-id="${esc(t.id)}">Start a new test instead</button>`
                 : `<a class="btn btn-primary btn-big btn-block" href="#/test/${encodeURIComponent(t.id)}">Start practice test <span aria-hidden="true">→</span></a>
+                   <a class="btn btn-secondary btn-big btn-block" href="#/topics/${encodeURIComponent(t.id)}"><span aria-hidden="true">🎯</span> Practise one topic</a>
                    <p class="test-card__foot">${Math.min(per, n)} questions · no timer · learn as you go</p>`
         }
       </article>`;
@@ -382,17 +399,20 @@ async function homeView(stale) {
 // ---------------------------------------------------------------------------
 // Quiz
 // ---------------------------------------------------------------------------
-function newTest(test, bank) {
-  const items = selectQuestions(bank, {
+function newTest(test, bank, topic = null) {
+  const pool = topic ? bank.filter((q) => q.section === topic) : bank;
+  const items = selectQuestions(pool.length ? pool : bank, {
     count: test.questionsPerTest || 10,
     mix: test.mix,
     seen: store.getSeen(test.id),
     prevIds: store.getPrevIds(test.id),
-    core: test.core,
+    // A one-topic test uses every question of that topic: no teacher-question quota or topic spread.
+    ...(topic && pool.length ? { maxPerSection: 99, maxImages: 3 } : { core: test.core }),
   });
   const byId = new Map(bank.map((q) => [q.id, q]));
   const cur = {
     testId: test.id,
+    topic: topic && pool.length ? topic : null,
     startedAt: Date.now(),
     idx: 0,
     // Each item keeps a snapshot of its question so a resumed test is identical even if the bank changed.
@@ -450,7 +470,7 @@ async function quizView(testId, stale, intent = { start: true, first: false }) {
     const bank = await loadBank(test);
     if (stale()) return;
     if (!bank.length) throw new AppError('empty', 'This test has no questions yet. Check back soon!', `${test.path} has no valid questions.`);
-    cur = newTest(test, bank);
+    cur = newTest(test, bank, intent.topic || null);
   }
   const th = themeFor(test);
   const save = () => store.setCurrent(test.id, cur);
@@ -526,7 +546,7 @@ async function quizView(testId, stale, intent = { start: true, first: false }) {
         <header class="quiz-bar">
           <div class="quiz-bar__inner">
             <button class="btn btn-quiet btn-small" type="button" data-action="quit"><span aria-hidden="true">✕</span> Quit</button>
-            <p class="quiz-bar__title"><span aria-hidden="true">${th.emoji}</span> ${esc(test.title || test.id)}</p>
+            <p class="quiz-bar__title"><span aria-hidden="true">${th.emoji}</span> ${cur.topic ? `Topic: ${esc(cur.topic)}` : esc(test.title || test.id)}</p>
             <span aria-hidden="true"></span>
           </div>
           <div class="progress" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${answered}" aria-valuetext="${answered} of ${n} answered">
@@ -838,12 +858,13 @@ function finish(test, cur) {
   store.clearCurrent(test.id);
   store.addHistory(test.id, {
     at,
+    ...(cur.topic ? { topic: cur.topic } : {}),
     score,
     total: items.length,
     missed,
     items: items.map((x) => [x.q.id, x.q.section || 'Other', x.correct ? 1 : 0]),
   });
-  store.setLastResult({ testId: test.id, at, score, total: items.length, items });
+  store.setLastResult({ testId: test.id, topic: cur.topic || null, at, score, total: items.length, items });
   // replace() so the back gesture from Results goes Home, not into a finished test.
   location.replace('#/results');
 }
@@ -861,7 +882,8 @@ function message(p) {
 
 /** Progress chips for the results screen, compared with her earlier attempts. */
 function progressChips(testId, r) {
-  const h = store.getHistory(testId);
+  // Compare like with like: full tests with full tests, a topic test with earlier tests on that topic.
+  const h = store.getHistory(testId).filter((a) => (a.topic || null) === (r.topic || null));
   const before = h.filter((a) => a.at < r.at);
   const p = pct(r.score, r.total);
   const chips = [];
@@ -951,7 +973,7 @@ async function resultsView(stale) {
         <a class="btn btn-quiet btn-small" href="#/history/${encodeURIComponent(test.id)}"><span aria-hidden="true">📊</span> History</a>
       </div>
       <section class="card score-card ${p >= 90 ? 'score-card--great' : ''}">
-        <p class="score-card__test">${esc(test.subject ? test.subject + ' · ' : '')}${esc(test.title || '')}</p>
+        <p class="score-card__test">${r.topic ? `<span aria-hidden="true">🎯</span> Topic practice · ${esc(r.topic)}` : `${esc(test.subject ? test.subject + ' · ' : '')}${esc(test.title || '')}`}</p>
         <div class="score-ring${ringBand}" role="img" aria-label="Score ${r.score} out of ${r.total}, ${p} percent">
           <svg viewBox="0 0 120 120" aria-hidden="true">
             <circle class="score-ring__track" cx="60" cy="60" r="${R}"></circle>
@@ -963,8 +985,13 @@ async function resultsView(stale) {
         <p class="score-card__msg">${sub}</p>
         ${chips.html ? `<ul class="win-chips">${chips.html}</ul>` : ''}
         <div class="btn-row btn-row--center">
-          <button class="btn btn-primary btn-big" type="button" data-action="new-test">New practice test</button>
-          <a class="btn btn-secondary btn-big" href="#/">Home</a>
+          ${
+            r.topic
+              ? `<button class="btn btn-primary btn-big" type="button" data-action="practise-topic" data-id="${esc(test.id)}" data-section="${esc(r.topic)}">Practise ${esc(r.topic)} again</button>
+                 <button class="btn btn-secondary btn-big" type="button" data-action="new-test">Full practice test</button>`
+              : `<button class="btn btn-primary btn-big" type="button" data-action="new-test">New practice test</button>
+                 <a class="btn btn-secondary btn-big" href="#/">Home</a>`
+          }
         </div>
       </section>
 
@@ -979,6 +1006,14 @@ async function resultsView(stale) {
               `<li><button class="topic-chip" type="button" data-action="topic" data-section="${esc(s)}">${esc(s)} <span class="topic-chip__count" aria-label="${n} missed">${n}</span></button></li>`,
           )
           .join('')}</ul>
+        ${
+          r.topic
+            ? ''
+            : `<div class="practise-more">
+          <button class="btn btn-secondary" type="button" data-action="practise-topic" data-id="${esc(test.id)}" data-section="${esc(topics[0][0])}"><span aria-hidden="true">🎯</span> Practise ${esc(topics[0][0])}</button>
+          <a class="btn btn-quiet" href="#/topics/${encodeURIComponent(test.id)}">Choose another topic →</a>
+        </div>`
+        }
       </section>`
           : ''
       }
@@ -1074,7 +1109,9 @@ async function historyView(testId, stale) {
     test = withTime.sort((a, b) => b.at - a.at)[0].t;
   }
   const h = store.getHistory(test.id);
-  const sum = summarize(h);
+  const full = fullTests(h); // the chart, best and average use full practice tests only
+  const sum = summarize(full);
+  const nTopic = h.length - full.length;
   const th = themeFor(test);
 
   const tabs =
@@ -1088,7 +1125,7 @@ async function historyView(testId, stale) {
       : '';
 
   let body;
-  if (!sum) {
+  if (!h.length) {
     body = `
       <section class="card empty">
         <div class="empty__icon" aria-hidden="true">📊</div>
@@ -1097,9 +1134,9 @@ async function historyView(testId, stale) {
         <a class="btn btn-primary btn-big" href="#/test/${encodeURIComponent(test.id)}">Start practice test</a>
       </section>`;
   } else {
-    const first = Math.max(0, h.length - CHART_SLOTS);
-    const recent = h.slice(first);
-    const recentAvg = Math.round(recent.reduce((s, a) => s + pct(a.score, a.total), 0) / recent.length);
+    const first = Math.max(0, full.length - CHART_SLOTS);
+    const recent = full.slice(first);
+    const recentAvg = recent.length ? Math.round(recent.reduce((s, a) => s + pct(a.score, a.total), 0) / recent.length) : 0;
     let lastDay = '';
     const bars = recent
       .map((a, i) => {
@@ -1107,7 +1144,7 @@ async function historyView(testId, stale) {
         const day = shortDate(a.at);
         const showDay = day !== lastDay;
         lastDay = day;
-        const isBest = p === sum.bestPct;
+        const isBest = sum && p === sum.bestPct;
         return `<li class="chart__col">
             <div class="chart__plot"><span class="chart__bar chart__bar--${band(p)}" style="height:${Math.max(p, 1)}%"><span class="chart__val" aria-hidden="true">${isBest ? '<span class="chart__star">★</span>' : ''}${p}</span></span></div>
             <span class="chart__label" aria-hidden="true">#${first + i + 1}${showDay ? `<span class="chart__date">${esc(day)}</span>` : ''}</span>
@@ -1127,7 +1164,8 @@ async function historyView(testId, stale) {
         const tag = { good: '✓ Strong', ok: '↗ Getting there', weak: '⚠ Needs review', na: 'Not enough yet' }[level];
         return `<li class="acc acc--${level}">
             <div class="acc__top"><span class="acc__name">${esc(x.s)} <span class="acc__tag">${tag}</span></span><span class="acc__num">${x.right} of ${x.total} right · <b>${x.p}%</b></span></div>
-            <div class="acc__track"><span style="width:${Math.max(x.p, 2)}%"></span></div>
+            <div class="acc__row"><div class="acc__track"><span style="width:${Math.max(x.p, 2)}%"></span></div>
+              <button class="btn btn-quiet btn-small acc__go" type="button" data-action="practise-topic" data-id="${esc(test.id)}" data-section="${esc(x.s)}" aria-label="Practise ${esc(x.s)}">Practise <span aria-hidden="true">→</span></button></div>
           </li>`;
       })
       .join('');
@@ -1141,7 +1179,7 @@ async function historyView(testId, stale) {
         return `<li class="attempt">
             <div class="attempt__score is-${band(p)}"><strong>${a.score}/${a.total}</strong><span>${p}%</span></div>
             <div class="attempt__info">
-              <p class="attempt__date">${esc(formatRelative(a.at))}</p>
+              <p class="attempt__date">${esc(formatRelative(a.at))}${a.topic ? ` · <span class="chip chip--topic"><span aria-hidden="true">🎯</span> ${esc(a.topic)}</span>` : ''}</p>
               ${missed.length ? `<p class="attempt__missed"><span class="muted">Missed:</span> ${missed.map((s) => `<span class="chip">${esc(s)}</span>`).join(' ')}</p>` : `<p class="attempt__missed muted">No mistakes 🌟</p>`}
             </div>
           </li>`;
@@ -1149,12 +1187,15 @@ async function historyView(testId, stale) {
       .join('');
 
     body = `
-      <dl class="stats stats--big">
+      ${
+        sum
+          ? `<dl class="stats stats--big">
         <div class="stat"><dt>Tests taken</dt><dd>${sum.attempts}</dd></div>
         <div class="stat"><dt>Best</dt><dd>${sum.bestPct}%</dd></div>
-        <div class="stat"><dt>${h.length > CHART_SLOTS ? 'Average (all)' : 'Average'}</dt><dd>${sum.avg}%</dd></div>
+        <div class="stat"><dt>${full.length > CHART_SLOTS ? 'Average (all)' : 'Average'}</dt><dd>${sum.avg}%</dd></div>
         <div class="stat"><dt>Last</dt><dd>${pct(sum.last.score, sum.last.total)}%</dd></div>
       </dl>
+      ${nTopic ? `<p class="muted small history-note"><span aria-hidden="true">🎯</span> Plus ${nTopic} topic ${nTopic === 1 ? 'practice' : 'practices'} — counted in “Accuracy by topic” below, not in these scores.</p>` : ''}
       <section class="card">
         <h2>Recent scores <span class="muted small">(last ${recent.length}, %)</span></h2>
         <div class="chart" role="group" aria-label="Bar chart of the last ${recent.length} scores. Average ${recentAvg} percent.">
@@ -1165,10 +1206,12 @@ async function historyView(testId, stale) {
           <ol class="chart__bars">${bars}${empty}</ol>
         </div>
         ${free > 0 ? `<p class="chart__caption muted small">Room for your next ${free} ${free === 1 ? 'test' : 'tests'} <span aria-hidden="true">🌱</span></p>` : ''}
-      </section>
+      </section>`
+          : `<p class="muted history-note">Scores from full practice tests will show here. Topic practices count in “Accuracy by topic”.</p>`
+      }
       <section class="card">
         <h2>Accuracy by topic</h2>
-        <p class="muted small">All questions answered in finished tests, weakest topics first. Topics with fewer than ${MIN_TOPIC_SAMPLE} answers are listed last.</p>
+        <p class="muted small">All questions answered in finished tests, weakest topics first. Topics with fewer than ${MIN_TOPIC_SAMPLE} answers are listed last. Tap <b>Practise</b> for a test on just that topic.</p>
         <ul class="acc-list">${secRows}</ul>
       </section>
       <section class="card">
@@ -1213,6 +1256,80 @@ async function historyView(testId, stale) {
   };
   app.addEventListener('click', onClick);
   cleanup = () => app.removeEventListener('click', onClick);
+}
+
+// ---------------------------------------------------------------------------
+// Topic picker: a 10-question test from one topic
+// ---------------------------------------------------------------------------
+async function topicsView(testId, stale) {
+  loadingView();
+  const test = await findTest(testId);
+  if (stale()) return;
+  if (!test) throw new AppError('missing', "That test isn't on the list any more. Pick one from the home page.", `No test with id "${testId}" in tests.json.`);
+  const bank = await loadBank(test);
+  if (stale()) return;
+  const th = themeFor(test);
+  const per = test.questionsPerTest || 10;
+  const stats = new Map(sectionStats(store.getHistory(test.id)).map((x) => [x.s, x]));
+  const counts = new Map();
+  bank.forEach((q) => q.section && counts.set(q.section, (counts.get(q.section) || 0) + 1));
+  const order = topicOrder(test, bank);
+
+  const row = (s) => {
+    const x = stats.get(s);
+    const n = counts.get(s) || 0;
+    const level = !x || x.total < MIN_TOPIC_SAMPLE ? 'na' : band(x.p);
+    const tag = !x
+      ? 'Not tried yet'
+      : x.total < MIN_TOPIC_SAMPLE
+        ? `${x.right} of ${x.total} right so far`
+        : { good: `✓ Strong · ${x.p}%`, ok: `↗ Getting there · ${x.p}%`, weak: `⚠ Needs practice · ${x.p}%` }[level];
+    return `<li>
+        <button class="topic-row topic-row--${level}" type="button" data-action="practise-topic" data-id="${esc(test.id)}" data-section="${esc(s)}">
+          <span class="topic-row__main">
+            <span class="topic-row__name">${esc(s)}</span>
+            <span class="topic-row__meta"><span class="topic-row__tag">${tag}</span> · ${n} questions</span>
+            ${x && x.total >= MIN_TOPIC_SAMPLE ? `<span class="topic-row__track" aria-hidden="true"><span style="width:${Math.max(x.p, 3)}%"></span></span>` : ''}
+          </span>
+          <span class="topic-row__go" aria-hidden="true">→</span>
+        </button>
+      </li>`;
+  };
+
+  const suggested = order
+    .map((s) => stats.get(s))
+    .filter((x) => x && x.total >= MIN_TOPIC_SAMPLE && x.p < 80)
+    .sort((a, b) => a.p - b.p || b.total - a.total)
+    .slice(0, 3)
+    .map((x) => x.s);
+
+  show(
+    `
+    <main class="page topics-page">
+      <div class="topbar">
+        <a class="btn btn-quiet btn-small" href="#/"><span aria-hidden="true">←</span> Home</a>
+        <a class="btn btn-quiet btn-small" href="#/history/${encodeURIComponent(test.id)}"><span aria-hidden="true">📊</span> History</a>
+      </div>
+      <header class="page-head">
+        <h1 tabindex="-1" data-autofocus><span aria-hidden="true">🎯</span> Practise one topic</h1>
+        <p class="muted">${th.emoji} ${esc(test.subject ? test.subject + ' · ' : '')}${esc(test.title || test.id)} — tap a topic for a ${per}-question test on just that topic.</p>
+      </header>
+      ${
+        suggested.length
+          ? `<section class="card card--suggest">
+        <h2><span aria-hidden="true">💡</span> Suggested for you</h2>
+        <p class="muted small">Your lowest-scoring topics so far.</p>
+        <ul class="topic-list">${suggested.map(row).join('')}</ul>
+      </section>`
+          : ''
+      }
+      <section class="card">
+        <h2>All topics</h2>
+        <ul class="topic-list">${order.map(row).join('')}</ul>
+      </section>
+    </main>`,
+    { title: `Practise a topic · ${test.title || 'Practice Tests'}`, style: themeStyle(test) },
+  );
 }
 
 // ---------------------------------------------------------------------------
@@ -1373,6 +1490,20 @@ document.addEventListener('click', async (e) => {
   if (el.dataset.action === 'reload') {
     startIntent = true; // "Try again" on a test that failed to load should still start it
     route();
+  } else if (el.dataset.action === 'practise-topic') {
+    const id = el.dataset.id;
+    const topic = el.dataset.section;
+    if (validCurrent(store.getCurrent(id))) {
+      const ok = await confirmDialog({
+        title: `Practise ${topic}?`,
+        body: "The test you started won't be finished or saved.",
+        ok: 'Start topic test',
+        cancel: 'Cancel',
+      });
+      if (!ok) return;
+    }
+    store.clearCurrent(id);
+    goToTest(id, topic);
   } else if (el.dataset.action === 'restart') {
     const id = el.dataset.id;
     const ok = await confirmDialog({

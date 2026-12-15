@@ -17,6 +17,21 @@
         "review-mc"
       ],
       "perTest": 5
-    }
+    },
+    "sections": [
+      "Plant Structures",
+      "Plant Processes",
+      "Reproduction & Life Cycle",
+      "Adaptations & Growing Conditions",
+      "Plants in the Environment",
+      "Uses of Plants",
+      "Managing Living Resources",
+      "Soil",
+      "Soil Practices",
+      "Yield & Technology",
+      "Selective Breeding",
+      "Pests & Pest Control",
+      "Sustainability"
+    ]
   }
 ]
