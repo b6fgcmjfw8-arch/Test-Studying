@@ -17,6 +17,10 @@ First test: **Science 7 – Plants for Food and Fibre**.
 - **Home**: one card per test. Before the first attempt it shows the bank size and number of topics; after
   that, best and last score (with an up/down arrow), how many of the bank's questions she has explored,
   the number of tests taken and her weakest topic.
+- **Teacher's questions in every test**: a test can set `"core": {"sources": ["practice-test", "review-mc"], "perTest": 5}`
+  in `tests/tests.json`. For Science 7, 5 of every 10 questions come from the teacher's practice test and review
+  questions, and all 60 are used before any repeats.
+- **Topic spread**: at most 2 questions from one topic and 2 diagram questions per test (relaxed only if the bank is too small).
 - **Smart question picking**: follows the test's difficulty mix. Questions she has never seen come first,
   then the ones seen longest ago. Questions from the previous test are avoided, and no question repeats
   within a test. Question order and answer order are shuffled, except when `"shuffle": false`.
