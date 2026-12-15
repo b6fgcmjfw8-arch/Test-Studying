@@ -188,6 +188,7 @@ button, a, summary, [role="button"] { touch-action: manipulation; }
 .btn-small { min-height: 48px; font-size: 1rem; }
 .btn-big { min-height: 60px; font-size: 1.2rem; padding: 0 var(--s-6); }
 .btn-block { display: flex; width: 100%; }
+.btn-block + .btn-block, .btn-block + .btn { margin-top: var(--s-3); }
 .btn-danger { color: #fff; background: var(--bad); }
 .btn-danger-quiet { background: transparent; color: var(--bad); border-color: var(--bad-line); }
 .btn-danger-quiet:active { background: var(--bad-soft); }
